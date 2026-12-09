@@ -19,3 +19,19 @@ npm test        # popup/flyer, zoom and full-app checks (uses installed Google C
 ```
 
 The tests open `app/index.html` directly and need Chrome at `C:/Program Files/Google/Chrome/Application/chrome.exe`.
+
+## Android app
+
+`android/` is a small native wrapper: a WebView that serves the built web app from
+the APK's assets at `https://appassets.androidplatform.net` (works offline), with the
+system share sheet for the shopping list and the back button wired to the web app's
+history. Same toolchain as Datovarer's Android app: AGP 9.4.1, Gradle 9.8, compileSdk 37,
+Android Studio's bundled JDK.
+
+```
+npm run build                      # web app -> dist/ (the APK bundles dist/, minus PDFs)
+cd android
+./gradlew :app:assembleDebug       # or open android/ in Android Studio and press Run
+```
+
+Set `JAVA_HOME` to `C:/Program Files/Android/Android Studio/jbr` when building outside Studio.

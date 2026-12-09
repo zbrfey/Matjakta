@@ -1,0 +1,9 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- Four vertical bars inside the 66dp safe zone (21..87). -->
+    <path android:fillColor="#FFFFFF" android:pathData="M35,36h6.5v36h-6.5z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M45.5,36h6.5v36h-6.5z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M56,36h6.5v36h-6.5z" />
+    <path android:fillColor="#B9E4C6" android:pathData="M66.5,36h6.5v36h-6.5z" />
+</vector>

@@ -1,0 +1,13 @@
+*.iml
+.gradle/
+.kotlin/
+/local.properties
+/.idea/
+/build
+/app/build
+/captures
+# Copied in from ../dist at build time
+/app/src/main/assets/www/
+/keystore.properties
+*.jks
+*.keystore

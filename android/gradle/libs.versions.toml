@@ -1,0 +1,14 @@
+# Same toolchain as Datovarer/android (verified building on this machine).
+[versions]
+agp = "9.4.1"
+coreKtx = "1.19.1"
+activity = "1.13.0"
+webkit = "1.18.0"
+
+[libraries]
+androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "coreKtx" }
+androidx-activity = { group = "androidx.activity", name = "activity-ktx", version.ref = "activity" }
+androidx-webkit = { group = "androidx.webkit", name = "webkit", version.ref = "webkit" }
+
+[plugins]
+android-application = { id = "com.android.application", version.ref = "agp" }
