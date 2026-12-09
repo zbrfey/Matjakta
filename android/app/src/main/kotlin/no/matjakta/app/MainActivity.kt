@@ -5,6 +5,7 @@ import android.content.Intent
 import android.graphics.Color
 import android.os.Bundle
 import android.webkit.JavascriptInterface
+import android.webkit.WebChromeClient
 import android.webkit.WebResourceRequest
 import android.webkit.WebResourceResponse
 import android.webkit.WebView
@@ -55,6 +56,8 @@ class MainActivity : ComponentActivity() {
             settings.allowFileAccess = false
             settings.allowContentAccess = false
             webViewClient = AppWebViewClient(assetLoader)
+            // Without a WebChromeClient the WebView silently cancels JS confirm()/alert() dialogs.
+            webChromeClient = WebChromeClient()
             addJavascriptInterface(AndroidBridge(), "MatjaktaAndroid")
         }
 
