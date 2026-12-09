@@ -297,7 +297,7 @@
     const b=event.target.closest('button');if(!b)return;
     if(b.dataset.close){if(b.dataset.close==='product-actions')closeQuickActions();else $('#'+b.dataset.close).close();return;}
     if(b.dataset.product){if(Date.now()>=suppressProductClickUntil)showQuickActions(b.dataset.product,b);return;}
-    if(b.dataset.view){state.view=b.dataset.view;persist();renderView();window.scrollTo({top:0,behavior:'instant'});return;}
+    if(b.dataset.view){setView(b.dataset.view);window.scrollTo({top:0,behavior:'instant'});return;}
     if(b.dataset.chain){state.chain=state.chain===b.dataset.chain?'all':b.dataset.chain;renderOffers();return;}
     if(b.dataset.category){state.category=b.dataset.category;state.query='';$('#search').value='';renderOffers();return;}
     const saveId=b.dataset.save||b.dataset.quickSave||b.dataset.productSave;
@@ -307,6 +307,28 @@
     if(b.dataset.open){openReader(b.dataset.open,b.dataset.page);return;}
     switch(b.dataset.action){case 'share':shareList();break;case 'area':$('#area-dialog').showModal();break;case 'preferences':showPreferences();break;case 'clear':state.query='';$('#search').value='';renderOffers();$('#search').focus();break;case 'zoom-in':zoomBy(.25);break;case 'zoom-out':zoomBy(-.25);break;case 'zoom-reset':zoomBy(1-state.zoom);break;}
   });
+  /* Android/browser back button: every open dialog and every non-home tab gets one history
+     entry, so Back closes the top overlay, then returns to Utvalgte tilbud, and only then leaves. */
+  const overlays=[],closedByBack=new Set(),queuedPushes=[];let swallowPops=0,tabEntry=false;
+  function popOwnEntry(){swallowPops++;history.back();}
+  // A pushState while our own back() is still pending cancels that back, so hold pushes until it lands.
+  function pushEntry(state){if(swallowPops)queuedPushes.push(state);else history.pushState(state,'');}
+  function setView(view){
+    if(view!=='deals'&&!tabEntry){pushEntry({matjakta:'tab'});tabEntry=true;}
+    else if(view==='deals'&&tabEntry){tabEntry=false;popOwnEntry();}
+    state.view=view;persist();renderView();
+  }
+  new MutationObserver(records=>{for(const {target:dialog} of records){
+    const id=dialog.id;
+    if(dialog.open&&!overlays.includes(id)){overlays.push(id);pushEntry({matjakta:'overlay',id});}
+    else if(!dialog.open&&overlays.includes(id)){overlays.splice(overlays.indexOf(id),1);if(closedByBack.has(id))closedByBack.delete(id);else popOwnEntry();}
+  }}).observe(document.body,{subtree:true,attributes:true,attributeFilter:['open']});
+  addEventListener('popstate',()=>{
+    if(swallowPops){swallowPops--;if(!swallowPops)while(queuedPushes.length)history.pushState(queuedPushes.shift(),'');return;}
+    if(overlays.length){const id=overlays[overlays.length-1];closedByBack.add(id);$('#'+id).close();return;}
+    if(tabEntry){tabEntry=false;state.view='deals';persist();renderView();window.scrollTo({top:0,behavior:'instant'});}
+  });
+  if(state.view!=='deals'){history.pushState({matjakta:'tab'},'');tabEntry=true;}
   renderView();
 })();
 </script>
