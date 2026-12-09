@@ -1,0 +1,53 @@
+const {chromium}=require('playwright-core');
+const {pathToFileURL}=require('node:url');const path=require('node:path'),fs=require('node:fs'),assert=require('node:assert/strict');
+(async()=>{
+ const browser=await chromium.launch({headless:true,executablePath:'C:/Program Files/Google/Chrome/Application/chrome.exe'});
+ try{
+  const p=await browser.newPage({viewport:{width:390,height:844},isMobile:true,hasTouch:true});p.setDefaultTimeout(6000);
+  const errors=[];p.on('pageerror',e=>errors.push(e.message));const data=JSON.parse(fs.readFileSync(path.join(__dirname,'sources.json'),'utf8'));
+  await p.goto(process.argv[2]||pathToFileURL(path.join(__dirname,'index.html')).href);await p.locator('[data-view="flyers"]').click();
+  let checked=0;const hits=[];
+  for(const chain of data.sources){
+   await p.locator(`.publication[data-open="${chain.id}"]`).click();
+   const expected=data.offers.filter(o=>o.chain===chain.id);assert.equal(await p.locator('#reader .flyer-product').count(),expected.length);
+   assert.equal(await p.locator('#reader .flyer-info,#reader .flyer-add').count(),0,'No persistent flyer action buttons');
+   for(const width of [320,390,780]){
+    await p.setViewportSize({width,height:844});
+    const geometry=await p.locator('.flyer-product').evaluateAll(products=>products.map(el=>{
+     el.scrollIntoView({block:'center',inline:'center',behavior:'instant'});const r=el.getBoundingClientRect(),s=el.closest('.reader-sheet').getBoundingClientRect();const hit=document.elementFromPoint(r.left+r.width/2,r.top+r.height/2);
+     return {id:el.dataset.product,bounds:[(r.left-s.left)/s.width,(r.top-s.top)/s.height,(r.right-s.left)/s.width,(r.bottom-s.top)/s.height],background:getComputedStyle(el).backgroundColor,text:el.textContent,hit:hit?.dataset.product||hit?.id||hit?.tagName};
+    }));
+    for(const item of geometry){const o=expected.find(o=>o.id===item.id);for(let n=0;n<4;n++)assert.ok(Math.abs(item.bounds[n]-o.bounds[n])<.001);assert.equal(item.text,'');assert.equal(item.background,'rgba(0, 0, 0, 0)');if(item.hit!==item.id)hits.push(item.id+' center hits '+item.hit+' at '+width);}
+   }
+   checked+=expected.length;await p.locator('[data-close="reader"]').click();
+  }
+  assert.equal(checked,572);assert.deepEqual(hits,[],'Each product photo center opens its own action panel');
+  await p.setViewportSize({width:390,height:844});await p.locator('.publication[data-open="rema"]').click();
+  const product=p.locator('[data-product="pizza"]'),dialog=p.locator('#product-actions');
+  await product.tap();assert.equal(await dialog.evaluate(el=>el.open),true);assert.equal(await p.locator('#quick-title').textContent(),'Grandiosa Original');
+  assert.equal(await p.locator('#quick-add').getAttribute('aria-pressed'),'false');
+  const reader=p.locator('#reader-viewport');const top=await reader.evaluate(el=>el.scrollTop);
+  await dialog.evaluate(el=>el.getAnimations().forEach(a=>a.finish()));await p.screenshot({path:path.join(__dirname,'app-product-actions.png')});
+  await p.touchscreen.tap(8,170);assert.equal(await dialog.evaluate(el=>el.open),false,'Tap outside dismisses');await p.waitForFunction(t=>Math.abs(document.getElementById('reader-viewport').scrollTop-t)<1,top);
+  assert.equal(await p.locator('#nav-count').textContent(),'0','Outside tap does not add anything');
+  await product.tap();await p.locator('#quick-add').tap();assert.equal(await dialog.evaluate(el=>el.open),false);assert.equal(await p.locator('#nav-count').textContent(),'1');
+  await product.tap();assert.equal(await p.locator('#quick-add').getAttribute('aria-pressed'),'true');assert.match(await p.locator('#quick-add').innerText(),/Lagt til/);
+  await p.locator('#quick-info').tap();assert.equal(await dialog.evaluate(el=>el.open),false);assert.equal(await p.locator('#product-sheet').evaluate(el=>el.open),true);
+  assert.equal(await p.locator('#product-title').textContent(),'Grandiosa Original');assert.equal(await p.locator('#product-save').getAttribute('aria-pressed'),'true');assert.equal(await p.locator('.related-product').count(),6);
+  await p.locator('[data-close="product-sheet"]').click();await p.waitForFunction(t=>Math.abs(document.getElementById('reader-viewport').scrollTop-t)<1,top);
+  await product.focus();await p.keyboard.press('Enter');assert.equal(await dialog.evaluate(el=>el.open),true);await p.keyboard.press('Escape');assert.equal(await dialog.evaluate(el=>el.open),false);assert.equal(await p.locator('#reader').evaluate(el=>el.open),true);
+  assert.equal(await product.evaluate(el=>el===document.activeElement),true,'Escape restores focus');
+  for(let n=0;n<4;n++)await p.locator('#reader-viewport').press('+');await product.click();assert.equal(await dialog.evaluate(el=>el.open),true,'Product taps remain aligned after zoom');await p.keyboard.press('Escape');await p.locator('#reader-viewport').press('0');
+  await p.locator('[data-close="reader"]').click();
+  for(const width of [320,390,1280]){
+   await p.setViewportSize({width,height:844});await p.locator('.publication[data-open="spar"]').click();await p.locator('[data-product="expand-spar-croissanter"]').click();
+   const info=await p.locator('#quick-info').boundingBox(),add=await p.locator('#quick-add').boundingBox(),popup=await dialog.boundingBox();
+   assert.ok(info.width>=130&&add.width>=130&&info.height>=100&&add.height>=100,'Two generous mobile touch areas');assert.ok(Math.abs(info.width-add.width)<1);assert.ok(info.x+info.width<=add.x+1);
+   assert.ok(popup.x>=0&&popup.x+popup.width<=width&&popup.y>=0&&popup.y+popup.height<=844,'Popup stays on-screen');
+   if(width===390){await dialog.evaluate(el=>el.getAnimations().forEach(a=>a.finish()));await p.screenshot({path:path.join(__dirname,'app-product-actions-spar.png')});}
+   await p.locator('[data-close="product-actions"]').click();await p.locator('[data-close="reader"]').click();
+  }
+  await p.locator('[data-view="list"]').click();assert.equal(await p.locator('.list-row').count(),1);await p.reload();assert.equal(await p.locator('.list-row').count(),1);assert.deepEqual(errors,[]);
+  console.log('PASS: 572 clear clickable product areas across all stores and responsive widths; two-sided product popup, outside dismissal, add/remove state, details, focus, zoom alignment and shopping-list persistence.');
+ }finally{await browser.close();}
+})().catch(e=>{console.error(e);process.exit(1)});

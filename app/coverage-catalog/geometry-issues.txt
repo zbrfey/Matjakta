@@ -1,0 +1,16 @@
+coverage-extra-p15-baking-glue overlaps coverage-extra-p15-glasur-lilla at 780
+coverage-extra-p15-glasur-lilla overlaps coverage-extra-p15-baking-glue at 780
+coverage-spar-p09-ribbe-gilde overlaps coverage-spar-p09-ribbe-prima at 320
+coverage-spar-p09-ribbe-prima overlaps coverage-spar-p09-ribbe-gilde at 320
+coverage-spar-p09-lutefisk-fiskemann overlaps coverage-spar-p09-lutefisk-leroy at 320
+coverage-spar-p09-lutefisk-leroy overlaps coverage-spar-p09-lutefisk-fiskemann at 320
+coverage-spar-p22-avfallsposer overlaps coverage-spar-p22-neutral at 320
+coverage-spar-p22-neutral overlaps coverage-spar-p22-avfallsposer at 320
+coverage-spar-p09-ribbe-gilde overlaps coverage-spar-p09-ribbe-prima at 390
+coverage-spar-p09-ribbe-prima overlaps coverage-spar-p09-ribbe-gilde at 390
+coverage-spar-p09-lutefisk-fiskemann overlaps coverage-spar-p09-lutefisk-leroy at 390
+coverage-spar-p09-lutefisk-leroy overlaps coverage-spar-p09-lutefisk-fiskemann at 390
+coverage-spar-p22-avfallsposer overlaps coverage-spar-p22-neutral at 390
+coverage-spar-p22-neutral overlaps coverage-spar-p22-avfallsposer at 390
+coverage-spar-p09-lutefisk-fiskemann overlaps coverage-spar-p09-lutefisk-leroy at 780
+coverage-spar-p09-lutefisk-leroy overlaps coverage-spar-p09-lutefisk-fiskemann at 780

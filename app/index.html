@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="nb">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="color-scheme" content="light">
+  <title>Matjakta · Mattilbud nær deg</title>
+  <style>
+    :root { font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; color:#19231e; background:#edf0ed; font-synthesis:none; --green:#197144; --soft:#eaf4ec; --muted:#6d766f; --line:#e8ece8; }
+    * { box-sizing:border-box; } body { margin:0; } button,input,select { font:inherit; } button,a { -webkit-tap-highlight-color:transparent; } button { color:inherit; cursor:pointer; } button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible { outline:3px solid #53a975; outline-offset:3px; } [hidden] { display:none!important; } button:disabled { opacity:.3; cursor:default; } button { border:0; background:none; } svg { width:21px; height:21px; flex-shrink:0; } p,h1,h2,h3 { margin:0; }
+    .app { max-width:480px; min-height:100svh; margin:auto; background:#fff; padding-bottom:calc(87px + env(safe-area-inset-bottom)); }
+    .topbar { display:flex; align-items:center; justify-content:space-between; padding:21px 20px 17px; gap:12px; }
+    .brand { display:flex; align-items:center; gap:7px; font-size:25px; font-weight:800; letter-spacing:-1.2px; }
+    .brand-symbol { display:flex; gap:2px; height:22px; align-items:center; } .brand-symbol b { display:block; background:var(--green); height:100%; width:3px; } .brand-symbol b:nth-child(2) { width:6px; } .brand-symbol b:nth-child(4) { height:14px; }
+    .location { display:flex; align-items:center; gap:5px; padding:9px 0 9px 9px; color:var(--green); font-size:13px; font-weight:600; white-space:nowrap; } .location svg { width:16px; height:16px; }
+    .main { padding:0 18px; }
+    .search { display:flex; align-items:center; gap:8px; background:#f3f5f2; border-radius:12px; padding:0 12px; margin-bottom:15px; border:1px solid transparent; }
+    .search:focus-within { border-color:#8fbd9d; } .search svg { color:#8b938d; width:18px; height:18px; } .search input { height:44px; min-width:0; width:100%; background:none; color:#19231e; border:0; outline:0; font-size:16px; } .search input::placeholder { color:#818b83; font-size:14px; } .clear { padding:9px 0; font-size:12px; color:var(--green); }
+    .chains { display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:7px; margin-bottom:17px; }
+    .chain { border:1px solid var(--line); border-radius:11px; min-height:55px; padding:7px 3px; display:flex; flex-direction:column; justify-content:center; align-items:center; transition:border-color .12s,background .12s; }
+    .chain[aria-pressed="true"] { border-color:#4c9666; background:#f0f7f0; box-shadow:inset 0 0 0 1px #4c9666; }
+    .wordmark { font-weight:850; font-size:17px; line-height:1; letter-spacing:-.8px; } .wordmark[data-brand="rema"] { font-size:12px; color:#0649a4; letter-spacing:-.6px; } .wordmark[data-brand="rema"] small { font-size:14px; display:block; line-height:1; } .wordmark[data-brand="kiwi"] { color:#298800; font-style:italic; font-size:20px; } .wordmark[data-brand="extra"] { color:#e21232; font-style:italic; } .wordmark[data-brand="meny"] { color:#a11925; } .wordmark[data-brand="spar"] { color:#c41627; font-size:16px; letter-spacing:0; }
+    .categories { display:flex; gap:7px; flex-wrap:wrap; margin:0 0 17px; } .category { padding:9px 12px; font-size:12px; font-weight:600; border-radius:8px; background:#f3f5f2; min-height:37px; } .category[aria-pressed="true"] { color:#fff; background:var(--green); }
+    .section-top { display:flex; justify-content:space-between; align-items:center; gap:8px; margin:0 0 12px; } h1 { font-size:21px; line-height:1.2; letter-spacing:-.65px; font-weight:750; } h2 { font-size:17px; letter-spacing:-.35px; } .subtle { color:var(--muted); font-size:11px; line-height:1.4; } .section-top .subtle { white-space:nowrap; } .list-tools { display:flex; align-items:center; gap:10px; } .share-button { display:grid; place-items:center; width:44px; height:44px; border-radius:12px; color:var(--green); background:var(--soft); transition:background .15s, transform .1s; } .share-button:hover { background:#dcefe1; } .share-button:active { transform:scale(.94); } .share-button:disabled { opacity:.4; pointer-events:none; }
+    .offer-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:13px 11px; }
+    .offer { min-width:0; border:1px solid var(--line); border-radius:13px; overflow:hidden; background:#fff; }
+    .offer-image { height:162px; width:100%; padding:0; display:block; position:relative; background:#f5f5f1; overflow:hidden; } .offer-image img { display:block; width:100%; height:100%; object-fit:contain; }
+    .offer-body { padding:11px; } .offer-chain { color:var(--green); font-size:10px; font-weight:750; letter-spacing:.2px; margin-bottom:4px; } .offer h3 { font-size:14px; font-weight:650; line-height:1.3; } .pack { color:var(--muted); font-size:11px; line-height:1.4; margin-top:3px; min-height:30px; }
+    .price-row { display:flex; gap:5px; justify-content:space-between; align-items:center; margin:8px 0 5px; } .price { font-size:27px; font-weight:800; line-height:1.1; letter-spacing:-1.3px; font-variant-numeric:tabular-nums; } .price sup { font-size:15px; vertical-align:top; position:relative; top:3px; margin-left:1px; letter-spacing:-.4px; } .price-basis { font-size:10px; color:var(--muted); margin-top:3px; } .add { border-radius:50%; width:34px; height:34px; background:var(--soft); color:var(--green); flex-shrink:0; display:grid; place-items:center; } .add svg { width:18px; height:18px; } .add[aria-pressed="true"] { background:var(--green); color:#fff; }
+    .unit { font-size:10px; color:var(--muted); } .validity { font-size:10px; color:var(--muted); margin-top:9px; padding-top:8px; border-top:1px solid var(--line); display:flex; justify-content:space-between; gap:5px; } .source-link { color:var(--green); font-size:10px; padding:0; text-decoration:underline; text-underline-offset:2px; }
+    .member-price { display:block; color:var(--green); font-size:11px; font-weight:650; margin-top:4px; }
+    .price-basis,.unit { font-size:11px; }
+    .section-note { color:var(--muted); font-size:11px; margin:7px 0 17px; line-height:1.45; }
+    .toolbar { display:flex; gap:8px; align-items:center; justify-content:space-between; margin-bottom:15px; } .text-button { color:var(--green); font-size:12px; padding:7px 0; display:flex; align-items:center; gap:5px; } .text-button svg { width:15px; height:15px; }
+    .publications { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:21px 14px; }
+    .publication { display:block; padding:0; text-align:left; min-width:0; } .pub-cover { aspect-ratio:2/3; background:#f3f4f1; border-radius:7px; overflow:hidden; border:1px solid #e5e9e5; box-shadow:2px 3px 0 #e9ece6; } .pub-cover img { width:100%; height:100%; display:block; object-fit:contain; background:#fff; }
+    .pub-label { display:flex; justify-content:space-between; gap:6px; margin-top:10px; font-size:13px; font-weight:650; align-items:center; } .pub-label svg { width:14px; height:14px; color:#87938b; } .pub-dates { color:var(--green); font-size:11px; margin-top:3px; } .pub-region { color:var(--muted); font-size:10px; margin-top:2px; line-height:1.4; }
+    .bottom-nav { position:fixed; z-index:5; bottom:0; left:50%; transform:translateX(-50%); width:min(100%,480px); display:grid; grid-template-columns:repeat(3,1fr); background:rgba(255,255,255,.97); border-top:1px solid var(--line); padding:9px 12px calc(10px + env(safe-area-inset-bottom)); }
+    .nav-item { display:flex; align-items:center; flex-direction:column; gap:4px; color:#7d8880; padding:4px; min-height:44px; font-size:10px; position:relative; } .nav-item[aria-current="page"] { color:var(--green); font-weight:700; } .nav-item svg { width:22px; height:22px; } .nav-count { position:absolute; top:0; left:calc(50% + 6px); background:var(--green); color:#fff; font-size:9px; padding:1px 5px; border-radius:8px; }
+    .empty { padding:30px 0; color:var(--muted); font-size:13px; grid-column:1/-1; line-height:1.6; } .notice { color:var(--muted); font-size:10px; line-height:1.6; margin:23px 0 4px; } .toast { position:fixed; bottom:92px; left:50%; transform:translateX(-50%); max-width:calc(100% - 36px); background:#243d2e; color:#fff; padding:10px 16px; font-size:12px; border-radius:25px; z-index:9; text-align:center; }
+    .list-group { border-bottom:1px solid var(--line); padding:17px 0; } .list-group h2 { font-size:14px; color:var(--green); margin-bottom:5px; } .list-row { display:flex; align-items:center; justify-content:space-between; gap:10px; padding:12px 0; } .list-row img { width:52px; height:60px; object-fit:contain; border-radius:7px; background:#f3f5f2; } .list-info { flex:1; font-size:13px; } .list-info p { margin-top:3px; } .remove { padding:8px; color:var(--muted); } .remove svg { width:17px; height:17px; }
+    dialog { border:0; border-radius:18px; padding:0; width:calc(100% - 28px); max-width:440px; color:#19231e; background:#fff; box-shadow:0 15px 60px #0003; } dialog::backdrop { background:#15251c80; } .dialog-content { padding:22px; } .dialog-head { display:flex; gap:12px; align-items:center; justify-content:space-between; margin-bottom:16px; } .icon-button { display:grid; place-items:center; width:40px; height:40px; border-radius:50%; flex-shrink:0; } .icon-button:hover { background:#f0f3ef; } .dialog-copy { font-size:13px; line-height:1.65; color:var(--muted); } .dialog-copy a { color:var(--green); } .pref { display:flex; align-items:center; justify-content:space-between; gap:12px; padding:13px 0; border-bottom:1px solid var(--line); font-size:14px; } .pref input { width:20px; height:20px; accent-color:var(--green); } .primary { width:100%; padding:13px; border-radius:10px; background:var(--green); color:#fff; font-size:14px; font-weight:600; margin-top:18px; }
+    .reader { max-width:780px; width:100%; height:100dvh; max-height:100dvh; border-radius:0; margin:0 auto; } .reader-shell { display:flex; flex-direction:column; height:100%; } .reader-top { display:flex; align-items:center; justify-content:space-between; gap:8px; padding:10px 12px; border-bottom:1px solid var(--line); flex-shrink:0; } .reader-title { min-width:0; flex:1; } .reader-title strong { font-size:14px; display:block; } .reader-title small { color:var(--muted); font-size:10px; } .reader-top a { font-size:12px; color:var(--green); text-decoration:none; padding:9px; white-space:nowrap; }
+    .reader-viewport { flex:1; min-height:0; overflow:auto; background:#e7eae6; overscroll-behavior:contain; touch-action:pan-x pan-y; overflow-anchor:none; } .reader-pages { position:relative; width:100%; } .reader-sheet { margin:0; background:#fff; } .reader-sheet + .reader-sheet { margin-top:8px; } .reader-page { width:100%; height:auto; display:block; max-width:none; user-select:none; -webkit-user-select:none; } .reader-bottom { padding:10px 15px calc(10px + env(safe-area-inset-bottom)); display:flex; align-items:center; justify-content:space-between; gap:12px; border-top:1px solid var(--line); flex-shrink:0; font-size:11px; color:var(--muted); } .reader-bottom output { white-space:nowrap; font-variant-numeric:tabular-nums; } .reader-bottom { padding:6px 8px calc(6px + env(safe-area-inset-bottom)); } .reader-bottom .reader-title { display:flex; flex-direction:column; align-items:center; text-align:center; line-height:1.3; } .reader-bottom .reader-title strong { font-size:14px; color:#19231e; } .reader-bottom .reader-title output { font-size:12px; } .reader-bottom .reader-back { width:44px; height:44px; color:#19231e; } .reader-bottom a { min-width:44px; padding:12px 8px; font-size:13px; color:var(--green); text-decoration:none; white-space:nowrap; text-align:right; }
+    .reader-zoom { display:flex; align-items:center; gap:4px; padding:4px 12px; border-bottom:1px solid var(--line); flex-shrink:0; } .reader-zoom button { min-width:44px; height:44px; border-radius:8px; background:var(--soft); color:var(--green); font-size:22px; } .reader-zoom .zoom-reset { min-width:70px; font-size:14px; font-variant-numeric:tabular-nums; } .reader-zoom small { margin-left:auto; max-width:150px; padding-left:8px; color:var(--muted); font-size:12px; line-height:1.4; }
+    .source-meta { padding:8px 15px; background:#fafbf9; font-size:10px; color:var(--muted); border-bottom:1px solid var(--line); } .source-meta a { color:var(--green); } .sr { position:absolute; height:1px; width:1px; overflow:hidden; clip:rect(0,0,0,0); }
+    @media(min-width:600px) { .app { margin:22px auto; min-height:calc(100svh - 44px); border-radius:24px 24px 0 0; box-shadow:0 8px 55px #223d2710; border:1px solid #e0e6df; } .bottom-nav { border-inline:1px solid #e0e6df; } .reader { height:calc(100dvh - 40px); max-height:calc(100dvh - 40px); margin:20px auto; border-radius:13px; } }
+    @media(max-width:350px) { .main { padding-inline:13px; } .topbar { padding-inline:15px; } .brand { font-size:23px; } .chains { gap:5px; } .wordmark { font-size:15px; } .category { padding:9px 10px; font-size:11px; } .offer-image { height:145px; } .price { font-size:24px; } .offer-body { padding:9px; } .add { width:32px; height:32px; } }
+    @media(pointer:coarse) { .add { width:40px; height:40px; } .category,.text-button { min-height:44px; } }
+    .reader-sheet { position:relative; }
+    .flyer-product { position:absolute; display:block; padding:0; background:transparent; border:0; border-radius:8px; touch-action:pan-x pan-y; }
+    .flyer-product:hover { box-shadow:inset 0 0 0 1px #19714455; }
+    .flyer-product[data-saved="true"]::after { content:'✓'; position:absolute; top:6px; left:6px; display:grid; place-items:center; width:24px; height:24px; border-radius:50%; background:var(--green); color:#fff; font-size:14px; font-weight:700; line-height:1; border:2px solid #fff; box-shadow:0 2px 6px #0003; pointer-events:none; }
+    .flyer-product { transition:transform .25s cubic-bezier(.2,.8,.3,1.2), box-shadow .25s ease; background-repeat:no-repeat; }
+    .flyer-product:focus-visible { outline:3px solid var(--green); outline-offset:-3px; }
+    .flyer-product[data-active="true"] { z-index:3; transform:scale(1.1); border-radius:10px; box-shadow:0 12px 32px #0006; outline:none; background-color:#fff; }
+    @media (prefers-reduced-motion:reduce) { .flyer-product { transition:none; } }
+    .quick-product { position:fixed; inset:0; margin:auto; height:fit-content; width:calc(100% - 32px); max-width:380px; border-radius:20px; padding:0; overflow:hidden; box-shadow:0 18px 70px #10251b55; }
+    .quick-product::backdrop { background:#12241c35; }
+    .quick-product[open] { animation:quick-appear .16s ease-out; }
+    .quick-header { display:flex; align-items:center; gap:12px; padding:16px; border-bottom:1px solid var(--line); }
+    .quick-photo { width:48px; height:58px; object-fit:contain; border-radius:7px; background:#f4f6f2; flex-shrink:0; }
+    .quick-context { flex:1; min-width:0; } .quick-context h2 { font-size:17px; line-height:1.3; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; }
+    .quick-context p { font-size:13px; color:var(--muted); margin-top:5px; line-height:1.4; }
+    .quick-header .icon-button { align-self:flex-start; width:32px; height:32px; margin:-5px -5px 0 0; }
+    .quick-options { display:grid; grid-template-columns:1fr 1fr; gap:1px; background:var(--line); }
+    .quick-option { display:flex; flex-direction:column; align-items:center; justify-content:center; gap:7px; min-height:124px; padding:16px 8px; background:#f7f9f5; color:#213a2a; }
+    .quick-option strong { font-size:17px; line-height:1.2; } .quick-option small { font-size:13px; line-height:1.3; }
+    .quick-symbol { display:grid; place-items:center; width:36px; height:36px; border:1.5px solid currentColor; border-radius:50%; font-size:27px; line-height:1; margin-bottom:2px; }
+    .quick-info .quick-symbol { font-family:Georgia,serif; font-size:24px; font-weight:700; }
+    .quick-add { background:var(--green); color:#fff; }
+    .quick-option:hover { filter:brightness(.97); } .quick-option:focus-visible { outline-offset:-4px; outline-color:#d3b349; }
+    @keyframes quick-appear { from { opacity:0; transform:scale(.96); } to { opacity:1; transform:scale(1); } }
+    .price.is-label { font-size:18px; letter-spacing:-.4px; } .product-price.is-label { font-size:25px; line-height:1.3; }
+    .reader-bottom .overlay-key { display:flex; gap:5px; align-items:center; color:var(--green); }
+    .product-sheet { position:fixed; inset:auto 0 0; margin:0 auto; width:100%; max-width:580px; max-height:88dvh; border-radius:24px 24px 0 0; overflow:hidden; }
+    .product-sheet[open] { animation:product-rise .24s ease-out; }
+    .product-sheet::backdrop { background:#13231b75; }
+    .product-sheet-shell { display:flex; flex-direction:column; max-height:88dvh; }
+    .sheet-grip { width:40px; height:4px; border-radius:5px; background:#d4dcd5; margin:10px auto 2px; flex-shrink:0; }
+    .product-sheet-header { display:flex; align-items:center; justify-content:space-between; gap:12px; padding:8px 20px 12px; flex-shrink:0; border-bottom:1px solid var(--line); }
+    .product-sheet-header p { font-size:12px; color:var(--green); font-weight:650; margin-bottom:5px; }
+    .product-sheet-header h2 { font-size:23px; line-height:1.2; letter-spacing:-.6px; }
+    .product-sheet-body { overflow:auto; overscroll-behavior:contain; min-height:0; padding:18px 20px 22px; }
+    .product-summary { display:grid; grid-template-columns:125px minmax(0,1fr); gap:18px; align-items:center; }
+    .product-photo { width:125px; height:150px; object-fit:contain; border-radius:12px; background:#f4f6f2; }
+    .product-pack { font-size:14px; color:var(--muted); line-height:1.5; margin-bottom:10px; }
+    .product-price { font-size:32px; font-weight:800; line-height:1.1; letter-spacing:-1px; }
+    .product-price sup { font-size:18px; vertical-align:top; position:relative; top:3px; }
+    .product-price small { display:block; font-size:13px; font-weight:400; color:var(--muted); letter-spacing:0; margin-top:5px; }
+    .product-unit { font-size:13px; color:var(--muted); margin-top:9px; }
+    .product-facts { display:grid; grid-template-columns:85px minmax(0,1fr); gap:9px 12px; margin:20px 0 12px; font-size:14px; line-height:1.45; }
+    .product-facts dt { color:var(--muted); } .product-facts dd { margin:0; }
+    .product-note { font-size:14px; line-height:1.6; background:#f3f6f1; border-radius:10px; padding:12px; }
+    .product-source { display:inline-flex; align-items:center; min-height:44px; padding:8px 0; color:var(--green); font-size:14px; text-decoration:underline; text-underline-offset:3px; }
+    .related-heading { font-size:17px; margin:16px 0 12px; }
+    .related-products { display:flex; gap:12px; overflow-x:auto; padding:0 2px 8px; scroll-snap-type:x proximity; }
+    .related-product { flex:0 0 116px; text-align:left; padding:0; scroll-snap-align:start; }
+    .related-product img { display:block; width:116px; height:88px; object-fit:contain; background:#f5f6f3; border:1px solid var(--line); border-radius:9px; margin-bottom:7px; }
+    .related-product small { color:var(--green); font-size:11px; display:block; margin-bottom:3px; }
+    .related-product strong { display:block; font-size:13px; line-height:1.3; }
+    .related-product span { display:block; margin-top:5px; font-size:14px; font-weight:700; }
+    .product-sheet-footer { border-top:1px solid var(--line); padding:12px 20px calc(12px + env(safe-area-inset-bottom)); flex-shrink:0; background:white; }
+    .product-sheet-footer .primary { margin:0; min-height:48px; display:flex; align-items:center; justify-content:center; gap:8px; font-size:16px; }
+    .product-sheet-footer .primary[aria-pressed="true"] { background:var(--soft); color:var(--green); }
+    @keyframes product-rise { from { transform:translateY(100%); } to { transform:translateY(0); } }
+    @media(max-width:350px) { .product-summary { grid-template-columns:105px minmax(0,1fr); gap:12px; } .product-photo { width:105px; height:130px; } .product-sheet-header,.product-sheet-body { padding-inline:16px; } .product-sheet-header h2 { font-size:21px; } }
+    @media(prefers-reduced-motion:reduce) { * { transition:none!important; animation:none!important; } }
+  </style>
+</head>
+<body>
+<div class="app">
+  <header class="topbar"><div class="brand"><span class="brand-symbol" aria-hidden="true"><b></b><b></b><b></b><b></b></span>matjakta</div><button type="button" class="location" data-action="area"><span>Oslo</span><i data-lucide="map-pin" aria-hidden="true"></i></button></header>
+  <main class="main">
+    <section id="deals-panel" aria-label="Utvalgte tilbud">
+      <div class="search" role="search"><i data-lucide="search" aria-hidden="true"></i><label class="sr" for="search">Søk på tvers av butikkene</label><input id="search" type="search" placeholder="Søk etter matvarer …" autocomplete="off" maxlength="100"><button type="button" class="clear" data-action="clear" hidden>Tøm</button></div>
+      <div class="toolbar"><span class="subtle" id="preferred-count"></span><button type="button" class="text-button" data-action="preferences"><i data-lucide="sliders-horizontal" aria-hidden="true"></i>Mine butikker</button></div>
+      <div class="chains" id="chains" role="group" aria-label="Butikker"></div>
+      <nav class="categories" aria-label="Matkategorier"><button type="button" class="category" data-category="dinner" aria-pressed="true">Middagsmat</button><button type="button" class="category" data-category="basics" aria-pressed="false">Basisvarer</button><button type="button" class="category" data-category="produce" aria-pressed="false">Frukt & grønt</button><button type="button" class="category" data-category="all" aria-pressed="false">Alle</button></nav>
+      <div class="section-top"><h1 id="deals-title">Middag på tilbud</h1><span class="subtle" id="deal-count"></span></div>
+      <div class="offer-grid" id="offers"></div>
+      <div class="notice">Utvalgt fra originale kundeaviser, uke 50, 2026.<br>Et utvalg priser fra avisene. Se kilde og vilkår før du handler.</div>
+    </section>
+    <section id="flyers-panel" aria-label="Tilbudsaviser" hidden>
+      <div class="section-top"><h1>Tilbudsaviser</h1><span class="subtle">Uke 50</span></div>
+      <div class="toolbar"><span class="subtle" id="publication-count"></span><button type="button" class="text-button" data-action="preferences"><i data-lucide="sliders-horizontal" aria-hidden="true"></i>Mine butikker</button></div>
+      <div class="publications" id="publications"></div>
+      <p class="notice">Originale aviser hentet 7. desember 2026.<br>Dataprøve for Oslo / Østlandet. Region og gyldighet vises per avis.</p>
+    </section>
+    <section id="list-panel" aria-label="Handleliste" hidden><div class="section-top"><h1>Handlelisten din</h1><div class="list-tools"><span class="subtle" id="list-count"></span><button type="button" class="share-button" data-action="share" aria-label="Del handlelisten" title="Del handlelisten"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.5 5H7.5A3 3 0 0 0 4.5 8v8.5a3 3 0 0 0 3 3H16a3 3 0 0 0 3-3v-3"/><path d="M15 4.5h4.5V9"/><path d="M19.5 4.5c-5 .4-8.6 3.4-9.5 9"/></svg></button></div></div><div id="shopping-list"></div></section>
+  </main>
+  <nav class="bottom-nav" aria-label="Hovedmeny"><button type="button" class="nav-item" data-view="deals" aria-current="page"><i data-lucide="tag" aria-hidden="true"></i>Utvalgte tilbud</button><button type="button" class="nav-item" data-view="flyers"><i data-lucide="book-open" aria-hidden="true"></i>Tilbudsaviser</button><button type="button" class="nav-item" data-view="list"><i data-lucide="shopping-basket" aria-hidden="true"></i>Handleliste<span class="nav-count" id="nav-count" hidden>0</span></button></nav>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+<dialog id="area-dialog" aria-labelledby="area-title"><div class="dialog-content"><div class="dialog-head"><h2 id="area-title">Oslo / Østlandet</h2><button type="button" class="icon-button" data-close="area-dialog" aria-label="Lukk"><i data-lucide="x"></i></button></div><p class="dialog-copy">Denne versjonen bruker ekte kundeaviser hentet 7. desember 2026. KIWI og SPAR er hentet med postnummer <strong>0150</strong>, Extra viser <strong>Øst-utgaven</strong>, REMA viser den nasjonale avisen, og MENY sin publiserte standardutgave.</p><p class="dialog-copy" style="margin-top:12px">Andre steder er ikke koblet til i denne dataprøven. Se region og dato i hver avis.</p><button type="button" class="primary" data-close="area-dialog">Vis tilbudene</button></div></dialog>
+<dialog id="preferences-dialog" aria-labelledby="preferences-title"><div class="dialog-content"><div class="dialog-head"><h2 id="preferences-title">Mine butikker</h2><button type="button" class="icon-button" data-close="preferences-dialog" aria-label="Lukk"><i data-lucide="x"></i></button></div><div id="preferences"></div><button type="button" class="primary" data-close="preferences-dialog">Ferdig</button></div></dialog>
+<dialog class="reader" id="reader" aria-label="Les original tilbudsavis"><div class="reader-shell"><div class="reader-viewport" id="reader-viewport" tabindex="0" role="region" aria-label="Hele tilbudsavisen. Rull for å lese, knip eller bruk pluss og minus for å zoome."><div class="reader-pages" id="reader-pages"></div></div><footer class="reader-bottom"><button type="button" class="icon-button reader-back" data-close="reader" aria-label="Lukk tilbudsavis"><i data-lucide="arrow-left"></i></button><div class="reader-title"><strong id="reader-title"></strong><output id="reader-position" aria-live="polite"></output></div><a id="pdf-link" target="_blank" rel="noopener">PDF ↗</a></footer></div></dialog>
+<script src="assets/lucide.min.js"></script>
+<dialog class="quick-product" id="product-actions" aria-labelledby="quick-title"><div class="quick-card"><header class="quick-header"><img class="quick-photo" id="quick-photo" alt=""><div class="quick-context"><h2 id="quick-title"></h2><p id="quick-price"></p></div><button type="button" class="icon-button" data-close="product-actions" aria-label="Lukk produktvalg"><i data-lucide="x" aria-hidden="true"></i></button></header><div class="quick-options"><button type="button" class="quick-option quick-info" id="quick-info" data-product-info="" autofocus><span class="quick-symbol" aria-hidden="true">i</span><strong>Mer info</strong><small>Pris og detaljer</small></button><button type="button" class="quick-option quick-add" id="quick-add" data-quick-save="" aria-pressed="false"></button></div></div></dialog>
+<dialog class="product-sheet" id="product-sheet" aria-labelledby="product-title"><div class="product-sheet-shell"><div class="sheet-grip" aria-hidden="true"></div><header class="product-sheet-header"><div><p id="product-chain"></p><h2 id="product-title"></h2></div><button type="button" class="icon-button" data-close="product-sheet" aria-label="Lukk produktinformasjon" autofocus><i data-lucide="x" aria-hidden="true"></i></button></header><div class="product-sheet-body" id="product-body"></div><footer class="product-sheet-footer"><button type="button" class="primary" id="product-save" data-product-save="" aria-pressed="false"></button></footer></div></dialog>
+<script src="data.js"></script>
+<script>
+(()=>{
+  const data=window.MATKUPP_DATA;
+  const $=selector=>document.querySelector(selector);
+  const esc=value=>String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const byId=id=>data.offers.find(o=>o.id===id);
+  const source=id=>data.sources.find(s=>s.id===id);
+  let stored={};try{stored=JSON.parse(localStorage.getItem('matkupp-app-v2')||'{}')||{};}catch{}
+  const state={view:['deals','flyers','list'].includes(stored.view)?stored.view:'deals',category:'dinner',chain:'all',query:'',saved:Array.isArray(stored.saved)?stored.saved.filter(id=>byId(id)):[],preferred:Array.isArray(stored.preferred)?stored.preferred.filter(id=>source(id)):data.sources.map(s=>s.id),reader:null,page:1,zoom:false};
+  const titles={dinner:'Middag på tilbud',basics:'Fyll opp kjøleskapet',produce:'Frukt & grønt',all:'Utvalgte fra avisene'};
+  const money=value=>value.toLocaleString('nb-NO',{minimumFractionDigits:2,maximumFractionDigits:2});
+  const priceHTML=value=>{const [whole,decimal]=money(value).split(',');return `${whole}<sup>${decimal}</sup>`;};
+  const hasPrice=offer=>typeof offer.price==='number'&&Number.isFinite(offer.price);
+  const offerPriceHTML=offer=>hasPrice(offer)?priceHTML(offer.price):esc(offer.offerLabel);
+  const offerPriceText=offer=>hasPrice(offer)?`${money(offer.price)} ${offer.amount}`:offer.offerLabel;
+  const fold=value=>value.toLocaleLowerCase('nb-NO').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replaceAll('ø','o').replaceAll('æ','ae');
+  const wordmark=s=>`<span class="wordmark" data-brand="${s.id}">${s.id==='rema'?'REMA<small>1000</small>':esc(s.label)}</span>`;
+  const icons=()=>window.lucide?.createIcons();
+  function persist(){try{localStorage.setItem('matkupp-app-v2',JSON.stringify({view:state.view,saved:state.saved,preferred:state.preferred}));}catch{}}
+  function shareList(){const text='Handleliste fra Matjakta:\n'+state.saved.map(byId).filter(Boolean).map(o=>`• ${o.name} – ${source(o.chain).name}, ${offerPriceText(o)}`).join('\n');if(navigator.share)navigator.share({title:'Handleliste',text}).catch(()=>{});else notify('Deling kommer snart');}
+  let toastTimer;function notify(text){$('#toast').textContent=text;$('#toast').hidden=false;clearTimeout(toastTimer);toastTimer=setTimeout(()=>$('#toast').hidden=true,2300);}
+  function results(){
+    const words=fold(state.query.trim()).split(/\s+/).filter(Boolean);
+    const matches=data.offers.filter(o=>(!o.flyerOnly||words.length)&&state.preferred.includes(o.chain)&&(state.chain==='all'||state.chain===o.chain)&&(words.length||state.category==='all'||o.category===state.category)&&words.every(word=>fold(`${o.name} ${o.brand} ${o.pack}`).includes(word)));
+    // Keep the first screen useful for choosing a store as the catalog grows.
+    const queues=data.sources.map(s=>matches.filter(o=>o.chain===s.id));const mixed=[];
+    for(let row=0;queues.some(queue=>row<queue.length);row++)for(const queue of queues)if(queue[row])mixed.push(queue[row]);
+    return mixed;
+  }
+  function renderOffers(){
+    $('#preferred-count').textContent=`${state.preferred.length} ${state.preferred.length===1?'butikk':'butikker'} valgt`;
+    const offers=results();$('#deals-title').textContent=state.query.trim()?`Søk: ${state.query.trim()}`:titles[state.category];$('#deal-count').textContent=`${offers.length} tilbud`;
+    $('.clear').hidden=!state.query;document.querySelectorAll('[data-category]').forEach(button=>button.setAttribute('aria-pressed',String(!state.query.trim()&&button.dataset.category===state.category)));
+    $('#chains').innerHTML=data.sources.filter(s=>state.preferred.includes(s.id)).map(s=>`<button type="button" class="chain" data-chain="${s.id}" aria-pressed="${state.chain===s.id}" aria-label="${state.chain===s.id?'Vis alle butikker':'Vis tilbud fra '+esc(s.name)}">${wordmark(s)}</button>`).join('');
+    $('#offers').innerHTML=offers.map(o=>`<article class="offer"><button type="button" class="offer-image" data-open="${o.chain}" data-page="${o.page}" aria-label="Se ${esc(o.name)} i originalavisen"><img src="${o.image}" alt="Utsnitt fra ${esc(source(o.chain).name)} sin kundeavis" loading="lazy"></button><div class="offer-body"><p class="offer-chain">${esc(source(o.chain).name)}</p><h3>${esc(o.name)}</h3><p class="pack">${esc([o.brand,o.pack].filter(Boolean).join(' · '))}</p><div class="price-row"><div><div class="price ${hasPrice(o)?'':'is-label'}">${offerPriceHTML(o)}</div><div class="price-basis">${esc(o.amount)}</div>${o.member?'<span class="member-price">Medlemspris</span>':''}</div><button type="button" class="add" data-save="${o.id}" aria-pressed="${state.saved.includes(o.id)}" aria-label="${state.saved.includes(o.id)?'Fjern':'Legg til'} ${esc(o.name)} ${state.saved.includes(o.id)?'fra':'i'} handlelisten"><i data-lucide="${state.saved.includes(o.id)?'check':'plus'}" aria-hidden="true"></i></button></div>${o.unitPrice?`<p class="unit">${esc(o.unitPrice)}</p>`:''}<div class="validity"><span>${o.ends==='Uke 50'?'Uke 50':'Til '+esc(o.ends)}</span><button type="button" class="source-link" data-open="${o.chain}" data-page="${o.page}">Se i avis</button></div></div></article>`).join('')||'<p class="empty">Ingen tilbud i dette utvalget. Prøv en annen kategori eller butikk.<br><button type="button" class="text-button" data-action="preferences">Velg butikker</button></p>';
+    icons();
+  }
+  function renderFlyers(){
+    const publications=data.sources.filter(s=>state.preferred.includes(s.id));$('#publication-count').textContent=`${publications.length} originale aviser`;
+    $('#publications').innerHTML=publications.map(s=>`<button type="button" class="publication" data-open="${s.id}" data-page="1" aria-label="Les ${esc(s.name)} sin kundeavis, ${s.pages} sider"><div class="pub-cover"><img src="${s.cover}" alt="Forsiden til ${esc(s.name)} sin ekte kundeavis, uke 50" loading="lazy"></div><div class="pub-label"><span>${esc(s.name)}</span><i data-lucide="chevron-right" aria-hidden="true"></i></div><p class="pub-dates">${esc(s.dates)} · ${s.pages} sider</p><p class="pub-region">${esc(s.region)}</p></button>`).join('')||'<p class="empty">Ingen butikker valgt. Bruk Mine butikker for å vise avisene.</p>';icons();
+  }
+  function renderList(){
+    $('#nav-count').hidden=!state.saved.length;$('#nav-count').textContent=state.saved.length;$('#list-count').textContent=`${state.saved.length} varer`;$('[data-action="share"]').disabled=!state.saved.length;
+    $('#shopping-list').innerHTML=data.sources.map(s=>{const offers=state.saved.map(byId).filter(o=>o.chain===s.id);if(!offers.length)return '';return `<section class="list-group"><h2>${esc(s.name)}</h2>${offers.map(o=>`<div class="list-row"><img src="${o.image}" alt=""><div class="list-info"><strong>${esc(o.name)}</strong><p class="subtle">${esc(o.pack)} · ${esc(offerPriceText(o))}${o.member?' · Medlemspris':''}</p><button type="button" class="source-link" data-open="${s.id}" data-page="${o.page}">Se tilbud og vilkår i avisen</button></div><button type="button" class="remove" data-save="${o.id}" aria-label="Fjern ${esc(o.name)}"><i data-lucide="x" aria-hidden="true"></i></button></div>`).join('')}</section>`;}).join('')||'<p class="empty">Fant du noe som frister?<br>Trykk + på et tilbud for å lagre det her.</p>';icons();
+  }
+  function renderView(){for(const name of ['deals','flyers','list']){$('#'+name+'-panel').hidden=state.view!==name;const button=$(`[data-view="${name}"]`);if(state.view===name)button.setAttribute('aria-current','page');else button.removeAttribute('aria-current');}renderOffers();renderFlyers();renderList();}
+  function flyerProduct(offer){
+    const [left,top,right,bottom]=offer.bounds;
+    return `<button type="button" class="flyer-product" data-product="${offer.id}" data-saved="${state.saved.includes(offer.id)}" aria-label="Vis valg for ${esc(offer.name)}${state.saved.includes(offer.id)?' (i handlelisten)':''}" aria-haspopup="dialog" aria-controls="product-actions" aria-expanded="false" style="left:${left*100}%;top:${top*100}%;width:${(right-left)*100}%;height:${(bottom-top)*100}%"></button>`;
+  }
+  let quickOrigin=null,quickReturnTop=null,quickHome=null,quickHomeTimer=null,suppressProductClickUntil=0;
+  function clearQuickSelection(){if(quickReturnTop!==null){$('#reader-viewport').scrollTo({top:quickReturnTop,behavior:'smooth'});quickHome=quickReturnTop;quickReturnTop=null;clearTimeout(quickHomeTimer);quickHomeTimer=setTimeout(()=>quickHome=null,800);}if(quickOrigin){quickOrigin.setAttribute('aria-expanded','false');delete quickOrigin.dataset.active;}quickOrigin=null;}
+  function closeQuickActions(){clearQuickSelection();if($('#product-actions').open)$('#product-actions').close();}
+  function showQuickActions(id,origin){
+    const offer=byId(id);if(!offer)return;clearQuickSelection();quickOrigin=origin;
+    const [l,t,r,b]=offer.bounds,w=r-l,h=b-t,img=origin.parentElement.querySelector('.reader-page');
+    if(img){origin.style.backgroundImage=`url("${img.currentSrc||img.src}")`;origin.style.backgroundSize=`${100/w}% ${100/h}%`;origin.style.backgroundPosition=`${w<1?l/(1-w)*100:0}% ${h<1?t/(1-h)*100:0}%`;}
+    origin.setAttribute('aria-expanded','true');origin.dataset.active='true';
+    $('#quick-title').textContent=offer.name;$('#quick-price').textContent=`${source(offer.chain).name} · ${offerPriceText(offer)}`;$('#quick-photo').src=offer.image;
+    $('#quick-info').dataset.productInfo=id;$('#quick-add').dataset.quickSave=id;syncProductActions();
+    if(!$('#product-actions').open)$('#product-actions').showModal();
+    requestAnimationFrame(()=>{const v=$('#reader-viewport'),vr=v.getBoundingClientRect(),dr=$('#product-actions').getBoundingClientRect(),pr=origin.getBoundingClientRect();
+      // Measure against the reader's resting position, even if a scroll-back is still animating.
+      const base=quickHome??v.scrollTop,top=v.scrollTop+pr.top-vr.top,bottom=top+pr.height,dTop=dr.top-vr.top,dBottom=dr.bottom-vr.top;
+      if(bottom-base>dTop-12&&top-base<dBottom+12){quickReturnTop=base;v.scrollTo({top:Math.min(bottom-dTop+20,top-12),behavior:'smooth'});}});
+  }
+  $('#product-actions').addEventListener('click',event=>{if(event.target===$('#product-actions'))closeQuickActions();});
+  $('#product-actions').addEventListener('close',clearQuickSelection);
+  function syncProductActions(){
+    document.querySelectorAll('.flyer-product[data-product]').forEach(el=>{const offer=byId(el.dataset.product);if(!offer)return;const saved=state.saved.includes(offer.id);el.dataset.saved=String(saved);el.setAttribute('aria-label',`Vis valg for ${offer.name}${saved?' (i handlelisten)':''}`);});
+    document.querySelectorAll('[data-quick-save],[data-product-save]').forEach(button=>{
+      const offer=byId(button.dataset.quickSave||button.dataset.productSave);if(!offer)return;
+      const saved=state.saved.includes(offer.id);button.setAttribute('aria-pressed',String(saved));
+      button.setAttribute('aria-label',`${saved?'Fjern':'Legg til'} ${offer.name} ${saved?'fra':'i'} handlelisten`);
+      button.title=saved?'Fjern fra handlelisten':'Legg til i handlelisten';
+      if(button.hasAttribute('data-quick-save'))button.innerHTML=`<span class="quick-symbol" aria-hidden="true">${saved?'✓':'+'}</span><strong>${saved?'Lagt til':'Legg til'}</strong><small>${saved?'Fjern fra listen':'i handlelisten'}</small>`;
+      else button.textContent=saved?'✓ Lagt til · Fjern fra handlelisten':'+ Legg til i handlelisten';
+    });
+  }
+  function relatedOffers(offer){
+    const words=fold(offer.name).split(/[^a-z0-9]+/).filter(word=>word.length>3);
+    const key=other=>`${other.chain}/${fold(other.name)}/${fold(other.pack)}/${offerPriceText(other)}`;const seen=new Set([key(offer)]);
+    return data.offers.filter(other=>{const ident=key(other);if(seen.has(ident)||!state.preferred.includes(other.chain)||other.category!==offer.category)return false;seen.add(ident);return true;})
+      .map(other=>({offer:other,score:words.reduce((sum,word)=>sum+(fold(other.name).includes(word)?4:0),0)+(other.brand&&other.brand===offer.brand?2:0)+(other.chain===offer.chain?1:0)}))
+      .sort((a,b)=>b.score-a.score).slice(0,6).map(item=>item.offer);
+  }
+  function showProduct(id){
+    const offer=byId(id);if(!offer)return;closeQuickActions();const publication=source(offer.chain);const related=relatedOffers(offer);
+    $('#product-chain').textContent=`${publication.name} · Side ${offer.page} i kundeavisen`;
+    $('#product-title').textContent=offer.name;
+    $('#product-body').innerHTML=`<div class="product-summary"><img class="product-photo" src="${offer.image}" alt="${esc(offer.name)}, utsnitt fra kundeavisen"><div><p class="product-pack">${esc([offer.brand,offer.pack].filter(Boolean).join(' · '))}</p><p class="product-price ${hasPrice(offer)?'':'is-label'}">${offerPriceHTML(offer)}<small>${esc(offer.amount)}</small></p>${offer.member?'<p class="member-price">Medlemspris</p>':''}${offer.unitPrice?`<p class="product-unit">${esc(offer.unitPrice)}</p>`:''}</div></div><dl class="product-facts"><dt>Gyldighet</dt><dd>${offer.ends==='Uke 50'?'Uke 50, 2026':`Til og med ${esc(offer.ends)} 2026`}</dd><dt>Utgave</dt><dd>${esc(publication.region)}</dd></dl><p class="product-note">${esc(offer.note||'Pris og vilkår fra butikkens kundeavis.')}</p><button type="button" class="product-source" data-product-source="${offer.id}">Se i ${esc(publication.name)} sin avis · side ${offer.page}</button>${related.length?`<h3 class="related-heading">Relaterte produkter</h3><div class="related-products" aria-label="Relaterte produkter">${related.map(other=>`<button type="button" class="related-product" data-product-info="${other.id}" aria-label="Se ${esc(other.name)} fra ${esc(source(other.chain).name)}"><img src="${other.image}" alt="${esc(other.name)}" loading="lazy"><small>${esc(source(other.chain).name)}</small><strong>${esc(other.name)}</strong><span>${esc(offerPriceText(other))}</span></button>`).join('')}</div>`:''}`;
+    $('#product-save').dataset.productSave=id;syncProductActions();
+    $('#product-body').scrollTop=0;
+    if(!$('#product-sheet').open)$('#product-sheet').showModal();
+  }
+  $('#product-sheet').addEventListener('click',event=>{if(event.target===$('#product-sheet'))$('#product-sheet').close();});
+  $('#reader').addEventListener('close',()=>{closeQuickActions();if($('#product-sheet').open)$('#product-sheet').close();});
+  function openReader(id,page=1){
+    const s=source(id);if(!s)return;state.reader=id;state.page=Math.max(1,Math.min(Number(page)||1,s.pages));state.zoom=1;pinch=null;tap=null;lastTap=null;
+    closeQuickActions();
+    $('#reader-title').textContent=s.name;$('#pdf-link').href=s.pdf;$('#pdf-link').setAttribute('aria-label',`Åpne PDF for ${s.name}`);
+    $('#reader-pages').style.width='100%';
+    $('#reader-pages').innerHTML=Array.from({length:s.pages},(_,i)=>{const [width,height]=s.pageDimensions[i];const area=offer=>(offer.bounds[2]-offer.bounds[0])*(offer.bounds[3]-offer.bounds[1]);const offers=data.offers.filter(offer=>offer.chain===id&&offer.page===i+1&&offer.bounds).sort((a,b)=>area(b)-area(a));return `<figure class="reader-sheet" data-reader-page="${i+1}"><img class="reader-page" src="assets/${s.id}/${String(i+1).padStart(2,'0')}.jpg" width="${width}" height="${height}" loading="lazy" decoding="async" draggable="false" alt="${esc(s.name)}, original kundeavis uke 50, side ${i+1} av ${s.pages}">${offers.map(flyerProduct).join('')}</figure>`;}).join('');
+    syncProductActions();
+    updateZoomControls();
+    if(!$('#reader').open)$('#reader').showModal();
+    const target=$(`[data-reader-page="${state.page}"]`);$('#reader-viewport').scrollTo({top:target.offsetTop,left:0,behavior:'instant'});updateReaderPosition();$('#reader-viewport').focus({preventScroll:true});
+  }
+  function updateReaderPosition(){
+    if(!state.reader||!$('#reader').open)return;
+    const viewport=$('#reader-viewport');const marker=viewport.scrollTop+Math.min(160,viewport.clientHeight*.25);
+    const sheets=$('#reader-pages').children;let low=0,high=sheets.length-1;
+    if(viewport.scrollTop+viewport.clientHeight>=viewport.scrollHeight-2)low=high;
+    while(low<high){const mid=Math.ceil((low+high)/2);if(sheets[mid].offsetTop<=marker)low=mid;else high=mid-1;}
+    state.page=low+1;const label=`Side ${state.page} av ${source(state.reader).pages}`;if($('#reader-position').textContent!==label)$('#reader-position').textContent=label;
+  }
+  function updateZoomControls(){}
+  function readerAnchor(x,y){
+    const viewport=$('#reader-viewport');const sheets=[...$('#reader-pages').children];
+    const sheet=sheets.findLast(s=>s.offsetTop<=viewport.scrollTop+y)||sheets[0];
+    return {sheet,fraction:(viewport.scrollTop+y-sheet.offsetTop)/sheet.offsetHeight,horizontal:(viewport.scrollLeft+x)/$('#reader-pages').offsetWidth,x,y};
+  }
+  function setReaderZoom(zoom,anchor,x=anchor.x,y=anchor.y){
+    if(!state.reader||!$('#reader').open)return;
+    state.zoom=Math.max(1,Math.min(4,zoom));$('#reader-pages').style.width=`${state.zoom*100}%`;
+    const viewport=$('#reader-viewport');viewport.scrollTo({top:anchor.sheet.offsetTop+anchor.fraction*anchor.sheet.offsetHeight-y,left:anchor.horizontal*$('#reader-pages').offsetWidth-x,behavior:'instant'});
+    updateZoomControls();updateReaderPosition();
+  }
+  function zoomBy(delta){const v=$('#reader-viewport');setReaderZoom(state.zoom+delta,readerAnchor(v.clientWidth/2,Math.min(160,v.clientHeight*.25)));}
+  const readerViewport=$('#reader-viewport');let pinch=null,tap=null,lastTap=null;
+  function touchPoint(touches){const r=readerViewport.getBoundingClientRect();return {x:(touches[0].clientX+touches[1].clientX)/2-r.left,y:(touches[0].clientY+touches[1].clientY)/2-r.top,distance:Math.hypot(touches[0].clientX-touches[1].clientX,touches[0].clientY-touches[1].clientY)};}
+  readerViewport.addEventListener('touchstart',event=>{
+    if(event.touches.length===2){event.preventDefault();suppressProductClickUntil=Date.now()+500;const p=touchPoint(event.touches);pinch={...p,zoom:state.zoom,anchor:readerAnchor(p.x,p.y)};tap=null;lastTap=null;}
+    else if(event.touches.length===1&&!event.target.closest('button')){const t=event.touches[0];tap={x:t.clientX,y:t.clientY,time:Date.now()};}
+  },{passive:false});
+  readerViewport.addEventListener('touchmove',event=>{
+    if(pinch&&event.touches.length===2){event.preventDefault();const p=touchPoint(event.touches);setReaderZoom(pinch.zoom*p.distance/Math.max(1,pinch.distance),pinch.anchor,p.x,p.y);}
+    else if(tap&&event.touches.length){const t=event.touches[0];if(Math.hypot(t.clientX-tap.x,t.clientY-tap.y)>10)tap=null;}
+  },{passive:false});
+  readerViewport.addEventListener('touchend',event=>{
+    if(pinch){suppressProductClickUntil=Date.now()+350;pinch=null;tap=null;return;}
+    if(tap&&event.touches.length===0&&Date.now()-tap.time<250){
+      if(lastTap&&Date.now()-lastTap.time<350&&Math.hypot(tap.x-lastTap.x,tap.y-lastTap.y)<30){event.preventDefault();const r=readerViewport.getBoundingClientRect();setReaderZoom(state.zoom>1?1:2,readerAnchor(tap.x-r.left,tap.y-r.top));lastTap=null;}
+      else lastTap=tap;
+    }tap=null;
+  },{passive:false});
+  readerViewport.addEventListener('touchcancel',()=>{pinch=null;tap=null;lastTap=null;});
+  readerViewport.addEventListener('dblclick',event=>{if(event.target.closest('button'))return;event.preventDefault();const r=readerViewport.getBoundingClientRect();setReaderZoom(state.zoom>1?1:2,readerAnchor(event.clientX-r.left,event.clientY-r.top));});
+  readerViewport.addEventListener('wheel',event=>{if(!event.ctrlKey)return;event.preventDefault();const r=readerViewport.getBoundingClientRect();setReaderZoom(state.zoom*Math.exp(-event.deltaY*.005),readerAnchor(event.clientX-r.left,event.clientY-r.top));},{passive:false});
+  readerViewport.addEventListener('keydown',event=>{if(event.target.closest('button'))return;if(['+','=','-','0'].includes(event.key)){event.preventDefault();if(event.key==='0')zoomBy(1-state.zoom);else zoomBy(event.key==='-'?-.25:.25);}});
+  function showPreferences(){$('#preferences').innerHTML=data.sources.map(s=>`<label class="pref"><span>${esc(s.name)}</span><input type="checkbox" data-preferred="${s.id}" ${state.preferred.includes(s.id)?'checked':''}></label>`).join('');$('#preferences-dialog').showModal();}
+  $('#search').addEventListener('input',event=>{state.query=event.target.value;renderOffers();});
+  let scrollFrame=null;$('#reader-viewport').addEventListener('scroll',()=>{if(scrollFrame!==null)return;scrollFrame=requestAnimationFrame(()=>{scrollFrame=null;updateReaderPosition();});},{passive:true});
+  document.addEventListener('change',event=>{const id=event.target.dataset.preferred;if(!id)return;state.preferred=event.target.checked?[...new Set([...state.preferred,id])]:state.preferred.filter(x=>x!==id);if(!state.preferred.includes(state.chain))state.chain='all';persist();renderView();});
+  document.addEventListener('click',event=>{
+    const b=event.target.closest('button');if(!b)return;
+    if(b.dataset.close){if(b.dataset.close==='product-actions')closeQuickActions();else $('#'+b.dataset.close).close();return;}
+    if(b.dataset.product){if(Date.now()>=suppressProductClickUntil)showQuickActions(b.dataset.product,b);return;}
+    if(b.dataset.view){state.view=b.dataset.view;persist();renderView();window.scrollTo({top:0,behavior:'instant'});return;}
+    if(b.dataset.chain){state.chain=state.chain===b.dataset.chain?'all':b.dataset.chain;renderOffers();return;}
+    if(b.dataset.category){state.category=b.dataset.category;state.query='';$('#search').value='';renderOffers();return;}
+    const saveId=b.dataset.save||b.dataset.quickSave||b.dataset.productSave;
+    if(saveId&&byId(saveId)){const existed=state.saved.includes(saveId);state.saved=existed?state.saved.filter(x=>x!==saveId):[...state.saved,saveId];persist();renderView();syncProductActions();if(b.dataset.quickSave)closeQuickActions();notify(`${byId(saveId).name} ${existed?'fjernet':'lagt til'}`);return;}
+    if(b.dataset.productInfo){showProduct(b.dataset.productInfo);return;}
+    if(b.dataset.productSource){const offer=byId(b.dataset.productSource);if(offer){$('#product-sheet').close();openReader(offer.chain,offer.page);}return;}
+    if(b.dataset.open){openReader(b.dataset.open,b.dataset.page);return;}
+    switch(b.dataset.action){case 'share':shareList();break;case 'area':$('#area-dialog').showModal();break;case 'preferences':showPreferences();break;case 'clear':state.query='';$('#search').value='';renderOffers();$('#search').focus();break;case 'zoom-in':zoomBy(.25);break;case 'zoom-out':zoomBy(-.25);break;case 'zoom-reset':zoomBy(1-state.zoom);break;}
+  });
+  renderView();
+})();
+</script>
+</body>
+</html>

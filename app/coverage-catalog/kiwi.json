@@ -1,0 +1,2780 @@
+{
+  "offers": [
+    {
+      "id": "coverage-kiwi-p01-ribbe",
+      "chain": "kiwi",
+      "name": "Tynnribbe svin",
+      "brand": "Gilde",
+      "pack": "Ca. 2,8 kg, naturell",
+      "price": 169,
+      "unitPrice": "169,00 kr/kg",
+      "category": "dinner",
+      "page": 1,
+      "ends": "13. des.",
+      "note": "Kilopris; pakkepris avhenger av faktisk vekt.",
+      "amount": "kr/kg",
+      "image": "assets/offers/coverage-kiwi-p01-ribbe.jpg",
+      "bounds": [
+        0.025,
+        0.263333,
+        0.365,
+        0.613333
+      ]
+    },
+    {
+      "id": "coverage-kiwi-p01-klementiner",
+      "chain": "kiwi",
+      "name": "Klementiner",
+      "brand": "",
+      "pack": "Løsvekt",
+      "price": 19.9,
+      "unitPrice": "19,90 kr/kg",
+      "category": "produce",
+      "page": 1,
+      "ends": "13. des.",
+      "note": "15 % KIWI PLUSS Trumf-bonus kommer i tillegg; oppgitt varepris er før bonus.",
+      "amount": "kr/kg",
+      "image": "assets/offers/coverage-kiwi-p01-klementiner.jpg",
+      "bounds": [
+        0.575,
+        0.426667,
+        0.975,
+        0.633333
+      ]
+    },
+    {
+      "id": "coverage-kiwi-p01-julebrus",
+      "chain": "kiwi",
+      "name": "Julebrus uten sukker",
+      "brand": "Unil",
+      "pack": "1,5 l",
+      "price": 8.9,
+      "unitPrice": "5,93 kr/l",
+      "category": "other",
+      "page": 1,
+      "ends": "13. des.",
+      "note": "Pant kommer i tillegg.",
+      "amount": "kr/pk",
+      "image": "assets/offers/coverage-kiwi-p01-julebrus.jpg",
+      "bounds": [
+        0.025,
+        0.63,
+        0.295,
+        0.926667
+      ]
+    },
+    {
+      "id": "coverage-kiwi-p01-pinnekjott",
+      "chain": "kiwi",
+      "name": "Pinnekjøtt urøkt fra Oppdal",
+      "brand": "Folkets",
+      "pack": "Ca. 1,8 kg",
+      "price": 279,
+      "unitPrice": "279,00 kr/kg",
+      "category": "dinner",
+      "page": 1,
+      "ends": "13. des.",
+      "note": "Kilopris; pakkepris avhenger av faktisk vekt.",
+      "amount": "kr/kg",
+      "image": "assets/offers/coverage-kiwi-p01-pinnekjott.jpg",
+      "bounds": [
+        0.3,
+        0.63,
+        0.655,
+        0.94
+      ]
+    },
+    {
+      "id": "coverage-kiwi-p01-bonus",
+      "chain": "kiwi",
+      "name": "Fersk frukt og grønt – KIWI PLUSS",
+      "brand": "",
+      "pack": "Utvalgte varianter",
+      "price": null,
+      "unitPrice": "",
+      "category": "produce",
+      "page": 1,
+      "ends": "13. des.",
+      "note": "Krever KIWI PLUSS. Bonus, ikke direkte prisavslag. 15 % KIWI PLUSS Trumf-bonus kommer i tillegg; oppgitt varepris er før bonus.",
+      "amount": "",
+      "image": "assets/offers/coverage-kiwi-p01-bonus.jpg",
+      "bounds": [
+        0.09,
+        0.126667,
+        0.485,
+        0.21
+      ],
+      "offerLabel": "15 % Trumf-bonus"
+    },
+    {
+      "id": "coverage-kiwi-p02-folkets",
+      "chain": "kiwi",
+      "name": "Pinnekjøtt urøkt Oppdal",
+      "brand": "Folkets",
+      "pack": "Ca. 1,8 kg",
+      "price": 279,
+      "unitPrice": "279,00 kr/kg",
+      "category": "dinner",
+      "page": 2,
+      "ends": "13. des.",
+      "note": "",
+      "amount": "kr/kg",
+      "image": "assets/offers/coverage-kiwi-p02-folkets.jpg",
+      "bounds": [
+        0.5,
+        0.24,
+        0.98,
+        0.576667
+      ]
+    },
+    {
+      "id": "coverage-kiwi-p02-gilde",
+      "chain": "kiwi",
+      "name": "Pinnekjøtt røkt/urøkt",
+      "brand": "Gilde",
+      "pack": "Ca. 1,5 kg, kappet",
+      "price": 359,
+      "unitPrice": "359,00 kr/kg",
+      "category": "dinner",
+      "page": 2,
+      "ends": "13. des.",
+      "note": "Felles kilopris for de to viste variantene.",
+      "amount": "kr/kg",
+      "image": "assets/offers/coverage-kiwi-p02-gilde.jpg",
+      "bounds": [
+        0.03,
+        0.583333,
+        0.975,
+        0.926667
+      ]
+    },
+    {
+      "id": "coverage-kiwi-p03-gilde",
+      "chain": "kiwi",
+      "name": "Pinnekjøtt lammebog røkt/urøkt",
+      "brand": "Gilde",
+      "pack": "Ca. 1,5 kg",
+      "price": 369,
+      "unitPrice": "369,00 kr/kg",
+      "category": "dinner",
+      "page": 3,
+      "ends": "13. des.",
+      "note": "Felles kilopris for variantene i denne kolonnen.",
+      "amount": "kr/kg",
+      "image": "assets/offers/coverage-kiwi-p03-gilde.jpg",
+      "bounds": [
+        0.02,
+        0.28,
+        0.34,
+        0.94
+      ]
+    },
+    {
+      "id": "coverage-kiwi-p03-vossakjot",
+      "chain": "kiwi",
+      "name": "Pinnekjøtt/-steik urøkt",
+      "brand": "Vossakjøt",
+      "pack": "Ca. 1,6–1,8 kg",
+      "price": 389,
+      "unitPrice": "389,00 kr/kg",
+      "category": "dinner",
+      "page": 3,
+      "ends": "13. des.",
+      "note": "Felles kilopris for variantene i denne kolonnen.",
+      "amount": "kr/kg",
+      "image": "assets/offers/coverage-kiwi-p03-vossakjot.jpg",
+      "bounds": [
+        0.34,
+        0.28,
+        0.66,
+        0.94
+      ]
+    },
+    {
+      "id": "coverage-kiwi-p03-stranda",
+      "chain": "kiwi",
+      "name": "Pinnekjøtt/-bog",
+      "brand": "Stranda",
+      "pack": "Ca. 1,5 kg",
+      "price": 399,
+      "unitPrice": "399,00 kr/kg",
+      "category": "dinner",
+      "page": 3,
+      "ends": "13. des.",
+      "note": "Felles kilopris for variantene i denne kolonnen.",
+      "amount": "kr/kg",
+      "image": "assets/offers/coverage-kiwi-p03-stranda.jpg",
+      "bounds": [
+        0.66,
+        0.28,
+        0.98,
+        0.94
+      ]
+    },
+    {
+      "id": "coverage-kiwi-p04-vilje",
+      "chain": "kiwi",
+      "name": "Tynnribbe svin",
+      "brand": "Vilje, fra Prima Jæren",
+      "pack": "Ca. 3 kg, fryst",
+      "price": 199,
+      "unitPrice": "199,00 kr/kg",
+      "category": "dinner",
+      "page": 4,
+      "ends": "13. des.",
+      "note": "",
+      "amount": "kr/kg",
+      "image": "assets/offers/coverage-kiwi-p04-vilje.jpg",
+      "bounds": [
+        0.02,
+        0.26,
+        0.34,
+        0.603333
+      ]
+    },
+    {
+      "id": "coverage-kiwi-p04-gilde-fryst",
+      "chain": "kiwi",
+      "name": "Ribbe svin",
+      "brand": "Gilde",
+      "pack": "Ca. 3 kg, rutet svor, fryst",
+      "price": 99,
+      "unitPrice": "99,00 kr/kg",
+      "category": "dinner",
+      "page": 4,
+      "ends": "13. des.",
+      "note": "",
+      "amount": "kr/kg",
+      "image": "assets/offers/coverage-kiwi-p04-gilde-fryst.jpg",
+      "bounds": [
+        0.34,
+        0.26,
+        0.66,
+        0.603333
+      ]
+    },
+    {
+      "id": "coverage-kiwi-p04-firstprice-fryst",
+      "chain": "kiwi",
+      "name": "Tynnribbe svin",
+      "brand": "First Price",
+      "pack": "Ca. 3,6 kg, fryst",
+      "price": 59,
+      "unitPrice": "59,00 kr/kg",
+      "category": "dinner",
+      "page": 4,
+      "ends": "13. des.",
+      "note": "",
+      "amount": "kr/kg",
+      "image": "assets/offers/coverage-kiwi-p04-firstprice-fryst.jpg",
+      "bounds": [
+        0.66,
+        0.26,
+        0.98,
+        0.603333
+      ]
+    },
+    {
+      "id": "coverage-kiwi-p04-gilde",
+      "chain": "kiwi",
+      "name": "Tynnribbe svin",
+      "brand": "Gilde",
+      "pack": "Ca. 2,8 kg, naturell",
+      "price": 169,
+      "unitPrice": "169,00 kr/kg",
+      "category": "dinner",
+      "page": 4,
+      "ends": "13. des.",
+      "note": "",
+      "amount": "kr/kg",
+      "image": "assets/offers/coverage-kiwi-p04-gilde.jpg",
+      "bounds": [
+        0.02,
+        0.603333,
+        0.34,
+        0.94
+      ]
+    },
+    {
+      "id": "coverage-kiwi-p04-folkets",
+      "chain": "kiwi",
+      "name": "Tynnribbe svin",
+      "brand": "Folkets",
+      "pack": "Ca. 3 kg, krydret",
+      "price": 119,
+      "unitPrice": "119,00 kr/kg",
+      "category": "dinner",
+      "page": 4,
+      "ends": "13. des.",
+      "note": "",
+      "amount": "kr/kg",
+      "image": "assets/offers/coverage-kiwi-p04-folkets.jpg",
+      "bounds": [
+        0.34,
+        0.603333,
+        0.66,
+        0.94
+      ]
+    },
+    {
+      "id": "coverage-kiwi-p04-firstprice-krydret",
+      "chain": "kiwi",
+      "name": "Tynnribbe svin",
+      "brand": "First Price",
+      "pack": "Ca. 2,3 kg, krydret",
+      "price": 99,
+      "unitPrice": "99,00 kr/kg",
+      "category": "dinner",
+      "page": 4,
+      "ends": "13. des.",
+      "note": "",
+      "amount": "kr/kg",
+      "image": "assets/offers/coverage-kiwi-p04-firstprice-krydret.jpg",
+      "bounds": [
+        0.66,
+        0.603333,
+        0.98,
+        0.94
+      ]
+    },
+    {
+      "id": "coverage-kiwi-p05-ribbenstek",
+      "chain": "kiwi",
+      "name": "Ribbenstek svin",
+      "brand": "Folkets, Stekt Perfekt",
+      "pack": "Ca. 1,3 kg",
+      "price": 149,
+      "unitPrice": "149,00 kr/kg",
+      "category": "dinner",
+      "page": 5,
+      "ends": "13. des.",
+      "note": "",
+      "amount": "kr/kg",
+      "image": "assets/offers/coverage-kiwi-p05-ribbenstek.jpg",
+      "bounds": [
+        0.02,
+        0.24,
+        0.34,
+        0.6
+      ]
+    },
+    {
+      "id": "coverage-kiwi-p05-medister-gilde",
+      "chain": "kiwi",
+      "name": "Medisterkaker",
+      "brand": "Gilde",
+      "pack": "800 g",
+      "price": 73.9,
+      "unitPrice": "92,38 kr/kg",
+      "category": "dinner",
+      "page": 5,
+      "ends": "13. des.",
+      "note": "",
+      "amount": "kr/pk",
+      "image": "assets/offers/coverage-kiwi-p05-medister-gilde.jpg",
+      "bounds": [
+        0.34,
+        0.24,
+        0.66,
+        0.6
+      ]
+    },
+    {
+      "id": "coverage-kiwi-p05-medister-folkets",
+      "chain": "kiwi",
+      "name": "Medisterkaker",
+      "brand": "Folkets",
+      "pack": "800 g",
+      "price": 49.9,
+      "unitPrice": "62,38 kr/kg",
+      "category": "dinner",
+      "page": 5,
+      "ends": "13. des.",
+      "note": "",
+      "amount": "kr/pk",
+      "image": "assets/offers/coverage-kiwi-p05-medister-folkets.jpg",
+      "bounds": [
+        0.66,
+        0.24,
+        0.98,
+        0.6
+      ]
+    },
+    {
+      "id": "coverage-kiwi-p05-medisterdeig",
+      "chain": "kiwi",
+      "name": "Medisterdeig",
+      "brand": "Folkets",
+      "pack": "400 g",
+      "price": 37.9,
+      "unitPrice": "94,75 kr/kg",
+      "category": "dinner",
+      "page": 5,
+      "ends": "13. des.",
+      "note": "",
+      "amount": "kr/pk",
+      "image": "assets/offers/coverage-kiwi-p05-medisterdeig.jpg",
+      "bounds": [
+        0.02,
+        0.6,
+        0.34,
+        0.926667
+      ]
+    },
+    {
+      "id": "coverage-kiwi-p05-vossakorv",
+      "chain": "kiwi",
+      "name": "Vossakorv",
+      "brand": "Gilde",
+      "pack": "350 g",
+      "price": 19.9,
+      "unitPrice": "56,86 kr/kg",
+      "category": "dinner",
+      "page": 5,
+      "ends": "13. des.",
+      "note": "",
+      "amount": "kr/pk",
+      "image": "assets/offers/coverage-kiwi-p05-vossakorv.jpg",
+      "bounds": [
+        0.34,
+        0.6,
+        0.66,
+        0.926667
+      ]
+    },
+    {
+      "id": "coverage-kiwi-p05-julepolse",
+      "chain": "kiwi",
+      "name": "Julepølse kokt",
+      "brand": "Gilde",
+      "pack": "400 g",
+      "price": 29.9,
+      "unitPrice": "74,75 kr/kg",
+      "category": "dinner",
+      "page": 5,
+      "ends": "13. des.",
+      "note": "",
+      "amount": "kr/pk",
+      "image": "assets/offers/coverage-kiwi-p05-julepolse.jpg",
+      "bounds": [
+        0.66,
+        0.6,
+        0.98,
+        0.926667
+      ]
+    },
+    {
+      "id": "coverage-kiwi-p06-hjemmelaget-kal",
+      "chain": "kiwi",
+      "name": "Hjemmelaget surkål/rødkål",
+      "brand": "Nora",
+      "pack": "450 g",
+      "price": 17.9,
+      "unitPrice": "39,78 kr/kg",
+      "category": "dinner",
+      "page": 6,
+      "ends": "13. des.",
+      "note": "",
+      "amount": "kr/pk",
+      "image": "assets/offers/coverage-kiwi-p06-hjemmelaget-kal.jpg",
+      "bounds": [
+        0.02,
+        0.236667,
+        0.49,
+        0.586667
+      ]
+    },
+    {
+      "id": "coverage-kiwi-p06-surkal",
+      "chain": "kiwi",
+      "name": "Surkål",
+      "brand": "Nora",
+      "pack": "450 g",
+      "price": 7.9,
+      "unitPrice": "17,56 kr/kg",
+      "category": "dinner",
+      "page": 6,
+      "ends": "13. des.",
+      "note": "",
+      "amount": "kr/pk",
+      "image": "assets/offers/coverage-kiwi-p06-surkal.jpg",
+      "bounds": [
+        0.495,
+        0.246667,
+        0.94,
+        0.586667
+      ]
+    },
+    {
+      "id": "coverage-kiwi-p06-saus",
+      "chain": "kiwi",
+      "name": "Viltsaus/fløtesaus/sjysaus/brun saus",
+      "brand": "Toro",
+      "pack": "Utvalgte poser",
+      "price": 6.9,
+      "unitPrice": "",
+      "category": "basics",
+      "page": 6,
+      "ends": "13. des.",
+      "note": "",
+      "amount": "kr/pk",
+      "image": "assets/offers/coverage-kiwi-p06-saus.jpg",
+      "bounds": [
+        0.015,
+        0.6,
+        0.34,
+        0.926667
+      ]
+    },
+    {
+      "id": "coverage-kiwi-p06-agurker",
+      "chain": "kiwi",
+      "name": "Pariseragurker i skiver",
+      "brand": "Nora",
+      "pack": "580 g",
+      "price": 19.9,
+      "unitPrice": "71,07 kr/kg",
+      "category": "basics",
+      "page": 6,
+      "ends": "13. des.",
+      "note": "Kilopris som trykt i avisen.",
+      "amount": "kr/pk",
+      "image": "assets/offers/coverage-kiwi-p06-agurker.jpg",
+      "bounds": [
+        0.34,
+        0.6,
+        0.665,
+        0.926667
+      ]
+    },
+    {
+      "id": "coverage-kiwi-p06-sennep",
+      "chain": "kiwi",
+      "name": "Grov sennep",
+      "brand": "Idun",
+      "pack": "275 g",
+      "price": 19.9,
+      "unitPrice": "72,36 kr/kg",
+      "category": "basics",
+      "page": 6,
+      "ends": "13. des.",
+      "note": "",
+      "amount": "kr/pk",
+      "image": "assets/offers/coverage-kiwi-p06-sennep.jpg",
+      "bounds": [
+        0.665,
+        0.6,
+        0.99,
+        0.926667
+      ]
+    },
+    {
+      "id": "coverage-kiwi-p07-leroy",
+      "chain": "kiwi",
+      "name": "Lutefisk midtstykke",
+      "brand": "Lerøy",
+      "pack": "Ca. 1,25 kg",
+      "price": 229,
+      "unitPrice": "229,00 kr/kg",
+      "category": "dinner",
+      "page": 7,
+      "ends": "13. des.",
+      "note": "",
+      "amount": "kr/kg",
+      "image": "assets/offers/coverage-kiwi-p07-leroy.jpg",
+      "bounds": [
+        0.02,
+        0.196667,
+        0.34,
+        0.586667
+      ]
+    },
+    {
+      "id": "coverage-kiwi-p07-fiskemannen",
+      "chain": "kiwi",
+      "name": "Lutefisk helside",
+      "brand": "Fiskemannen",
+      "pack": "Ca. 1,2 kg",
+      "price": 179,
+      "unitPrice": "179,00 kr/kg",
+      "category": "dinner",
+      "page": 7,
+      "ends": "13. des.",
+      "note": "",
+      "amount": "kr/kg",
+      "image": "assets/offers/coverage-kiwi-p07-fiskemannen.jpg",
+      "bounds": [
+        0.34,
+        0.196667,
+        0.66,
+        0.586667
+      ]
+    },
+    {
+      "id": "coverage-kiwi-p07-firstprice",
+      "chain": "kiwi",
+      "name": "Lutefisk i stykker",
+      "brand": "First Price",
+      "pack": "Ca. 800 g",
+      "price": 99,
+      "unitPrice": "99,00 kr/kg",
+      "category": "dinner",
+      "page": 7,
+      "ends": "13. des.",
+      "note": "",
+      "amount": "kr/kg",
+      "image": "assets/offers/coverage-kiwi-p07-firstprice.jpg",
+      "bounds": [
+        0.66,
+        0.196667,
+        0.98,
+        0.586667
+      ]
+    },
+    {
+      "id": "coverage-kiwi-p07-bacon-folkets",
+      "chain": "kiwi",
+      "name": "Bacon ternet av bog",
+      "brand": "Folkets",
+      "pack": "2 × 125 g",
+      "price": 49.9,
+      "unitPrice": "199,60 kr/kg",
+      "category": "dinner",
+      "page": 7,
+      "ends": "13. des.",
+      "note": "",
+      "amount": "kr/pk",
+      "image": "assets/offers/coverage-kiwi-p07-bacon-folkets.jpg",
+      "bounds": [
+        0.035,
+        0.613333,
+        0.535,
+        0.926667
+      ]
+    },
+    {
+      "id": "coverage-kiwi-p07-lutefiskbacon",
+      "chain": "kiwi",
+      "name": "Lutefiskbacon i biter",
+      "brand": "First Price",
+      "pack": "250 g",
+      "price": 29.9,
+      "unitPrice": "119,60 kr/kg",
+      "category": "dinner",
+      "page": 7,
+      "ends": "13. des.",
+      "note": "",
+      "amount": "kr/pk",
+      "image": "assets/offers/coverage-kiwi-p07-lutefiskbacon.jpg",
+      "bounds": [
+        0.555,
+        0.586667,
+        0.95,
+        0.926667
+      ]
+    },
+    {
+      "id": "coverage-kiwi-p08-julesylte",
+      "chain": "kiwi",
+      "name": "Julesylte rund",
+      "brand": "Gilde",
+      "pack": "Ca. 350 g, bit",
+      "price": 299,
+      "unitPrice": "299,00 kr/kg",
+      "category": "dinner",
+      "page": 8,
+      "ends": "13. des.",
+      "note": "",
+      "amount": "kr/kg",
+      "image": "assets/offers/coverage-kiwi-p08-julesylte.jpg",
+      "bounds": [
+        0.025,
+        0.236667,
+        0.87,
+        0.58
+      ]
+    },
+    {
+      "id": "coverage-kiwi-p08-orret",
+      "chain": "kiwi",
+      "name": "Ørret røkt skivet",
+      "brand": "Fiskemannen",
+      "pack": "100 g",
+      "price": 46.9,
+      "unitPrice": "469,00 kr/kg",
+      "category": "dinner",
+      "page": 8,
+      "ends": "13. des.",
+      "note": "",
+      "amount": "kr/pk",
+      "image": "assets/offers/coverage-kiwi-p08-orret.jpg",
+      "bounds": [
+        0.03,
+        0.59,
+        0.475,
+        0.926667
+      ]
+    },
+    {
+      "id": "coverage-kiwi-p08-laks",
+      "chain": "kiwi",
+      "name": "Laks røkt halvside",
+      "brand": "Fiskemannen",
+      "pack": "500 g, bit",
+      "price": 149,
+      "unitPrice": "298,00 kr/kg",
+      "category": "dinner",
+      "page": 8,
+      "ends": "13. des.",
+      "note": "",
+      "amount": "kr/pk",
+      "image": "assets/offers/coverage-kiwi-p08-laks.jpg",
+      "bounds": [
+        0.495,
+        0.586667,
+        0.93,
+        0.926667
+      ]
+    },
+    {
+      "id": "coverage-kiwi-p09-dovre",
+      "chain": "kiwi",
+      "name": "Camembert/Brie",
+      "brand": "Dovre, Tine",
+      "pack": "150 g",
+      "price": 34.9,
+      "unitPrice": "232,67 kr/kg",
+      "category": "basics",
+      "page": 9,
+      "ends": "13. des.",
+      "note": "",
+      "amount": "kr/pk",
+      "image": "assets/offers/coverage-kiwi-p09-dovre.jpg",
+      "bounds": [
+        0.02,
+        0.246667,
+        0.325,
+        0.586667
+      ]
+    },
+    {
+      "id": "coverage-kiwi-p09-selbu",
+      "chain": "kiwi",
+      "name": "Selbu Blå",
+      "brand": "Tine",
+      "pack": "150 g",
+      "price": 34.9,
+      "unitPrice": "232,67 kr/kg",
+      "category": "basics",
+      "page": 9,
+      "ends": "13. des.",
+      "note": "",
+      "amount": "kr/pk",
+      "image": "assets/offers/coverage-kiwi-p09-selbu.jpg",
+      "bounds": [
+        0.325,
+        0.29,
+        0.655,
+        0.586667
+      ]
+    },
+    {
+      "id": "coverage-kiwi-p10-ribberull",
+      "chain": "kiwi",
+      "name": "Ribberull",
+      "brand": "Grilstad",
+      "pack": "250 g",
+      "price": 49.9,
+      "unitPrice": "199,60 kr/kg",
+      "category": "basics",
+      "page": 10,
+      "ends": "13. des.",
+      "note": "",
+      "amount": "kr/pk",
+      "image": "assets/offers/coverage-kiwi-p10-ribberull.jpg",
+      "bounds": [
+        0.015,
+        0.233333,
+        0.25,
+        0.6
+      ]
+    },
+    {
+      "id": "coverage-kiwi-p10-julesylte",
+      "chain": "kiwi",
+      "name": "Julesylte",
+      "brand": "Grilstad",
+      "pack": "250 g",
+      "price": 69.9,
+      "unitPrice": "279,60 kr/kg",
+      "category": "basics",
+      "page": 10,
+      "ends": "13. des.",
+      "note": "",
+      "amount": "kr/pk",
+      "image": "assets/offers/coverage-kiwi-p10-julesylte.jpg",
+      "bounds": [
+        0.26,
+        0.233333,
+        0.495,
+        0.6
+      ]
+    },
+    {
+      "id": "coverage-kiwi-p10-juleskinke",
+      "chain": "kiwi",
+      "name": "Juleskinke",
+      "brand": "Grilstad",
+      "pack": "250 g",
+      "price": 69.9,
+      "unitPrice": "279,60 kr/kg",
+      "category": "basics",
+      "page": 10,
+      "ends": "13. des.",
+      "note": "",
+      "amount": "kr/pk",
+      "image": "assets/offers/coverage-kiwi-p10-juleskinke.jpg",
+      "bounds": [
+        0.505,
+        0.233333,
+        0.74,
+        0.6
+      ]
+    },
+    {
+      "id": "coverage-kiwi-p10-roastbiff",
+      "chain": "kiwi",
+      "name": "Roastbiff",
+      "brand": "Gilde",
+      "pack": "200 g",
+      "price": 59.9,
+      "unitPrice": "299,50 kr/kg",
+      "category": "basics",
+      "page": 10,
+      "ends": "13. des.",
+      "note": "",
+      "amount": "kr/pk",
+      "image": "assets/offers/coverage-kiwi-p10-roastbiff.jpg",
+      "bounds": [
+        0.75,
+        0.233333,
+        0.985,
+        0.6
+      ]
+    },
+    {
+      "id": "coverage-kiwi-p10-delikatesse",
+      "chain": "kiwi",
+      "name": "Skinke/porchetta/krydderskinke",
+      "brand": "Folkets",
+      "pack": "100 g",
+      "price": 29.9,
+      "unitPrice": "299,00 kr/kg",
+      "category": "basics",
+      "page": 10,
+      "ends": "13. des.",
+      "note": "",
+      "amount": "kr/pk",
+      "image": "assets/offers/coverage-kiwi-p10-delikatesse.jpg",
+      "bounds": [
+        0.02,
+        0.62,
+        0.555,
+        0.946667
+      ]
+    },
+    {
+      "id": "coverage-kiwi-p10-julestek",
+      "chain": "kiwi",
+      "name": "Julestek",
+      "brand": "Gilde",
+      "pack": "180 g",
+      "price": 49.9,
+      "unitPrice": "277,22 kr/kg",
+      "category": "basics",
+      "page": 10,
+      "ends": "13. des.",
+      "note": "",
+      "amount": "kr/pk",
+      "image": "assets/offers/coverage-kiwi-p10-julestek.jpg",
+      "bounds": [
+        0.555,
+        0.606667,
+        0.96,
+        0.94
+      ]
+    },
+    {
+      "id": "coverage-kiwi-p12-juleskinke",
+      "chain": "kiwi",
+      "name": "Juleskinke røkt på flis",
+      "brand": "Gilde",
+      "pack": "Ca. 1,1 kg",
+      "price": 199,
+      "unitPrice": "199,00 kr/kg",
+      "category": "dinner",
+      "page": 12,
+      "ends": "13. des.",
+      "note": "",
+      "amount": "kr/kg",
+      "image": "assets/offers/coverage-kiwi-p12-juleskinke.jpg",
+      "bounds": [
+        0.02,
+        0.26,
+        0.34,
+        0.613333
+      ]
+    },
+    {
+      "id": "coverage-kiwi-p12-juletallerken",
+      "chain": "kiwi",
+      "name": "Juletallerken",
+      "brand": "Fersk&Ferdig",
+      "pack": "490 g",
+      "price": 99,
+      "unitPrice": "202,04 kr/kg",
+      "category": "dinner",
+      "page": 12,
+      "ends": "13. des.",
+      "note": "",
+      "amount": "kr/pk",
+      "image": "assets/offers/coverage-kiwi-p12-juletallerken.jpg",
+      "bounds": [
+        0.34,
+        0.26,
+        0.66,
+        0.613333
+      ]
+    },
+    {
+      "id": "coverage-kiwi-p12-peppes",
+      "chain": "kiwi",
+      "name": "Peppes Pizza Triple Meat",
+      "brand": "Peppes",
+      "pack": "570 g, fryst",
+      "price": 39.9,
+      "unitPrice": "70,00 kr/kg",
+      "category": "dinner",
+      "page": 12,
+      "ends": "31. des.",
+      "note": "Ekstra presset pris helt fram til 31. desember.",
+      "amount": "kr/pk",
+      "image": "assets/offers/coverage-kiwi-p12-peppes.jpg",
+      "bounds": [
+        0.66,
+        0.26,
+        0.98,
+        0.613333
+      ]
+    },
+    {
+      "id": "coverage-kiwi-p12-salame",
+      "chain": "kiwi",
+      "name": "Salame Milano",
+      "brand": "Folkets",
+      "pack": "80 g",
+      "price": 39.9,
+      "unitPrice": "498,75 kr/kg",
+      "category": "basics",
+      "page": 12,
+      "ends": "13. des.",
+      "note": "",
+      "amount": "kr/pk",
+      "image": "assets/offers/coverage-kiwi-p12-salame.jpg",
+      "bounds": [
+        0.02,
+        0.613333,
+        0.34,
+        0.926667
+      ]
+    },
+    {
+      "id": "coverage-kiwi-p12-serrano",
+      "chain": "kiwi",
+      "name": "Jamón Serrano",
+      "brand": "Folkets",
+      "pack": "80 g",
+      "price": 39.9,
+      "unitPrice": "498,75 kr/kg",
+      "category": "basics",
+      "page": 12,
+      "ends": "13. des.",
+      "note": "",
+      "amount": "kr/pk",
+      "image": "assets/offers/coverage-kiwi-p12-serrano.jpg",
+      "bounds": [
+        0.34,
+        0.613333,
+        0.66,
+        0.926667
+      ]
+    },
+    {
+      "id": "coverage-kiwi-p12-prosciutto",
+      "chain": "kiwi",
+      "name": "Prosciutto Crudo",
+      "brand": "Folkets",
+      "pack": "70 g",
+      "price": 39.9,
+      "unitPrice": "570,00 kr/kg",
+      "category": "basics",
+      "page": 12,
+      "ends": "13. des.",
+      "note": "",
+      "amount": "kr/pk",
+      "image": "assets/offers/coverage-kiwi-p12-prosciutto.jpg",
+      "bounds": [
+        0.66,
+        0.613333,
+        0.98,
+        0.926667
+      ]
+    },
+    {
+      "id": "coverage-kiwi-p13-majones",
+      "chain": "kiwi",
+      "name": "Ekte majones",
+      "brand": "Mills",
+      "pack": "3-pk / 495 g",
+      "price": 39.9,
+      "unitPrice": "80,61 kr/kg",
+      "category": "basics",
+      "page": 13,
+      "ends": "13. des.",
+      "note": "Billig partivare.",
+      "amount": "kr/pk",
+      "image": "assets/offers/coverage-kiwi-p13-majones.jpg",
+      "bounds": [
+        0.02,
+        0.25,
+        0.34,
+        0.606667
+      ]
+    },
+    {
+      "id": "coverage-kiwi-p13-spekeskinke",
+      "chain": "kiwi",
+      "name": "Spekeskinke",
+      "brand": "Stranda",
+      "pack": "300 g",
+      "price": 99,
+      "unitPrice": "330,00 kr/kg",
+      "category": "basics",
+      "page": 13,
+      "ends": "13. des.",
+      "note": "Billig partivare.",
+      "amount": "kr/pk",
+      "image": "assets/offers/coverage-kiwi-p13-spekeskinke.jpg",
+      "bounds": [
+        0.335,
+        0.25,
+        0.625,
+        0.586667
+      ]
+    },
+    {
+      "id": "coverage-kiwi-p13-flatbrod",
+      "chain": "kiwi",
+      "name": "Flatbrød",
+      "brand": "Mors Hjemmebakte",
+      "pack": "520 g",
+      "price": 38.9,
+      "unitPrice": "74,81 kr/kg",
+      "category": "basics",
+      "page": 13,
+      "ends": "31. des.",
+      "note": "Ekstra presset pris helt fram til 31. desember.",
+      "amount": "kr/pk",
+      "image": "assets/offers/coverage-kiwi-p13-flatbrod.jpg",
+      "bounds": [
+        0.02,
+        0.606667,
+        0.34,
+        0.94
+      ]
+    },
+    {
+      "id": "coverage-kiwi-p13-risgrot",
+      "chain": "kiwi",
+      "name": "Risgrøt snarkokt",
+      "brand": "Toro",
+      "pack": "148 g",
+      "price": 24.9,
+      "unitPrice": "168,24 kr/kg",
+      "category": "basics",
+      "page": 13,
+      "ends": "13. des.",
+      "note": "",
+      "amount": "kr/pk",
+      "image": "assets/offers/coverage-kiwi-p13-risgrot.jpg",
+      "bounds": [
+        0.335,
+        0.606667,
+        0.615,
+        0.94
+      ]
+    },
+    {
+      "id": "coverage-kiwi-p13-julegrot",
+      "chain": "kiwi",
+      "name": "Julegrøt",
+      "brand": "Fjordland",
+      "pack": "350 g",
+      "price": 29.9,
+      "unitPrice": "85,43 kr/kg",
+      "category": "dinner",
+      "page": 13,
+      "ends": "13. des.",
+      "note": "",
+      "amount": "kr/pk",
+      "image": "assets/offers/coverage-kiwi-p13-julegrot.jpg",
+      "bounds": [
+        0.615,
+        0.606667,
+        0.98,
+        0.94
+      ]
+    },
+    {
+      "id": "coverage-kiwi-p14-rodbeter",
+      "chain": "kiwi",
+      "name": "Rødbeter",
+      "brand": "Gartner",
+      "pack": "500 g",
+      "price": 27.9,
+      "unitPrice": "55,80 kr/kg",
+      "category": "produce",
+      "page": 14,
+      "ends": "31. des.",
+      "note": "Priskutt ut året.  15 % KIWI PLUSS Trumf-bonus kommer i tillegg; oppgitt varepris er før bonus.",
+      "amount": "kr/pk",
+      "image": "assets/offers/coverage-kiwi-p14-rodbeter.jpg",
+      "bounds": [
+        0.02,
+        0.61,
+        0.34,
+        0.926667
+      ]
+    },
+    {
+      "id": "coverage-kiwi-p14-betemiks",
+      "chain": "kiwi",
+      "name": "Betemiks",
+      "brand": "Gartner",
+      "pack": "550 g",
+      "price": 27.9,
+      "unitPrice": "50,73 kr/kg",
+      "category": "produce",
+      "page": 14,
+      "ends": "31. des.",
+      "note": "Priskutt ut året.  15 % KIWI PLUSS Trumf-bonus kommer i tillegg; oppgitt varepris er før bonus.",
+      "amount": "kr/pk",
+      "image": "assets/offers/coverage-kiwi-p14-betemiks.jpg",
+      "bounds": [
+        0.34,
+        0.61,
+        0.66,
+        0.926667
+      ]
+    },
+    {
+      "id": "coverage-kiwi-p14-rotmiks",
+      "chain": "kiwi",
+      "name": "Rotmiks",
+      "brand": "Gartner",
+      "pack": "1 kg",
+      "price": 27.9,
+      "unitPrice": "",
+      "category": "produce",
+      "page": 14,
+      "ends": "31. des.",
+      "note": "Priskutt ut året.  15 % KIWI PLUSS Trumf-bonus kommer i tillegg; oppgitt varepris er før bonus.",
+      "amount": "kr/pk",
+      "image": "assets/offers/coverage-kiwi-p14-rotmiks.jpg",
+      "bounds": [
+        0.66,
+        0.61,
+        0.98,
+        0.926667
+      ]
+    },
+    {
+      "id": "coverage-kiwi-p15-kinakal",
+      "chain": "kiwi",
+      "name": "Kinakål",
+      "brand": "Gartner",
+      "pack": "1 stk",
+      "price": 19.9,
+      "unitPrice": "",
+      "category": "produce",
+      "page": 15,
+      "ends": "31. des.",
+      "note": "Priskutt ut året.  15 % KIWI PLUSS Trumf-bonus kommer i tillegg; oppgitt varepris er før bonus.",
+      "amount": "kr/stk",
+      "image": "assets/offers/coverage-kiwi-p15-kinakal.jpg",
+      "bounds": [
+        0.02,
+        0.586667,
+        0.325,
+        0.926667
+      ]
+    },
+    {
+      "id": "coverage-kiwi-p16-rodkal",
+      "chain": "kiwi",
+      "name": "Rødkål",
+      "brand": "Gartner",
+      "pack": "Pris per kg",
+      "price": 9.9,
+      "unitPrice": "9,90 kr/kg",
+      "category": "produce",
+      "page": 16,
+      "ends": "31. des.",
+      "note": "Priskutt ut året.  15 % KIWI PLUSS Trumf-bonus kommer i tillegg; oppgitt varepris er før bonus.",
+      "amount": "kr/kg",
+      "image": "assets/offers/coverage-kiwi-p16-rodkal.jpg",
+      "bounds": [
+        0.02,
+        0.263333,
+        0.5,
+        0.586667
+      ]
+    },
+    {
+      "id": "coverage-kiwi-p16-hodekal",
+      "chain": "kiwi",
+      "name": "Hodekål",
+      "brand": "Gartner",
+      "pack": "Pris per kg",
+      "price": 9.9,
+      "unitPrice": "9,90 kr/kg",
+      "category": "produce",
+      "page": 16,
+      "ends": "31. des.",
+      "note": "Priskutt ut året.  15 % KIWI PLUSS Trumf-bonus kommer i tillegg; oppgitt varepris er før bonus.",
+      "amount": "kr/kg",
+      "image": "assets/offers/coverage-kiwi-p16-hodekal.jpg",
+      "bounds": [
+        0.5,
+        0.263333,
+        0.98,
+        0.586667
+      ]
+    },
+    {
+      "id": "coverage-kiwi-p16-rosenkal",
+      "chain": "kiwi",
+      "name": "Rosenkål",
+      "brand": "Gartner",
+      "pack": "400 g",
+      "price": 19.9,
+      "unitPrice": "49,75 kr/kg",
+      "category": "produce",
+      "page": 16,
+      "ends": "31. des.",
+      "note": "Priskutt ut året.  15 % KIWI PLUSS Trumf-bonus kommer i tillegg; oppgitt varepris er før bonus.",
+      "amount": "kr/pk",
+      "image": "assets/offers/coverage-kiwi-p16-rosenkal.jpg",
+      "bounds": [
+        0.02,
+        0.586667,
+        0.5,
+        0.926667
+      ]
+    },
+    {
+      "id": "coverage-kiwi-p16-rodlok",
+      "chain": "kiwi",
+      "name": "Rødløk",
+      "brand": "Gartner",
+      "pack": "2 stk, strømpe",
+      "price": 16.9,
+      "unitPrice": "8,45 kr/stk",
+      "category": "produce",
+      "page": 16,
+      "ends": "31. des.",
+      "note": "Priskutt ut året.  15 % KIWI PLUSS Trumf-bonus kommer i tillegg; oppgitt varepris er før bonus.",
+      "amount": "kr/pk",
+      "image": "assets/offers/coverage-kiwi-p16-rodlok.jpg",
+      "bounds": [
+        0.5,
+        0.586667,
+        0.98,
+        0.926667
+      ]
+    },
+    {
+      "id": "coverage-kiwi-p17-klementiner-los",
+      "chain": "kiwi",
+      "name": "Klementiner",
+      "brand": "",
+      "pack": "Løsvekt",
+      "price": 19.9,
+      "unitPrice": "19,90 kr/kg",
+      "category": "produce",
+      "page": 17,
+      "ends": "13. des.",
+      "note": "15 % KIWI PLUSS Trumf-bonus kommer i tillegg; oppgitt varepris er før bonus.",
+      "amount": "kr/kg",
+      "image": "assets/offers/coverage-kiwi-p17-klementiner-los.jpg",
+      "bounds": [
+        0.02,
+        0.233333,
+        0.5,
+        0.586667
+      ]
+    },
+    {
+      "id": "coverage-kiwi-p17-klementiner-pose",
+      "chain": "kiwi",
+      "name": "Klementiner",
+      "brand": "First Price",
+      "pack": "1 kg",
+      "price": 14.9,
+      "unitPrice": "",
+      "category": "produce",
+      "page": 17,
+      "ends": "13. des.",
+      "note": "15 % KIWI PLUSS Trumf-bonus kommer i tillegg; oppgitt varepris er før bonus.",
+      "amount": "kr/pk",
+      "image": "assets/offers/coverage-kiwi-p17-klementiner-pose.jpg",
+      "bounds": [
+        0.5,
+        0.233333,
+        0.98,
+        0.586667
+      ]
+    },
+    {
+      "id": "coverage-kiwi-p17-salat",
+      "chain": "kiwi",
+      "name": "Sprø salat/blanding",
+      "brand": "Bjørtnes&Hoel",
+      "pack": "80 g",
+      "price": 19.9,
+      "unitPrice": "248,75 kr/kg",
+      "category": "produce",
+      "page": 17,
+      "ends": "13. des.",
+      "note": "15 % KIWI PLUSS Trumf-bonus kommer i tillegg; oppgitt varepris er før bonus.",
+      "amount": "kr/pk",
+      "image": "assets/offers/coverage-kiwi-p17-salat.jpg",
+      "bounds": [
+        0.02,
+        0.586667,
+        0.5,
+        0.94
+      ]
+    },
+    {
+      "id": "coverage-kiwi-p17-urter",
+      "chain": "kiwi",
+      "name": "Urter i minipotte",
+      "brand": "Gartner",
+      "pack": "1 stk",
+      "price": 19.9,
+      "unitPrice": "",
+      "category": "produce",
+      "page": 17,
+      "ends": "13. des.",
+      "note": "15 % KIWI PLUSS Trumf-bonus kommer i tillegg; oppgitt varepris er før bonus.",
+      "amount": "kr/stk",
+      "image": "assets/offers/coverage-kiwi-p17-urter.jpg",
+      "bounds": [
+        0.5,
+        0.586667,
+        0.98,
+        0.94
+      ]
+    },
+    {
+      "id": "coverage-kiwi-p17-bonus",
+      "chain": "kiwi",
+      "name": "Fersk frukt og grønt – KIWI PLUSS",
+      "brand": "",
+      "pack": "Utvalgte varianter",
+      "price": null,
+      "unitPrice": "",
+      "category": "produce",
+      "page": 17,
+      "ends": "13. des.",
+      "note": "Krever KIWI PLUSS. Bonus, ikke direkte prisavslag. 15 % KIWI PLUSS Trumf-bonus kommer i tillegg; oppgitt varepris er før bonus.",
+      "amount": "",
+      "image": "assets/offers/coverage-kiwi-p17-bonus.jpg",
+      "bounds": [
+        0.27,
+        0.05,
+        0.92,
+        0.19
+      ],
+      "offerLabel": "15 % Trumf-bonus"
+    },
+    {
+      "id": "coverage-kiwi-p18-bonus",
+      "chain": "kiwi",
+      "name": "Fersk frukt og grønt – KIWI PLUSS",
+      "brand": "",
+      "pack": "Utvalgte varianter",
+      "price": null,
+      "unitPrice": "",
+      "category": "produce",
+      "page": 18,
+      "ends": "13. des.",
+      "note": "Krever KIWI PLUSS. Bonus, ikke direkte prisavslag.",
+      "amount": "",
+      "image": "assets/offers/coverage-kiwi-p18-bonus.jpg",
+      "bounds": [
+        0.27,
+        0.05,
+        0.92,
+        0.19
+      ],
+      "offerLabel": "15 % Trumf-bonus"
+    },
+    {
+      "id": "coverage-kiwi-p18-flotepotet-stor",
+      "chain": "kiwi",
+      "name": "Fløtepotet med hvitløk",
+      "brand": "Grønn&Frisk",
+      "pack": "1,2 kg",
+      "price": 39.9,
+      "unitPrice": "33,25 kr/kg",
+      "category": "dinner",
+      "page": 18,
+      "ends": "13. des.",
+      "note": "",
+      "amount": "kr/pk",
+      "image": "assets/offers/coverage-kiwi-p18-flotepotet-stor.jpg",
+      "bounds": [
+        0.335,
+        0.27,
+        0.65,
+        0.613333
+      ]
+    },
+    {
+      "id": "coverage-kiwi-p18-flotepotet-liten",
+      "chain": "kiwi",
+      "name": "Fløtepotet med hvitløk",
+      "brand": "Grønn&Frisk",
+      "pack": "500 g",
+      "price": 27.9,
+      "unitPrice": "55,80 kr/kg",
+      "category": "dinner",
+      "page": 18,
+      "ends": "13. des.",
+      "note": "",
+      "amount": "kr/pk",
+      "image": "assets/offers/coverage-kiwi-p18-flotepotet-liten.jpg",
+      "bounds": [
+        0.655,
+        0.29,
+        0.98,
+        0.613333
+      ]
+    },
+    {
+      "id": "coverage-kiwi-p18-kalrotstappe-stor",
+      "chain": "kiwi",
+      "name": "Kålrotstappe",
+      "brand": "Grønn&Frisk",
+      "pack": "1 kg",
+      "price": 39.9,
+      "unitPrice": "",
+      "category": "dinner",
+      "page": 18,
+      "ends": "13. des.",
+      "note": "",
+      "amount": "kr/pk",
+      "image": "assets/offers/coverage-kiwi-p18-kalrotstappe-stor.jpg",
+      "bounds": [
+        0.335,
+        0.616667,
+        0.65,
+        0.926667
+      ]
+    },
+    {
+      "id": "coverage-kiwi-p19-roser",
+      "chain": "kiwi",
+      "name": "Roser",
+      "brand": "",
+      "pack": "10 stk",
+      "price": 99,
+      "unitPrice": "9,90 kr/stk",
+      "category": "other",
+      "page": 19,
+      "ends": "13. des.",
+      "note": "Finnes i de fleste KIWI-butikker. 7 dagers rosegaranti vist.",
+      "amount": "kr/pk",
+      "image": "assets/offers/coverage-kiwi-p19-roser.jpg",
+      "bounds": [
+        0.02,
+        0.226667,
+        0.45,
+        0.556667
+      ]
+    },
+    {
+      "id": "coverage-kiwi-p19-bukett",
+      "chain": "kiwi",
+      "name": "Favorittbukett",
+      "brand": "",
+      "pack": "1 bukett",
+      "price": 199,
+      "unitPrice": "",
+      "category": "other",
+      "page": 19,
+      "ends": "13. des.",
+      "note": "Finnes i de fleste KIWI-butikker.",
+      "amount": "kr/bukett",
+      "image": "assets/offers/coverage-kiwi-p19-bukett.jpg",
+      "bounds": [
+        0.465,
+        0.233333,
+        0.98,
+        0.556667
+      ]
+    },
+    {
+      "id": "coverage-kiwi-p19-julestjerne",
+      "chain": "kiwi",
+      "name": "Julestjerne",
+      "brand": "",
+      "pack": "12 cm, rød, flergrenet",
+      "price": 49.9,
+      "unitPrice": "",
+      "category": "other",
+      "page": 19,
+      "ends": "13. des.",
+      "note": "Finnes i de fleste KIWI-butikker.",
+      "amount": "kr/stk",
+      "image": "assets/offers/coverage-kiwi-p19-julestjerne.jpg",
+      "bounds": [
+        0.02,
+        0.583333,
+        0.34,
+        0.926667
+      ]
+    },
+    {
+      "id": "coverage-kiwi-p19-mosekrans",
+      "chain": "kiwi",
+      "name": "Mosekrans",
+      "brand": "",
+      "pack": "1 stk",
+      "price": 179,
+      "unitPrice": "",
+      "category": "other",
+      "page": 19,
+      "ends": "13. des.",
+      "note": "Finnes i de fleste KIWI-butikker.",
+      "amount": "kr/stk",
+      "image": "assets/offers/coverage-kiwi-p19-mosekrans.jpg",
+      "bounds": [
+        0.34,
+        0.583333,
+        0.66,
+        0.926667
+      ]
+    },
+    {
+      "id": "coverage-kiwi-p19-barkrans",
+      "chain": "kiwi",
+      "name": "Barkrans",
+      "brand": "",
+      "pack": "1 stk",
+      "price": 199,
+      "unitPrice": "",
+      "category": "other",
+      "page": 19,
+      "ends": "13. des.",
+      "note": "Finnes i de fleste KIWI-butikker.",
+      "amount": "kr/stk",
+      "image": "assets/offers/coverage-kiwi-p19-barkrans.jpg",
+      "bounds": [
+        0.66,
+        0.583333,
+        0.98,
+        0.926667
+      ]
+    },
+    {
+      "id": "coverage-kiwi-p20-evergood500",
+      "chain": "kiwi",
+      "name": "Evergood kaffe",
+      "brand": "Evergood",
+      "pack": "500 g, filtermalt/hele bønner",
+      "price": 77.9,
+      "unitPrice": "155,80 kr/kg",
+      "category": "basics",
+      "page": 20,
+      "ends": "31. des.",
+      "note": "Ekstra presset pris helt fram til 31. desember.",
+      "amount": "kr/pk",
+      "image": "assets/offers/coverage-kiwi-p20-evergood500.jpg",
+      "bounds": [
+        0.11,
+        0.23,
+        0.875,
+        0.583333
+      ]
+    },
+    {
+      "id": "coverage-kiwi-p20-evergood250",
+      "chain": "kiwi",
+      "name": "Evergood kaffe",
+      "brand": "Evergood",
+      "pack": "250 g, filtermalt/kokmalt",
+      "price": 39.9,
+      "unitPrice": "159,60 kr/kg",
+      "category": "basics",
+      "page": 20,
+      "ends": "31. des.",
+      "note": "Ekstra presset pris helt fram til 31. desember.",
+      "amount": "kr/pk",
+      "image": "assets/offers/coverage-kiwi-p20-evergood250.jpg",
+      "bounds": [
+        0.11,
+        0.583333,
+        0.875,
+        0.926667
+      ]
+    },
+    {
+      "id": "coverage-kiwi-p21-grandiosa",
+      "chain": "kiwi",
+      "name": "Pizza Grandiosa Original",
+      "brand": "Grandiosa",
+      "pack": "575 g, fryst",
+      "price": 29.9,
+      "unitPrice": "52,00 kr/kg",
+      "category": "dinner",
+      "page": 21,
+      "ends": "13. des.",
+      "note": "",
+      "amount": "kr/pk",
+      "image": "assets/offers/coverage-kiwi-p21-grandiosa.jpg",
+      "bounds": [
+        0.02,
+        0.256667,
+        0.5,
+        0.64
+      ]
+    },
+    {
+      "id": "coverage-kiwi-p21-cocacola",
+      "chain": "kiwi",
+      "name": "Coca-Cola Zero",
+      "brand": "Coca-Cola",
+      "pack": "6 × 1,5 l",
+      "price": 89,
+      "unitPrice": "9,89 kr/l",
+      "category": "other",
+      "page": 21,
+      "ends": "13. des.",
+      "note": "Pant kommer i tillegg. Billig partivare.",
+      "amount": "kr/pk",
+      "image": "assets/offers/coverage-kiwi-p21-cocacola.jpg",
+      "bounds": [
+        0.5,
+        0.256667,
+        0.98,
+        0.64
+      ]
+    },
+    {
+      "id": "coverage-kiwi-p21-stratos",
+      "chain": "kiwi",
+      "name": "Stratos sjokolade",
+      "brand": "Nidar",
+      "pack": "150–185 g, assortert",
+      "price": 29.9,
+      "unitPrice": "161,62–199,33 kr/kg",
+      "category": "other",
+      "page": 21,
+      "ends": "31. des.",
+      "note": "Ekstra presset pris helt fram til 31. desember.",
+      "amount": "kr/pk",
+      "image": "assets/offers/coverage-kiwi-p21-stratos.jpg",
+      "bounds": [
+        0.02,
+        0.64,
+        0.44,
+        0.926667
+      ]
+    },
+    {
+      "id": "coverage-kiwi-p21-freia",
+      "chain": "kiwi",
+      "name": "Freia sjokolade",
+      "brand": "Freia",
+      "pack": "150–200 g, assortert",
+      "price": 29.9,
+      "unitPrice": "149,50–199,33 kr/kg",
+      "category": "other",
+      "page": 21,
+      "ends": "31. des.",
+      "note": "Ekstra presset pris helt fram til 31. desember.",
+      "amount": "kr/pk",
+      "image": "assets/offers/coverage-kiwi-p21-freia.jpg",
+      "bounds": [
+        0.445,
+        0.64,
+        0.98,
+        0.926667
+      ]
+    },
+    {
+      "id": "coverage-kiwi-p22-potetgull",
+      "chain": "kiwi",
+      "name": "Potetgull",
+      "brand": "Maarud",
+      "pack": "240–250 g, assortert",
+      "price": 24.9,
+      "unitPrice": "99,60–103,75 kr/kg",
+      "category": "other",
+      "page": 22,
+      "ends": "31. des.",
+      "note": "Ekstra presset pris helt fram til 31. desember.",
+      "amount": "kr/pk",
+      "image": "assets/offers/coverage-kiwi-p22-potetgull.jpg",
+      "bounds": [
+        0.025,
+        0.276667,
+        0.975,
+        0.58
+      ]
+    },
+    {
+      "id": "coverage-kiwi-p22-is",
+      "chain": "kiwi",
+      "name": "Premium fløteis",
+      "brand": "Hennig-Olsen",
+      "pack": "0,8–0,85 l",
+      "price": 69.9,
+      "unitPrice": "82,24–87,38 kr/l",
+      "category": "other",
+      "page": 22,
+      "ends": "31. des.",
+      "note": "Ekstra presset pris helt fram til 31. desember.",
+      "amount": "kr/pk",
+      "image": "assets/offers/coverage-kiwi-p22-is.jpg",
+      "bounds": [
+        0.025,
+        0.583333,
+        0.975,
+        0.926667
+      ]
+    },
+    {
+      "id": "coverage-kiwi-p23-julebrus-unil",
+      "chain": "kiwi",
+      "name": "Julebrus uten sukker",
+      "brand": "Unil",
+      "pack": "1,5 l",
+      "price": 8.9,
+      "unitPrice": "5,93 kr/l",
+      "category": "other",
+      "page": 23,
+      "ends": "13. des.",
+      "note": "Pant kommer i tillegg.",
+      "amount": "kr/pk",
+      "image": "assets/offers/coverage-kiwi-p23-julebrus-unil.jpg",
+      "bounds": [
+        0.02,
+        0.233333,
+        0.34,
+        0.64
+      ]
+    },
+    {
+      "id": "coverage-kiwi-p23-julebrus-sylte",
+      "chain": "kiwi",
+      "name": "Rudolf & Nissens julebrus uten sukker",
+      "brand": "Oskar Sylte",
+      "pack": "1,5 l",
+      "price": 18.9,
+      "unitPrice": "12,60 kr/l",
+      "category": "other",
+      "page": 23,
+      "ends": "13. des.",
+      "note": "Pant kommer i tillegg.",
+      "amount": "kr/pk",
+      "image": "assets/offers/coverage-kiwi-p23-julebrus-sylte.jpg",
+      "bounds": [
+        0.34,
+        0.233333,
+        0.66,
+        0.64
+      ]
+    },
+    {
+      "id": "coverage-kiwi-p23-appelsinjuice",
+      "chain": "kiwi",
+      "name": "Appelsinjuice ferskpresset med/uten fruktkjøtt",
+      "brand": "Cevita",
+      "pack": "1 l",
+      "price": 39.9,
+      "unitPrice": "",
+      "category": "other",
+      "page": 23,
+      "ends": "13. des.",
+      "note": "Pant kommer i tillegg.",
+      "amount": "kr/pk",
+      "image": "assets/offers/coverage-kiwi-p23-appelsinjuice.jpg",
+      "bounds": [
+        0.66,
+        0.233333,
+        0.98,
+        0.64
+      ]
+    },
+    {
+      "id": "coverage-kiwi-p23-hamar-julebrus",
+      "chain": "kiwi",
+      "name": "Hamar julebrus uten sukker",
+      "brand": "Hamar",
+      "pack": "6 × 0,33 l",
+      "price": 79,
+      "unitPrice": "39,90 kr/l",
+      "category": "other",
+      "page": 23,
+      "ends": "13. des.",
+      "note": "Pant kommer i tillegg.",
+      "amount": "kr/pk",
+      "image": "assets/offers/coverage-kiwi-p23-hamar-julebrus.jpg",
+      "bounds": [
+        0.1,
+        0.65,
+        0.785,
+        0.926667
+      ]
+    },
+    {
+      "id": "coverage-kiwi-p24-sylte-halv",
+      "chain": "kiwi",
+      "name": "Sylte halv rund",
+      "brand": "First Price",
+      "pack": "Ca. 450 g",
+      "price": 169,
+      "unitPrice": "169,00 kr/kg",
+      "category": "basics",
+      "page": 24,
+      "ends": "13. des.",
+      "note": "",
+      "amount": "kr/kg",
+      "image": "assets/offers/coverage-kiwi-p24-sylte-halv.jpg",
+      "bounds": [
+        0.02,
+        0.226667,
+        0.34,
+        0.543333
+      ]
+    },
+    {
+      "id": "coverage-kiwi-p24-sylte-skiver",
+      "chain": "kiwi",
+      "name": "Sylte i skiver",
+      "brand": "First Price",
+      "pack": "200 g",
+      "price": 34.8,
+      "unitPrice": "174,00 kr/kg",
+      "category": "basics",
+      "page": 24,
+      "ends": "13. des.",
+      "note": "",
+      "amount": "kr/pk",
+      "image": "assets/offers/coverage-kiwi-p24-sylte-skiver.jpg",
+      "bounds": [
+        0.34,
+        0.226667,
+        0.66,
+        0.543333
+      ]
+    },
+    {
+      "id": "coverage-kiwi-p24-juleskinke",
+      "chain": "kiwi",
+      "name": "Juleskinke kokt med svor",
+      "brand": "First Price",
+      "pack": "Ca. 1 kg",
+      "price": 119,
+      "unitPrice": "119,00 kr/kg",
+      "category": "dinner",
+      "page": 24,
+      "ends": "13. des.",
+      "note": "",
+      "amount": "kr/kg",
+      "image": "assets/offers/coverage-kiwi-p24-juleskinke.jpg",
+      "bounds": [
+        0.66,
+        0.226667,
+        0.98,
+        0.543333
+      ]
+    },
+    {
+      "id": "coverage-kiwi-p24-rodbeter-agurk",
+      "chain": "kiwi",
+      "name": "Rødbeter/agurk i skiver",
+      "brand": "First Price",
+      "pack": "490 g",
+      "price": 17.9,
+      "unitPrice": "55,08–63,93 kr/kg",
+      "category": "basics",
+      "page": 24,
+      "ends": "13. des.",
+      "note": "Kiloprisintervall som trykt i avisen.",
+      "amount": "kr/glass",
+      "image": "assets/offers/coverage-kiwi-p24-rodbeter-agurk.jpg",
+      "bounds": [
+        0.02,
+        0.546667,
+        0.35,
+        0.926667
+      ]
+    },
+    {
+      "id": "coverage-kiwi-p24-rosenkal",
+      "chain": "kiwi",
+      "name": "Rosenkål fryst",
+      "brand": "First Price",
+      "pack": "600 g",
+      "price": 17.9,
+      "unitPrice": "29,83 kr/kg",
+      "category": "produce",
+      "page": 24,
+      "ends": "13. des.",
+      "note": "",
+      "amount": "kr/pk",
+      "image": "assets/offers/coverage-kiwi-p24-rosenkal.jpg",
+      "bounds": [
+        0.67,
+        0.58,
+        0.98,
+        0.926667
+      ]
+    },
+    {
+      "id": "coverage-kiwi-p25-vossakorv",
+      "chain": "kiwi",
+      "name": "Vossakorv",
+      "brand": "First Price",
+      "pack": "350 g",
+      "price": 19.9,
+      "unitPrice": "56,86 kr/kg",
+      "category": "dinner",
+      "page": 25,
+      "ends": "13. des.",
+      "note": "",
+      "amount": "kr/pk",
+      "image": "assets/offers/coverage-kiwi-p25-vossakorv.jpg",
+      "bounds": [
+        0.025,
+        0.286667,
+        0.5,
+        0.58
+      ]
+    },
+    {
+      "id": "coverage-kiwi-p25-julepolse",
+      "chain": "kiwi",
+      "name": "Julepølse",
+      "brand": "First Price",
+      "pack": "400 g",
+      "price": 24.9,
+      "unitPrice": "62,25 kr/kg",
+      "category": "dinner",
+      "page": 25,
+      "ends": "13. des.",
+      "note": "",
+      "amount": "kr/pk",
+      "image": "assets/offers/coverage-kiwi-p25-julepolse.jpg",
+      "bounds": [
+        0.505,
+        0.286667,
+        0.99,
+        0.58
+      ]
+    },
+    {
+      "id": "coverage-kiwi-p25-sursild",
+      "chain": "kiwi",
+      "name": "Sursild",
+      "brand": "First Price",
+      "pack": "1 kg",
+      "price": 39.9,
+      "unitPrice": "",
+      "category": "basics",
+      "page": 25,
+      "ends": "13. des.",
+      "note": "",
+      "amount": "kr/pk",
+      "image": "assets/offers/coverage-kiwi-p25-sursild.jpg",
+      "bounds": [
+        0.02,
+        0.606667,
+        0.34,
+        0.926667
+      ]
+    },
+    {
+      "id": "coverage-kiwi-p25-tyttebaer",
+      "chain": "kiwi",
+      "name": "Tyttebærsyltetøy",
+      "brand": "First Price",
+      "pack": "960 g",
+      "price": 39.9,
+      "unitPrice": "41,56 kr/kg",
+      "category": "basics",
+      "page": 25,
+      "ends": "13. des.",
+      "note": "",
+      "amount": "kr/pk",
+      "image": "assets/offers/coverage-kiwi-p25-tyttebaer.jpg",
+      "bounds": [
+        0.34,
+        0.606667,
+        0.66,
+        0.926667
+      ]
+    },
+    {
+      "id": "coverage-kiwi-p25-surkal",
+      "chain": "kiwi",
+      "name": "Surkål",
+      "brand": "First Price",
+      "pack": "450 g",
+      "price": 5.9,
+      "unitPrice": "13,11 kr/kg",
+      "category": "basics",
+      "page": 25,
+      "ends": "13. des.",
+      "note": "",
+      "amount": "kr/pk",
+      "image": "assets/offers/coverage-kiwi-p25-surkal.jpg",
+      "bounds": [
+        0.66,
+        0.606667,
+        0.98,
+        0.926667
+      ]
+    },
+    {
+      "id": "coverage-kiwi-p26-clausthaler",
+      "chain": "kiwi",
+      "name": "Clausthaler Original alkoholfritt",
+      "brand": "Clausthaler",
+      "pack": "0,33 l, boks",
+      "price": 7.9,
+      "unitPrice": "23,94 kr/l",
+      "category": "other",
+      "page": 26,
+      "ends": "13. des.",
+      "note": "Pant kommer i tillegg. Alkoholfritt øl.",
+      "amount": "kr/pk",
+      "image": "assets/offers/coverage-kiwi-p26-clausthaler.jpg",
+      "bounds": [
+        0.02,
+        0.246667,
+        0.34,
+        0.583333
+      ]
+    },
+    {
+      "id": "coverage-kiwi-p26-santa",
+      "chain": "kiwi",
+      "name": "Santa Clausthaler alkoholfritt",
+      "brand": "Clausthaler",
+      "pack": "0,33 l, boks",
+      "price": 7.9,
+      "unitPrice": "23,94 kr/l",
+      "category": "other",
+      "page": 26,
+      "ends": "13. des.",
+      "note": "Pant kommer i tillegg. Alkoholfritt øl.",
+      "amount": "kr/pk",
+      "image": "assets/offers/coverage-kiwi-p26-santa.jpg",
+      "bounds": [
+        0.34,
+        0.246667,
+        0.66,
+        0.583333
+      ]
+    },
+    {
+      "id": "coverage-kiwi-p26-munkholm",
+      "chain": "kiwi",
+      "name": "Munkholm Original alkoholfritt",
+      "brand": "Munkholm",
+      "pack": "0,33 l, boks",
+      "price": 7.9,
+      "unitPrice": "23,94 kr/l",
+      "category": "other",
+      "page": 26,
+      "ends": "13. des.",
+      "note": "Pant kommer i tillegg. Alkoholfritt øl.",
+      "amount": "kr/pk",
+      "image": "assets/offers/coverage-kiwi-p26-munkholm.jpg",
+      "bounds": [
+        0.66,
+        0.246667,
+        0.98,
+        0.583333
+      ]
+    },
+    {
+      "id": "coverage-kiwi-p26-radler",
+      "chain": "kiwi",
+      "name": "Clausthaler Radler Lemon/Radler Lite Pear",
+      "brand": "Clausthaler",
+      "pack": "0,33 l, boks",
+      "price": 7.9,
+      "unitPrice": "23,94 kr/l",
+      "category": "other",
+      "page": 26,
+      "ends": "13. des.",
+      "note": "Pant kommer i tillegg. Alkoholfritt øl.",
+      "amount": "kr/pk",
+      "image": "assets/offers/coverage-kiwi-p26-radler.jpg",
+      "bounds": [
+        0.02,
+        0.583333,
+        0.34,
+        0.94
+      ]
+    },
+    {
+      "id": "coverage-kiwi-p26-vorterol",
+      "chain": "kiwi",
+      "name": "Vørterøl alkoholfritt",
+      "brand": "",
+      "pack": "0,33 l, boks",
+      "price": 7.9,
+      "unitPrice": "23,94 kr/l",
+      "category": "other",
+      "page": 26,
+      "ends": "13. des.",
+      "note": "Pant kommer i tillegg. Alkoholfritt øl.",
+      "amount": "kr/pk",
+      "image": "assets/offers/coverage-kiwi-p26-vorterol.jpg",
+      "bounds": [
+        0.34,
+        0.583333,
+        0.66,
+        0.94
+      ]
+    },
+    {
+      "id": "coverage-kiwi-p26-juleol",
+      "chain": "kiwi",
+      "name": "Munkholm juleøl alkoholfritt",
+      "brand": "Munkholm",
+      "pack": "0,33 l, boks",
+      "price": 7.9,
+      "unitPrice": "23,94 kr/l",
+      "category": "other",
+      "page": 26,
+      "ends": "13. des.",
+      "note": "Pant kommer i tillegg. Alkoholfritt øl.",
+      "amount": "kr/pk",
+      "image": "assets/offers/coverage-kiwi-p26-juleol.jpg",
+      "bounds": [
+        0.66,
+        0.583333,
+        0.98,
+        0.94
+      ]
+    },
+    {
+      "id": "coverage-kiwi-p27-sukker",
+      "chain": "kiwi",
+      "name": "Sukker",
+      "brand": "Eldorado",
+      "pack": "1 kg",
+      "price": 32.9,
+      "unitPrice": "",
+      "category": "basics",
+      "page": 27,
+      "ends": "13. des.",
+      "note": "",
+      "amount": "kr/pk",
+      "image": "assets/offers/coverage-kiwi-p27-sukker.jpg",
+      "bounds": [
+        0.02,
+        0.246667,
+        0.34,
+        0.593333
+      ]
+    },
+    {
+      "id": "coverage-kiwi-p27-melis",
+      "chain": "kiwi",
+      "name": "Melis",
+      "brand": "Eldorado",
+      "pack": "500 g",
+      "price": 13.9,
+      "unitPrice": "27,80 kr/kg",
+      "category": "basics",
+      "page": 27,
+      "ends": "13. des.",
+      "note": "",
+      "amount": "kr/pk",
+      "image": "assets/offers/coverage-kiwi-p27-melis.jpg",
+      "bounds": [
+        0.34,
+        0.246667,
+        0.66,
+        0.593333
+      ]
+    },
+    {
+      "id": "coverage-kiwi-p27-kokesjokolade",
+      "chain": "kiwi",
+      "name": "Kokesjokolade lys/mørk",
+      "brand": "Eldorado",
+      "pack": "100 g",
+      "price": 14.9,
+      "unitPrice": "149,00 kr/kg",
+      "category": "basics",
+      "page": 27,
+      "ends": "13. des.",
+      "note": "",
+      "amount": "kr/pk",
+      "image": "assets/offers/coverage-kiwi-p27-kokesjokolade.jpg",
+      "bounds": [
+        0.66,
+        0.246667,
+        0.98,
+        0.593333
+      ]
+    },
+    {
+      "id": "coverage-kiwi-p27-melange",
+      "chain": "kiwi",
+      "name": "Melange margarin",
+      "brand": "Mills",
+      "pack": "500 g",
+      "price": 36.9,
+      "unitPrice": "73,80 kr/kg",
+      "category": "basics",
+      "page": 27,
+      "ends": "13. des.",
+      "note": "",
+      "amount": "kr/pk",
+      "image": "assets/offers/coverage-kiwi-p27-melange.jpg",
+      "bounds": [
+        0.02,
+        0.593333,
+        0.34,
+        0.926667
+      ]
+    },
+    {
+      "id": "coverage-kiwi-p27-marsipan",
+      "chain": "kiwi",
+      "name": "Marsipan",
+      "brand": "Eldorado",
+      "pack": "500 g",
+      "price": 19.9,
+      "unitPrice": "39,80 kr/kg",
+      "category": "basics",
+      "page": 27,
+      "ends": "13. des.",
+      "note": "",
+      "amount": "kr/pk",
+      "image": "assets/offers/coverage-kiwi-p27-marsipan.jpg",
+      "bounds": [
+        0.34,
+        0.593333,
+        0.66,
+        0.926667
+      ]
+    },
+    {
+      "id": "coverage-kiwi-p27-grotris",
+      "chain": "kiwi",
+      "name": "Geisha grøtris",
+      "brand": "Toro",
+      "pack": "800 g",
+      "price": 14.9,
+      "unitPrice": "18,62 kr/kg",
+      "category": "basics",
+      "page": 27,
+      "ends": "13. des.",
+      "note": "",
+      "amount": "kr/pk",
+      "image": "assets/offers/coverage-kiwi-p27-grotris.jpg",
+      "bounds": [
+        0.66,
+        0.593333,
+        0.98,
+        0.926667
+      ]
+    },
+    {
+      "id": "coverage-kiwi-p28-laban",
+      "chain": "kiwi",
+      "name": "Labans Nissefest",
+      "brand": "Nidar",
+      "pack": "350 g",
+      "price": 39.9,
+      "unitPrice": "114,00 kr/kg",
+      "category": "other",
+      "page": 28,
+      "ends": "13. des.",
+      "note": "",
+      "amount": "kr/pk",
+      "image": "assets/offers/coverage-kiwi-p28-laban.jpg",
+      "bounds": [
+        0.05,
+        0.26,
+        0.46,
+        0.573333
+      ]
+    },
+    {
+      "id": "coverage-kiwi-p28-julemarsipan",
+      "chain": "kiwi",
+      "name": "Julemarsipan",
+      "brand": "Nidar",
+      "pack": "193 g, marsipan og sjokolade",
+      "price": 39.9,
+      "unitPrice": "206,74 kr/kg",
+      "category": "other",
+      "page": 28,
+      "ends": "13. des.",
+      "note": "",
+      "amount": "kr/pk",
+      "image": "assets/offers/coverage-kiwi-p28-julemarsipan.jpg",
+      "bounds": [
+        0.51,
+        0.26,
+        0.95,
+        0.573333
+      ]
+    },
+    {
+      "id": "coverage-kiwi-p28-juleskum",
+      "chain": "kiwi",
+      "name": "Juleskum",
+      "brand": "Cloetta",
+      "pack": "200 g",
+      "price": 19.9,
+      "unitPrice": "99,50 kr/kg",
+      "category": "other",
+      "page": 28,
+      "ends": "13. des.",
+      "note": "",
+      "amount": "kr/pk",
+      "image": "assets/offers/coverage-kiwi-p28-juleskum.jpg",
+      "bounds": [
+        0.025,
+        0.613333,
+        0.35,
+        0.926667
+      ]
+    },
+    {
+      "id": "coverage-kiwi-p28-supermix",
+      "chain": "kiwi",
+      "name": "Supermix Jul",
+      "brand": "Brynild",
+      "pack": "220 g",
+      "price": 44.9,
+      "unitPrice": "204,09 kr/kg",
+      "category": "other",
+      "page": 28,
+      "ends": "13. des.",
+      "note": "",
+      "amount": "kr/pk",
+      "image": "assets/offers/coverage-kiwi-p28-supermix.jpg",
+      "bounds": [
+        0.35,
+        0.613333,
+        0.675,
+        0.926667
+      ]
+    },
+    {
+      "id": "coverage-kiwi-p28-stardust",
+      "chain": "kiwi",
+      "name": "Stardust",
+      "brand": "Haribo",
+      "pack": "170 g",
+      "price": 19.9,
+      "unitPrice": "117,06 kr/kg",
+      "category": "other",
+      "page": 28,
+      "ends": "13. des.",
+      "note": "",
+      "amount": "kr/pk",
+      "image": "assets/offers/coverage-kiwi-p28-stardust.jpg",
+      "bounds": [
+        0.675,
+        0.613333,
+        1.0,
+        0.926667
+      ]
+    },
+    {
+      "id": "coverage-kiwi-p30-pommes",
+      "chain": "kiwi",
+      "name": "Pommes frites fryst",
+      "brand": "First Price",
+      "pack": "1,2 kg",
+      "price": 23.9,
+      "unitPrice": "19,92 kr/kg",
+      "category": "dinner",
+      "page": 30,
+      "ends": "13. des.",
+      "note": "",
+      "amount": "kr/pk",
+      "image": "assets/offers/coverage-kiwi-p30-pommes.jpg",
+      "bounds": [
+        0.02,
+        0.463333,
+        0.315,
+        0.696667
+      ]
+    },
+    {
+      "id": "coverage-kiwi-p30-brokkoliblanding",
+      "chain": "kiwi",
+      "name": "Brokkoliblanding fryst",
+      "brand": "First Price",
+      "pack": "500 g",
+      "price": 15.9,
+      "unitPrice": "31,80 kr/kg",
+      "category": "produce",
+      "page": 30,
+      "ends": "13. des.",
+      "note": "",
+      "amount": "kr/pk",
+      "image": "assets/offers/coverage-kiwi-p30-brokkoliblanding.jpg",
+      "bounds": [
+        0.02,
+        0.706667,
+        0.335,
+        0.913333
+      ]
+    },
+    {
+      "id": "coverage-kiwi-p30-lapskaus",
+      "chain": "kiwi",
+      "name": "Lapskausblanding fryst",
+      "brand": "First Price",
+      "pack": "800 g",
+      "price": 14.9,
+      "unitPrice": "18,63 kr/kg",
+      "category": "produce",
+      "page": 30,
+      "ends": "13. des.",
+      "note": "",
+      "amount": "kr/pk",
+      "image": "assets/offers/coverage-kiwi-p30-lapskaus.jpg",
+      "bounds": [
+        0.655,
+        0.706667,
+        0.98,
+        0.913333
+      ]
+    },
+    {
+      "id": "coverage-kiwi-p31-bleier-bonus",
+      "chain": "kiwi",
+      "name": "Bleieavtale",
+      "brand": "Libero / Pampers / Vilje",
+      "pack": "Bleiepakker",
+      "price": null,
+      "unitPrice": "",
+      "category": "other",
+      "page": 31,
+      "ends": "13. des.",
+      "note": "Krever digital avtale med KIWI PLUSS. Gjelder Libero, Pampers og Vilje bleiepakker. Bonus på hver pakke, ikke direkte prisavslag.",
+      "amount": "",
+      "image": "assets/offers/coverage-kiwi-p31-bleier-bonus.jpg",
+      "bounds": [
+        0.02,
+        0.025,
+        0.27,
+        0.267
+      ],
+      "offerLabel": "50 % Trumf-bonus"
+    },
+    {
+      "id": "coverage-kiwi-p31-hygiene-bonus",
+      "chain": "kiwi",
+      "name": "Bind-, tampong- og truseinnleggsavtale",
+      "brand": "",
+      "pack": "Alle bind-, tampong- og truseinnleggspakker",
+      "price": null,
+      "unitPrice": "",
+      "category": "other",
+      "page": 31,
+      "ends": "13. des.",
+      "note": "Krever digital avtale med KIWI PLUSS. Bonus på hver pakke, ikke direkte prisavslag.",
+      "amount": "",
+      "image": "assets/offers/coverage-kiwi-p31-hygiene-bonus.jpg",
+      "bounds": [
+        0.275,
+        0.025,
+        0.58,
+        0.267
+      ],
+      "offerLabel": "50 % Trumf-bonus"
+    },
+    {
+      "id": "coverage-kiwi-p31-nedpriset-gront",
+      "chain": "kiwi",
+      "name": "Nedpriset frukt og grønt – Fortsatt God",
+      "brand": "",
+      "pack": "Utvalgte varer i butikk",
+      "price": null,
+      "unitPrice": "",
+      "category": "produce",
+      "page": 31,
+      "ends": "13. des.",
+      "note": "Restemattips og nedpriset frukt og grønt. Ingen fast pris eller rabattprosent oppgitt i avisen.",
+      "amount": "",
+      "image": "assets/offers/coverage-kiwi-p31-nedpriset-gront.jpg",
+      "bounds": [
+        0.02,
+        0.316667,
+        0.985,
+        0.576667
+      ],
+      "offerLabel": "Se nedsatt pris i butikken"
+    }
+  ],
+  "overrides": {
+    "cabbage": {
+      "bounds": [
+        0.655,
+        0.666667,
+        0.98,
+        0.93
+      ]
+    },
+    "pinne": {
+      "bounds": [
+        0.02,
+        0.24,
+        0.5,
+        0.576667
+      ]
+    },
+    "expand-kiwi-graddost": {
+      "bounds": [
+        0.645,
+        0.23,
+        0.98,
+        0.583333
+      ]
+    },
+    "expand-kiwi-julebrunost": {
+      "bounds": [
+        0.025,
+        0.6,
+        0.53,
+        0.926667
+      ]
+    },
+    "expand-kiwi-edamer": {
+      "bounds": [
+        0.535,
+        0.6,
+        0.98,
+        0.926667
+      ]
+    },
+    "expand-kiwi-kornbrod": {
+      "bounds": [
+        0.02,
+        0.23,
+        0.48,
+        0.586667
+      ]
+    },
+    "expand-kiwi-surdeigsbrod": {
+      "bounds": [
+        0.505,
+        0.226667,
+        0.97,
+        0.586667
+      ]
+    },
+    "expand-kiwi-spelt-solsikke": {
+      "bounds": [
+        0.02,
+        0.59,
+        0.495,
+        0.926667
+      ]
+    },
+    "expand-kiwi-speltbrod": {
+      "bounds": [
+        0.505,
+        0.59,
+        0.97,
+        0.926667
+      ]
+    },
+    "salmon": {
+      "bounds": [
+        0.61,
+        0.25,
+        0.98,
+        0.587
+      ]
+    },
+    "expand-kiwi-mandelpoteter": {
+      "bounds": [
+        0.02,
+        0.24,
+        0.48,
+        0.583333
+      ]
+    },
+    "expand-kiwi-sma-poteter": {
+      "bounds": [
+        0.5,
+        0.24,
+        0.98,
+        0.583333
+      ]
+    },
+    "expand-kiwi-spisskal": {
+      "bounds": [
+        0.02,
+        0.24,
+        0.495,
+        0.583333
+      ]
+    },
+    "expand-kiwi-kalrot": {
+      "bounds": [
+        0.5,
+        0.24,
+        0.98,
+        0.583333
+      ]
+    },
+    "expand-kiwi-purre": {
+      "bounds": [
+        0.325,
+        0.586667,
+        0.655,
+        0.926667
+      ]
+    },
+    "expand-kiwi-gulrot": {
+      "bounds": [
+        0.655,
+        0.59,
+        0.98,
+        0.926667
+      ]
+    },
+    "expand-kiwi-kokte-mandelpoteter": {
+      "bounds": [
+        0.02,
+        0.263333,
+        0.33,
+        0.616667
+      ]
+    },
+    "expand-kiwi-ertestuing": {
+      "bounds": [
+        0.02,
+        0.666667,
+        0.33,
+        0.926667
+      ]
+    },
+    "expand-kiwi-kalrotstappe": {
+      "bounds": [
+        0.655,
+        0.666667,
+        0.98,
+        0.926667
+      ]
+    },
+    "expand-kiwi-egg": {
+      "bounds": [
+        0.35,
+        0.546667,
+        0.655,
+        0.926667
+      ]
+    },
+    "expand-kiwi-brokkolitopper": {
+      "bounds": [
+        0.32,
+        0.466667,
+        0.65,
+        0.696667
+      ]
+    },
+    "expand-kiwi-erter": {
+      "bounds": [
+        0.645,
+        0.466667,
+        0.98,
+        0.696667
+      ]
+    },
+    "expand-kiwi-aspargesbonner": {
+      "bounds": [
+        0.32,
+        0.706667,
+        0.655,
+        0.916667
+      ]
+    }
+  },
+  "reviewedPages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31
+  ],
+  "skipped": [
+    {
+      "page": 29,
+      "reason": "Informasjon om KIWI prissjekk; ingen særskilt vare eller tilbudsflis."
+    },
+    {
+      "page": 31,
+      "reason": "Nederste del er generell informasjon om reseptfrie legemidler, uten særskilt produkt eller tilbud; de tre konkrete bonus-/kategoriannonsene øverst er kartlagt."
+    }
+  ]
+}

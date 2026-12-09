@@ -1,0 +1,1627 @@
+{
+  "offers": [
+    {
+      "id": "coverage-meny-p01-ribbe",
+      "chain": "meny",
+      "name": "Nystekt ribbe",
+      "brand": "MENYs kjøkken",
+      "pack": "Pr. hg",
+      "price": 29.9,
+      "unitPrice": "299,00 kr/kg",
+      "category": "dinner",
+      "page": 1,
+      "ends": "12. des.",
+      "note": "Kundeavis 6.–12. desember 2026. Pris per 100 g; kjøpsbeløp avhenger av faktisk vekt. Førpris 33,90 kr/hg.",
+      "amount": "kr/hg",
+      "image": "assets/offers/coverage-meny-p01-ribbe.jpg",
+      "bounds": [
+        0.655959,
+        0.439333,
+        0.978867,
+        0.685333
+      ],
+      "offerLabel": "29,90 kr/hg"
+    },
+    {
+      "id": "coverage-meny-p01-fiskeloins",
+      "chain": "meny",
+      "name": "Fiskeloins",
+      "brand": "Salma / Frøya / Lerøy / Odé",
+      "pack": "180–650 g, laks/torsk",
+      "price": null,
+      "unitPrice": "",
+      "category": "dinner",
+      "page": 1,
+      "ends": "12. des.",
+      "note": "Kundeavis 6.–12. desember 2026. Stort utvalg; eksakt sluttpris er ikke trykt.",
+      "amount": "",
+      "image": "assets/offers/coverage-meny-p01-fiskeloins.jpg",
+      "bounds": [
+        0.267117,
+        0.72,
+        0.499577,
+        0.95
+      ],
+      "offerLabel": "20 % rabatt"
+    },
+    {
+      "id": "coverage-meny-p01-klementiner",
+      "chain": "meny",
+      "name": "Klementiner",
+      "brand": "Cevita",
+      "pack": "Import, løsvekt",
+      "price": 19.9,
+      "unitPrice": "19,90 kr/kg",
+      "category": "produce",
+      "page": 1,
+      "ends": "12. des.",
+      "note": "Kundeavis 6.–12. desember 2026. Kilopris; kjøpsbeløp avhenger av faktisk vekt.",
+      "amount": "kr/kg",
+      "image": "assets/offers/coverage-meny-p01-klementiner.jpg",
+      "bounds": [
+        0.502959,
+        0.72,
+        0.735418,
+        0.95
+      ],
+      "offerLabel": "19,90 kr/kg"
+    },
+    {
+      "id": "coverage-meny-p01-jacobs",
+      "chain": "meny",
+      "name": "Jacobs Utvalgte, plukk & miks",
+      "brand": "Jacobs Utvalgte",
+      "pack": "Utvalgte varianter",
+      "price": null,
+      "unitPrice": "",
+      "category": "other",
+      "page": 1,
+      "ends": "12. des.",
+      "note": "Kundeavis 6.–12. desember 2026. Alle produkter. 33 % av summen trekkes fra i kassen. Krever kjøp av 3; enkeltpris er ikke trykt.",
+      "amount": "",
+      "image": "assets/offers/coverage-meny-p01-jacobs.jpg",
+      "bounds": [
+        0.739645,
+        0.72,
+        0.978867,
+        0.95
+      ],
+      "offerLabel": "3 for 2"
+    },
+    {
+      "id": "coverage-meny-p03-fiskeloins",
+      "chain": "meny",
+      "name": "Fiskeloins",
+      "brand": "Salma / Frøya / Lerøy / Odé",
+      "pack": "180–650 g, torsk/laks",
+      "price": null,
+      "unitPrice": "",
+      "category": "dinner",
+      "page": 3,
+      "ends": "12. des.",
+      "note": "Kundeavis 6.–12. desember 2026. Stort utvalg; eksakt sluttpris er ikke trykt.",
+      "amount": "",
+      "image": "assets/offers/coverage-meny-p03-fiskeloins.jpg",
+      "bounds": [
+        0.739645,
+        0.133333,
+        0.963652,
+        0.44
+      ],
+      "offerLabel": "20 % rabatt"
+    },
+    {
+      "id": "coverage-meny-p03-garnvik-laks",
+      "chain": "meny",
+      "name": "Røkt / varmrøkt laks",
+      "brand": "Garnvik",
+      "pack": "200 g",
+      "price": 129,
+      "unitPrice": "645,00 kr/kg",
+      "category": "basics",
+      "page": 3,
+      "ends": "12. des.",
+      "note": "Kundeavis 6.–12. desember 2026. Førpris 165,00 kr.",
+      "amount": "kr/pk",
+      "image": "assets/offers/coverage-meny-p03-garnvik-laks.jpg",
+      "bounds": [
+        0.739645,
+        0.453333,
+        0.963652,
+        0.7
+      ],
+      "offerLabel": "129,00 kr/pk"
+    },
+    {
+      "id": "coverage-meny-p03-jacobs",
+      "chain": "meny",
+      "name": "Jacobs Utvalgte, plukk & miks",
+      "brand": "Jacobs Utvalgte",
+      "pack": "Utvalgte varianter",
+      "price": null,
+      "unitPrice": "",
+      "category": "other",
+      "page": 3,
+      "ends": "12. des.",
+      "note": "Kundeavis 6.–12. desember 2026. Alle produkter. 33 % av summen trekkes fra i kassen. Krever kjøp av 3; enkeltpris er ikke trykt.",
+      "amount": "",
+      "image": "assets/offers/coverage-meny-p03-jacobs.jpg",
+      "bounds": [
+        0.033812,
+        0.76,
+        0.726965,
+        0.973333
+      ],
+      "offerLabel": "3 for 2"
+    },
+    {
+      "id": "coverage-meny-p04-angusburger-varm",
+      "chain": "meny",
+      "name": "Varm angusburger",
+      "brand": "MENY",
+      "pack": "Ca. 195 g, cheddar, BBQ-saus og brioche",
+      "price": 64.9,
+      "unitPrice": "332,82 kr/kg",
+      "category": "dinner",
+      "page": 4,
+      "ends": "12. des.",
+      "note": "Kundeavis 6.–12. desember 2026. ",
+      "amount": "kr/stk",
+      "image": "assets/offers/coverage-meny-p04-angusburger-varm.jpg",
+      "bounds": [
+        0.038039,
+        0.12,
+        0.961961,
+        0.515333
+      ],
+      "offerLabel": "64,90 kr/stk"
+    },
+    {
+      "id": "coverage-meny-p04-fiskekaker",
+      "chain": "meny",
+      "name": "Ferske fiskekaker",
+      "brand": "Fra fiskedisken",
+      "pack": "95 g, kolje/steinbit",
+      "price": 17.9,
+      "unitPrice": "188,42 kr/kg",
+      "category": "dinner",
+      "page": 4,
+      "ends": "12. des.",
+      "note": "Kundeavis 6.–12. desember 2026. ",
+      "amount": "kr/stk",
+      "image": "assets/offers/coverage-meny-p04-fiskekaker.jpg",
+      "bounds": [
+        0.033812,
+        0.526667,
+        0.338123,
+        0.74
+      ],
+      "offerLabel": "17,90 kr/stk"
+    },
+    {
+      "id": "coverage-meny-p04-baconburger",
+      "chain": "meny",
+      "name": "Baconburger",
+      "brand": "MENYs kjøkken",
+      "pack": "Ca. 140 g",
+      "price": 20,
+      "unitPrice": "142,86 kr/kg",
+      "category": "dinner",
+      "page": 4,
+      "ends": "12. des.",
+      "note": "Kundeavis 6.–12. desember 2026. Førpris 33,00 kr.",
+      "amount": "kr/stk",
+      "image": "assets/offers/coverage-meny-p04-baconburger.jpg",
+      "bounds": [
+        0.346577,
+        0.526667,
+        0.653423,
+        0.74
+      ],
+      "offerLabel": "20,00 kr/stk"
+    },
+    {
+      "id": "coverage-meny-p04-angusburger",
+      "chain": "meny",
+      "name": "Fersk angusburger",
+      "brand": "MENY",
+      "pack": "130 g, original",
+      "price": 29.9,
+      "unitPrice": "230,00 kr/kg",
+      "category": "dinner",
+      "page": 4,
+      "ends": "12. des.",
+      "note": "Kundeavis 6.–12. desember 2026. Førpris 36,90 kr.",
+      "amount": "kr/stk",
+      "image": "assets/offers/coverage-meny-p04-angusburger.jpg",
+      "bounds": [
+        0.659341,
+        0.526667,
+        0.963652,
+        0.74
+      ],
+      "offerLabel": "29,90 kr/stk"
+    },
+    {
+      "id": "coverage-meny-p04-lasagne",
+      "chain": "meny",
+      "name": "Lasagne",
+      "brand": "MENY",
+      "pack": "Pr. hg",
+      "price": 24.9,
+      "unitPrice": "249,00 kr/kg",
+      "category": "dinner",
+      "page": 4,
+      "ends": "12. des.",
+      "note": "Kundeavis 6.–12. desember 2026. Pris per 100 g; kjøpsbeløp avhenger av faktisk vekt.",
+      "amount": "kr/hg",
+      "image": "assets/offers/coverage-meny-p04-lasagne.jpg",
+      "bounds": [
+        0.033812,
+        0.75,
+        0.338123,
+        0.973333
+      ],
+      "offerLabel": "24,90 kr/hg"
+    },
+    {
+      "id": "coverage-meny-p04-arrabbiata",
+      "chain": "meny",
+      "name": "Pasta arrabbiata",
+      "brand": "MENYs kjøkken",
+      "pack": "Pr. hg",
+      "price": 16.9,
+      "unitPrice": "169,00 kr/kg",
+      "category": "dinner",
+      "page": 4,
+      "ends": "12. des.",
+      "note": "Kundeavis 6.–12. desember 2026. Med kylling. Pris per 100 g; kjøpsbeløp avhenger av faktisk vekt. Førpris 23,90 kr/hg.",
+      "amount": "kr/hg",
+      "image": "assets/offers/coverage-meny-p04-arrabbiata.jpg",
+      "bounds": [
+        0.346577,
+        0.75,
+        0.653423,
+        0.973333
+      ],
+      "offerLabel": "16,90 kr/hg"
+    },
+    {
+      "id": "coverage-meny-p04-lussekatt",
+      "chain": "meny",
+      "name": "Lussekatt",
+      "brand": "Fra bakeriet",
+      "pack": "50 g",
+      "price": 10,
+      "unitPrice": "200,00 kr/kg",
+      "category": "basics",
+      "page": 4,
+      "ends": "12. des.",
+      "note": "Kundeavis 6.–12. desember 2026. Førpris 19,90 kr.",
+      "amount": "kr/stk",
+      "image": "assets/offers/coverage-meny-p04-lussekatt.jpg",
+      "bounds": [
+        0.659341,
+        0.75,
+        0.963652,
+        0.973333
+      ],
+      "offerLabel": "10,00 kr/stk"
+    },
+    {
+      "id": "coverage-meny-p05-klementiner-blad",
+      "chain": "meny",
+      "name": "Klementiner med blader",
+      "brand": "Bollo",
+      "pack": "750 g, import",
+      "price": 39.9,
+      "unitPrice": "53,20 kr/kg",
+      "category": "produce",
+      "page": 5,
+      "ends": "12. des.",
+      "note": "Kundeavis 6.–12. desember 2026. ",
+      "amount": "kr/pk",
+      "image": "assets/offers/coverage-meny-p05-klementiner-blad.jpg",
+      "bounds": [
+        0.033812,
+        0.526667,
+        0.338123,
+        0.74
+      ],
+      "offerLabel": "39,90 kr/pk"
+    },
+    {
+      "id": "coverage-meny-p05-rod-kiwi",
+      "chain": "meny",
+      "name": "Rød kiwi",
+      "brand": "Del Monte",
+      "pack": "300 g / 4-pk, import",
+      "price": 34.9,
+      "unitPrice": "116,33 kr/kg",
+      "category": "produce",
+      "page": 5,
+      "ends": "12. des.",
+      "note": "Kundeavis 6.–12. desember 2026. ",
+      "amount": "kr/pk",
+      "image": "assets/offers/coverage-meny-p05-rod-kiwi.jpg",
+      "bounds": [
+        0.659341,
+        0.526667,
+        0.963652,
+        0.74
+      ],
+      "offerLabel": "34,90 kr/pk"
+    },
+    {
+      "id": "coverage-meny-p06-jacobs",
+      "chain": "meny",
+      "name": "Jacobs Utvalgte, plukk & miks",
+      "brand": "Jacobs Utvalgte",
+      "pack": "Utvalgte varianter",
+      "price": null,
+      "unitPrice": "",
+      "category": "other",
+      "page": 6,
+      "ends": "12. des.",
+      "note": "Kundeavis 6.–12. desember 2026. Alle produkter. 33 % av summen trekkes fra i kassen. Krever kjøp av 3; enkeltpris er ikke trykt.",
+      "amount": "",
+      "image": "assets/offers/coverage-meny-p06-jacobs.jpg",
+      "bounds": [
+        0.038039,
+        0.03,
+        0.963652,
+        0.564667
+      ],
+      "offerLabel": "3 for 2"
+    },
+    {
+      "id": "coverage-meny-p06-gavekort",
+      "chain": "meny",
+      "name": "Gavekort",
+      "brand": "MENY",
+      "pack": "Valgfri sum",
+      "price": null,
+      "unitPrice": "",
+      "category": "other",
+      "page": 6,
+      "ends": "12. des.",
+      "note": "Kundeavis 6.–12. desember 2026. Gavekort kan kjøpes på valgfri sum; fast pris er ikke oppgitt.",
+      "amount": "",
+      "image": "assets/offers/coverage-meny-p06-gavekort.jpg",
+      "bounds": [
+        0.033812,
+        0.573333,
+        0.338123,
+        0.77
+      ],
+      "offerLabel": "Valgfri sum"
+    },
+    {
+      "id": "coverage-meny-p06-askim",
+      "chain": "meny",
+      "name": "Matgave fra Askim / Rørosbakeren",
+      "brand": "Askim / Rørosbakeren",
+      "pack": "4-pk: eplemost, ripsgelé, jordbærsyltetøy, Knekkis kjeks",
+      "price": 299,
+      "unitPrice": "",
+      "category": "other",
+      "page": 6,
+      "ends": "12. des.",
+      "note": "Kundeavis 6.–12. desember 2026. ",
+      "amount": "kr/pk",
+      "image": "assets/offers/coverage-meny-p06-askim.jpg",
+      "bounds": [
+        0.346577,
+        0.573333,
+        0.653423,
+        0.77
+      ],
+      "offerLabel": "299,00 kr/pk"
+    },
+    {
+      "id": "coverage-meny-p06-sjokoladefryd",
+      "chain": "meny",
+      "name": "Sjokoladefryd",
+      "brand": "Jentene på Tunet",
+      "pack": "65 g / 6 biter",
+      "price": 139,
+      "unitPrice": "2138,46 kr/kg",
+      "category": "other",
+      "page": 6,
+      "ends": "12. des.",
+      "note": "Kundeavis 6.–12. desember 2026. Førpris 159,00 kr.",
+      "amount": "kr/pk",
+      "image": "assets/offers/coverage-meny-p06-sjokoladefryd.jpg",
+      "bounds": [
+        0.659341,
+        0.573333,
+        0.963652,
+        0.77
+      ],
+      "offerLabel": "139,00 kr/pk"
+    },
+    {
+      "id": "coverage-meny-p06-frisider",
+      "chain": "meny",
+      "name": "Frisider, alkoholfri",
+      "brand": "Frisider",
+      "pack": "2 × 0,75 l, eple/bringebær og eple",
+      "price": 229,
+      "unitPrice": "152,67 kr/l",
+      "category": "other",
+      "page": 6,
+      "ends": "12. des.",
+      "note": "Kundeavis 6.–12. desember 2026. ",
+      "amount": "kr/pk",
+      "image": "assets/offers/coverage-meny-p06-frisider.jpg",
+      "bounds": [
+        0.033812,
+        0.78,
+        0.338123,
+        0.973333
+      ],
+      "offerLabel": "229,00 kr/pk"
+    },
+    {
+      "id": "coverage-meny-p06-inderoy",
+      "chain": "meny",
+      "name": "Akevittsennep og julesennep",
+      "brand": "Inderøy 64°",
+      "pack": "2 × 250 g",
+      "price": 119,
+      "unitPrice": "238,00 kr/kg",
+      "category": "basics",
+      "page": 6,
+      "ends": "12. des.",
+      "note": "Kundeavis 6.–12. desember 2026. ",
+      "amount": "kr/pk",
+      "image": "assets/offers/coverage-meny-p06-inderoy.jpg",
+      "bounds": [
+        0.346577,
+        0.78,
+        0.653423,
+        0.973333
+      ],
+      "offerLabel": "119,00 kr/pk"
+    },
+    {
+      "id": "coverage-meny-p06-royland",
+      "chain": "meny",
+      "name": "Salami og syltetøy, gavepakke",
+      "brand": "Røyland Gård / Inderøy Slakteri",
+      "pack": "570 g / 3-pk",
+      "price": 319,
+      "unitPrice": "559,65 kr/kg",
+      "category": "other",
+      "page": 6,
+      "ends": "12. des.",
+      "note": "Kundeavis 6.–12. desember 2026. ",
+      "amount": "kr/pk",
+      "image": "assets/offers/coverage-meny-p06-royland.jpg",
+      "bounds": [
+        0.659341,
+        0.78,
+        0.963652,
+        0.973333
+      ],
+      "offerLabel": "319,00 kr/pk"
+    },
+    {
+      "id": "coverage-meny-p07-julestjerne",
+      "chain": "meny",
+      "name": "Julestjerne",
+      "brand": "",
+      "pack": "12 cm",
+      "price": 49.9,
+      "unitPrice": "",
+      "category": "other",
+      "page": 7,
+      "ends": "12. des.",
+      "note": "Kundeavis 6.–12. desember 2026. ",
+      "amount": "kr/stk",
+      "image": "assets/offers/coverage-meny-p07-julestjerne.jpg",
+      "bounds": [
+        0.033812,
+        0.023333,
+        0.257819,
+        0.276667
+      ],
+      "offerLabel": "49,90 kr/stk"
+    },
+    {
+      "id": "coverage-meny-p07-einerrokt",
+      "chain": "meny",
+      "name": "Einerrøkt laks / ørret",
+      "brand": "Lofoten",
+      "pack": "220 g",
+      "price": 99,
+      "unitPrice": "450,00 kr/kg",
+      "category": "basics",
+      "page": 7,
+      "ends": "12. des.",
+      "note": "Kundeavis 6.–12. desember 2026. Førpris 135,00–139,00 kr.",
+      "amount": "kr/pk",
+      "image": "assets/offers/coverage-meny-p07-einerrokt.jpg",
+      "bounds": [
+        0.270499,
+        0.023333,
+        0.492815,
+        0.28
+      ],
+      "offerLabel": "99,00 kr/pk"
+    },
+    {
+      "id": "coverage-meny-p07-nidelven",
+      "chain": "meny",
+      "name": "Nidelven blå",
+      "brand": "Gangstad gårdsysteri",
+      "pack": "Fra ostedisken, pr. hg",
+      "price": 48.9,
+      "unitPrice": "489,00 kr/kg",
+      "category": "basics",
+      "page": 7,
+      "ends": "12. des.",
+      "note": "Kundeavis 6.–12. desember 2026. Førpris 70,90 kr/hg; kjøpsbeløp avhenger av vekt.",
+      "amount": "kr/hg",
+      "image": "assets/offers/coverage-meny-p07-nidelven.jpg",
+      "bounds": [
+        0.507185,
+        0.023333,
+        0.728656,
+        0.28
+      ],
+      "offerLabel": "48,90 kr/hg"
+    },
+    {
+      "id": "coverage-meny-p07-stilton",
+      "chain": "meny",
+      "name": "Blue Stilton",
+      "brand": "Fra ostedisken",
+      "pack": "Pr. hg",
+      "price": 37.9,
+      "unitPrice": "379,00 kr/kg",
+      "category": "basics",
+      "page": 7,
+      "ends": "12. des.",
+      "note": "Kundeavis 6.–12. desember 2026. Førpris 54,90 kr/hg; kjøpsbeløp avhenger av vekt.",
+      "amount": "kr/hg",
+      "image": "assets/offers/coverage-meny-p07-stilton.jpg",
+      "bounds": [
+        0.743872,
+        0.023333,
+        0.963652,
+        0.28
+      ],
+      "offerLabel": "37,90 kr/hg"
+    },
+    {
+      "id": "coverage-meny-p07-blomstermiks",
+      "chain": "meny",
+      "name": "Klassisk blomstermiks",
+      "brand": "",
+      "pack": "Bukett",
+      "price": 299,
+      "unitPrice": "",
+      "category": "other",
+      "page": 7,
+      "ends": "12. des.",
+      "note": "Kundeavis 6.–12. desember 2026. 7 dagers holdbarhetsgaranti. Finnes i de fleste MENY-butikker.",
+      "amount": "kr/stk",
+      "image": "assets/offers/coverage-meny-p07-blomstermiks.jpg",
+      "bounds": [
+        0.033812,
+        0.29,
+        0.257819,
+        0.51
+      ],
+      "offerLabel": "299,00 kr/stk"
+    },
+    {
+      "id": "coverage-meny-p07-bondebrod",
+      "chain": "meny",
+      "name": "Nystekt grovt bondebrød",
+      "brand": "Fra bakeriet",
+      "pack": "660 g",
+      "price": 35,
+      "unitPrice": "53,03 kr/kg",
+      "category": "basics",
+      "page": 7,
+      "ends": "12. des.",
+      "note": "Kundeavis 6.–12. desember 2026. Kan kjøpes nystekt eller halvstekt for steking hjemme. Førpris 49,90 kr.",
+      "amount": "kr/stk",
+      "image": "assets/offers/coverage-meny-p07-bondebrod.jpg",
+      "bounds": [
+        0.270499,
+        0.29,
+        0.728656,
+        0.51
+      ],
+      "offerLabel": "35,00 kr/stk"
+    },
+    {
+      "id": "coverage-meny-p07-jarlsberg",
+      "chain": "meny",
+      "name": "Jarlsberg",
+      "brand": "TINE",
+      "pack": "700 g, skorpefri",
+      "price": 99,
+      "unitPrice": "141,43 kr/kg",
+      "category": "basics",
+      "page": 7,
+      "ends": "12. des.",
+      "note": "Kundeavis 6.–12. desember 2026. Førpris 149,00 kr.",
+      "amount": "kr/stk",
+      "image": "assets/offers/coverage-meny-p07-jarlsberg.jpg",
+      "bounds": [
+        0.743872,
+        0.29,
+        0.963652,
+        0.51
+      ],
+      "offerLabel": "99,00 kr/stk"
+    },
+    {
+      "id": "coverage-meny-p07-frosne-fristelser",
+      "chain": "meny",
+      "name": "Frosne fristelser",
+      "brand": "Bringebærlandet",
+      "pack": "160 g",
+      "price": 99,
+      "unitPrice": "618,75 kr/kg",
+      "category": "other",
+      "page": 7,
+      "ends": "12. des.",
+      "note": "Kundeavis 6.–12. desember 2026. Førpris 149,00 kr.",
+      "amount": "kr/pk",
+      "image": "assets/offers/coverage-meny-p07-frosne-fristelser.jpg",
+      "bounds": [
+        0.033812,
+        0.523333,
+        0.257819,
+        0.74
+      ],
+      "offerLabel": "99,00 kr/pk"
+    },
+    {
+      "id": "coverage-meny-p07-bakemiks",
+      "chain": "meny",
+      "name": "Bakemiks",
+      "brand": "Toro",
+      "pack": "331–612 g, utvalgte produkter",
+      "price": 39.9,
+      "unitPrice": "",
+      "category": "basics",
+      "page": 7,
+      "ends": "12. des.",
+      "note": "Kundeavis 6.–12. desember 2026. Førpris 49,90–59,90 kr.",
+      "amount": "kr/pk",
+      "image": "assets/offers/coverage-meny-p07-bakemiks.jpg",
+      "bounds": [
+        0.270499,
+        0.523333,
+        0.492815,
+        0.74
+      ],
+      "offerLabel": "39,90 kr/pk"
+    },
+    {
+      "id": "coverage-meny-p07-gryter",
+      "chain": "meny",
+      "name": "Gryter",
+      "brand": "Toro",
+      "pack": "81–166 g, stort utvalg",
+      "price": 34.9,
+      "unitPrice": "",
+      "category": "dinner",
+      "page": 7,
+      "ends": "12. des.",
+      "note": "Kundeavis 6.–12. desember 2026. Førpris 44,90–49,90 kr.",
+      "amount": "kr/pk",
+      "image": "assets/offers/coverage-meny-p07-gryter.jpg",
+      "bounds": [
+        0.507185,
+        0.523333,
+        0.728656,
+        0.74
+      ],
+      "offerLabel": "34,90 kr/pk"
+    },
+    {
+      "id": "coverage-meny-p07-peppes",
+      "chain": "meny",
+      "name": "Peppes pizza",
+      "brand": "Peppes",
+      "pack": "500–570 g, utvalgte varianter",
+      "price": 59.9,
+      "unitPrice": "105,10–119,80 kr/kg",
+      "category": "dinner",
+      "page": 7,
+      "ends": "12. des.",
+      "note": "Kundeavis 6.–12. desember 2026. Førpris 82,00–99,00 kr.",
+      "amount": "kr/stk",
+      "image": "assets/offers/coverage-meny-p07-peppes.jpg",
+      "bounds": [
+        0.743872,
+        0.523333,
+        0.963652,
+        0.74
+      ],
+      "offerLabel": "59,90 kr/stk"
+    },
+    {
+      "id": "coverage-meny-p07-coffee-world",
+      "chain": "meny",
+      "name": "Coffee of the World",
+      "brand": "Coffee of the World",
+      "pack": "340–700 g, hele bønner / 10-pk kapsler",
+      "price": null,
+      "unitPrice": "",
+      "category": "basics",
+      "page": 7,
+      "ends": "12. des.",
+      "note": "Kundeavis 6.–12. desember 2026. Plukk & miks. 33 % rabatt ved kjøp av 3; enkeltpris er ikke oppgitt.",
+      "amount": "",
+      "image": "assets/offers/coverage-meny-p07-coffee-world.jpg",
+      "bounds": [
+        0.033812,
+        0.753333,
+        0.257819,
+        0.973333
+      ],
+      "offerLabel": "3 for 2"
+    },
+    {
+      "id": "coverage-meny-p07-clausthaler",
+      "chain": "meny",
+      "name": "Clausthaler",
+      "brand": "Clausthaler",
+      "pack": "0,33 l, santa/original",
+      "price": 7.9,
+      "unitPrice": "23,94 kr/l",
+      "category": "other",
+      "page": 7,
+      "ends": "12. des.",
+      "note": "Kundeavis 6.–12. desember 2026. Pant kommer i tillegg. Førpris 11,90–17,50 kr.",
+      "amount": "kr/stk",
+      "image": "assets/offers/coverage-meny-p07-clausthaler.jpg",
+      "bounds": [
+        0.270499,
+        0.753333,
+        0.492815,
+        0.973333
+      ],
+      "offerLabel": "7,90 kr/stk"
+    },
+    {
+      "id": "coverage-meny-p07-fripa",
+      "chain": "meny",
+      "name": "Fripa",
+      "brand": "Klokk & Co",
+      "pack": "0,33 l, jul/mango/IPA",
+      "price": 19.9,
+      "unitPrice": "60,30 kr/l",
+      "category": "other",
+      "page": 7,
+      "ends": "12. des.",
+      "note": "Kundeavis 6.–12. desember 2026. Pant kommer i tillegg. Førpris 24,90 kr.",
+      "amount": "kr/stk",
+      "image": "assets/offers/coverage-meny-p07-fripa.jpg",
+      "bounds": [
+        0.507185,
+        0.753333,
+        0.728656,
+        0.973333
+      ],
+      "offerLabel": "19,90 kr/stk"
+    },
+    {
+      "id": "coverage-meny-p07-taco-bonus",
+      "chain": "meny",
+      "name": "Taco-produkter",
+      "brand": "Stort utvalg",
+      "pack": "Utvalgte varianter",
+      "price": null,
+      "unitPrice": "",
+      "category": "dinner",
+      "page": 7,
+      "ends": "12. des.",
+      "note": "Kundeavis 6.–12. desember 2026. Fast Trumf-bonus for MENY MER-kunder. 40 % av ordinærpris tilbake til Trumf-kontoen; dette er bonus, ikke avslag i kasseprisen.",
+      "amount": "",
+      "image": "assets/offers/coverage-meny-p07-taco-bonus.jpg",
+      "bounds": [
+        0.743872,
+        0.753333,
+        0.963652,
+        0.973333
+      ],
+      "offerLabel": "40 % Trumf-bonus",
+      "member": true
+    },
+    {
+      "id": "coverage-meny-p08-askim",
+      "chain": "meny",
+      "name": "Musserende drikke",
+      "brand": "Askim / Blaane",
+      "pack": "0,75 l, eple & kirsebær",
+      "price": 69.9,
+      "unitPrice": "93,20 kr/l",
+      "category": "other",
+      "page": 8,
+      "ends": "12. des.",
+      "note": "Kundeavis 6.–12. desember 2026. Førpris 79,90–85,00 kr.",
+      "amount": "kr/stk",
+      "image": "assets/offers/coverage-meny-p08-askim.jpg",
+      "bounds": [
+        0.033812,
+        0.013333,
+        0.257819,
+        0.236667
+      ],
+      "offerLabel": "69,90 kr/stk"
+    },
+    {
+      "id": "coverage-meny-p08-balholm",
+      "chain": "meny",
+      "name": "Musserende drikke",
+      "brand": "Balholm",
+      "pack": "0,75 l, Margaret & Emma sprudlande",
+      "price": 69.9,
+      "unitPrice": "93,20 kr/l",
+      "category": "other",
+      "page": 8,
+      "ends": "12. des.",
+      "note": "Kundeavis 6.–12. desember 2026. Førpris 89,00–95,00 kr.",
+      "amount": "kr/stk",
+      "image": "assets/offers/coverage-meny-p08-balholm.jpg",
+      "bounds": [
+        0.270499,
+        0.013333,
+        0.492815,
+        0.236667
+      ],
+      "offerLabel": "69,90 kr/stk"
+    },
+    {
+      "id": "coverage-meny-p08-cola-zero",
+      "chain": "meny",
+      "name": "Coca-Cola Zero",
+      "brand": "Coca-Cola",
+      "pack": "8 × 1,5 l",
+      "price": 119,
+      "unitPrice": "9,92 kr/l",
+      "category": "other",
+      "page": 8,
+      "ends": "12. des.",
+      "note": "Kundeavis 6.–12. desember 2026. Pant kommer i tillegg. Original 129,00 kr / 10,75 kr/l. Førpris Zero 155,00 kr.",
+      "amount": "kr/pk",
+      "image": "assets/offers/coverage-meny-p08-cola-zero.jpg",
+      "bounds": [
+        0.507185,
+        0.013333,
+        0.728656,
+        0.236667
+      ],
+      "offerLabel": "119,00 kr/pk"
+    },
+    {
+      "id": "coverage-meny-p08-julebrus",
+      "chain": "meny",
+      "name": "Julebrus uten sukker",
+      "brand": "Lerum",
+      "pack": "1,5 l",
+      "price": 9.9,
+      "unitPrice": "6,60 kr/l",
+      "category": "other",
+      "page": 8,
+      "ends": "12. des.",
+      "note": "Kundeavis 6.–12. desember 2026. Pant kommer i tillegg. Med sukker 11,90 kr / 7,93 kr/l. Førpris uten sukker 18,90 kr.",
+      "amount": "kr/stk",
+      "image": "assets/offers/coverage-meny-p08-julebrus.jpg",
+      "bounds": [
+        0.743872,
+        0.013333,
+        0.963652,
+        0.236667
+      ],
+      "offerLabel": "9,90 kr/stk"
+    },
+    {
+      "id": "coverage-meny-p08-flotepoteter",
+      "chain": "meny",
+      "name": "Fløtepoteter med hvitløk",
+      "brand": "Grønn & Frisk",
+      "pack": "1,2 kg",
+      "price": 59.9,
+      "unitPrice": "49,92 kr/kg",
+      "category": "produce",
+      "page": 8,
+      "ends": "12. des.",
+      "note": "Kundeavis 6.–12. desember 2026. ",
+      "amount": "kr/pk",
+      "image": "assets/offers/coverage-meny-p08-flotepoteter.jpg",
+      "bounds": [
+        0.033812,
+        0.246667,
+        0.257819,
+        0.46
+      ],
+      "offerLabel": "59,90 kr/pk"
+    },
+    {
+      "id": "coverage-meny-p08-ribbe",
+      "chain": "meny",
+      "name": "Tynnribbe",
+      "brand": "Jæren Smak",
+      "pack": "Ca. 3 kg, fryst",
+      "price": 229,
+      "unitPrice": "229,00 kr/kg",
+      "category": "dinner",
+      "page": 8,
+      "ends": "12. des.",
+      "note": "Kundeavis 6.–12. desember 2026. Kilopris; pakkeprisen avhenger av vekt. Førpris 279,00 kr/kg.",
+      "amount": "kr/kg",
+      "image": "assets/offers/coverage-meny-p08-ribbe.jpg",
+      "bounds": [
+        0.270499,
+        0.246667,
+        0.728656,
+        0.46
+      ],
+      "offerLabel": "229,00 kr/kg"
+    },
+    {
+      "id": "coverage-meny-p08-kremflote",
+      "chain": "meny",
+      "name": "Kremfløte",
+      "brand": "TINE",
+      "pack": "0,75 l, 37 %",
+      "price": 49.9,
+      "unitPrice": "66,53 kr/l",
+      "category": "basics",
+      "page": 8,
+      "ends": "12. des.",
+      "note": "Kundeavis 6.–12. desember 2026. Førpris 66,90 kr.",
+      "amount": "kr/stk",
+      "image": "assets/offers/coverage-meny-p08-kremflote.jpg",
+      "bounds": [
+        0.743872,
+        0.246667,
+        0.963652,
+        0.46
+      ],
+      "offerLabel": "49,90 kr/stk"
+    },
+    {
+      "id": "coverage-meny-p08-risgrot",
+      "chain": "meny",
+      "name": "Risgrøt",
+      "brand": "Fjordland",
+      "pack": "970 g",
+      "price": 39.9,
+      "unitPrice": "41,13 kr/kg",
+      "category": "dinner",
+      "page": 8,
+      "ends": "12. des.",
+      "note": "Kundeavis 6.–12. desember 2026. Førpris 61,90 kr.",
+      "amount": "kr/pk",
+      "image": "assets/offers/coverage-meny-p08-risgrot.jpg",
+      "bounds": [
+        0.033812,
+        0.47,
+        0.257819,
+        0.683333
+      ],
+      "offerLabel": "39,90 kr/pk"
+    },
+    {
+      "id": "coverage-meny-p08-graddost",
+      "chain": "meny",
+      "name": "Gräddost",
+      "brand": "TINE",
+      "pack": "Ca. 830 g",
+      "price": 119,
+      "unitPrice": "119,00 kr/kg",
+      "category": "basics",
+      "page": 8,
+      "ends": "12. des.",
+      "note": "Kundeavis 6.–12. desember 2026. Kilopris; pakkeprisen avhenger av faktisk vekt. Førpris 159,00 kr/kg.",
+      "amount": "kr/kg",
+      "image": "assets/offers/coverage-meny-p08-graddost.jpg",
+      "bounds": [
+        0.270499,
+        0.47,
+        0.492815,
+        0.683333
+      ],
+      "offerLabel": "119,00 kr/kg"
+    },
+    {
+      "id": "coverage-meny-p08-sjokolade",
+      "chain": "meny",
+      "name": "Sjokoladeplater",
+      "brand": "Freia",
+      "pack": "150–200 g, stort utvalg",
+      "price": 34.9,
+      "unitPrice": "174,50–232,67 kr/kg",
+      "category": "other",
+      "page": 8,
+      "ends": "12. des.",
+      "note": "Kundeavis 6.–12. desember 2026. Førpris 49,90 kr.",
+      "amount": "kr/stk",
+      "image": "assets/offers/coverage-meny-p08-sjokolade.jpg",
+      "bounds": [
+        0.507185,
+        0.47,
+        0.963652,
+        0.683333
+      ],
+      "offerLabel": "34,90 kr/stk"
+    },
+    {
+      "id": "coverage-meny-p08-agurk-rodbete",
+      "chain": "meny",
+      "name": "Skivede agurker / rødbeter",
+      "brand": "Nora",
+      "pack": "580 g",
+      "price": 24.9,
+      "unitPrice": "71,14–92,22 kr/kg",
+      "category": "basics",
+      "page": 8,
+      "ends": "12. des.",
+      "note": "Kundeavis 6.–12. desember 2026. Førpris 33,90–37,90 kr.",
+      "amount": "kr/stk",
+      "image": "assets/offers/coverage-meny-p08-agurk-rodbete.jpg",
+      "bounds": [
+        0.033812,
+        0.7,
+        0.257819,
+        0.903333
+      ],
+      "offerLabel": "24,90 kr/stk"
+    },
+    {
+      "id": "coverage-meny-p08-pariseragurk",
+      "chain": "meny",
+      "name": "Pariseragurker",
+      "brand": "Nora",
+      "pack": "580 g",
+      "price": 19.9,
+      "unitPrice": "71,07 kr/kg",
+      "category": "basics",
+      "page": 8,
+      "ends": "12. des.",
+      "note": "Kundeavis 6.–12. desember 2026. Førpris 39,90 kr.",
+      "amount": "kr/stk",
+      "image": "assets/offers/coverage-meny-p08-pariseragurk.jpg",
+      "bounds": [
+        0.270499,
+        0.7,
+        0.492815,
+        0.903333
+      ],
+      "offerLabel": "19,90 kr/stk"
+    },
+    {
+      "id": "coverage-meny-p08-surkal",
+      "chain": "meny",
+      "name": "Surkål / rødkål",
+      "brand": "Nora",
+      "pack": "450 g",
+      "price": 14.9,
+      "unitPrice": "33,11 kr/kg",
+      "category": "basics",
+      "page": 8,
+      "ends": "12. des.",
+      "note": "Kundeavis 6.–12. desember 2026. Førpris 23,90–27,90 kr.",
+      "amount": "kr/pk",
+      "image": "assets/offers/coverage-meny-p08-surkal.jpg",
+      "bounds": [
+        0.507185,
+        0.7,
+        0.728656,
+        0.903333
+      ],
+      "offerLabel": "14,90 kr/pk"
+    },
+    {
+      "id": "coverage-meny-p08-floteis",
+      "chain": "meny",
+      "name": "Premium fløteis",
+      "brand": "Hennig-Olsen",
+      "pack": "0,8–0,85 l",
+      "price": 69.9,
+      "unitPrice": "82,24–87,38 kr/l",
+      "category": "other",
+      "page": 8,
+      "ends": "12. des.",
+      "note": "Kundeavis 6.–12. desember 2026. Førpris 99,00 kr.",
+      "amount": "kr/stk",
+      "image": "assets/offers/coverage-meny-p08-floteis.jpg",
+      "bounds": [
+        0.743872,
+        0.7,
+        0.963652,
+        0.916667
+      ],
+      "offerLabel": "69,90 kr/stk"
+    },
+    {
+      "id": "coverage-meny-p09-bestill-kake",
+      "chain": "meny",
+      "name": "Bestillingskaker",
+      "brand": "MENY",
+      "pack": "Valgfri kake og størrelse",
+      "price": null,
+      "unitPrice": "",
+      "category": "other",
+      "page": 9,
+      "ends": "12. des.",
+      "note": "Kundeavis 6.–12. desember 2026. Bestilling av kake til ulike anledninger. Pris er ikke trykt på siden.",
+      "amount": "",
+      "image": "assets/offers/coverage-meny-p09-bestill-kake.jpg",
+      "bounds": [
+        0.038039,
+        0.03,
+        0.961961,
+        0.972
+      ],
+      "offerLabel": "Se pris ved bestilling"
+    },
+    {
+      "id": "coverage-meny-p10-taco",
+      "chain": "meny",
+      "name": "Taco-produkter",
+      "brand": "Stort utvalg",
+      "pack": "Utvalgte varianter",
+      "price": null,
+      "unitPrice": "",
+      "category": "dinner",
+      "page": 10,
+      "ends": "12. des.",
+      "note": "Kundeavis 6.–12. desember 2026. Fast Trumf-bonus for MENY MER-kunder. 40 % av ordinærpris tilbake til Trumf-kontoen; dette er bonus, ikke avslag i kasseprisen.",
+      "amount": "",
+      "image": "assets/offers/coverage-meny-p10-taco.jpg",
+      "bounds": [
+        0.033812,
+        0.616667,
+        0.963652,
+        0.973333
+      ],
+      "offerLabel": "40 % Trumf-bonus",
+      "member": true
+    },
+    {
+      "id": "coverage-meny-p11-vilje",
+      "chain": "meny",
+      "name": "Vilje-produkter",
+      "brand": "Vilje",
+      "pack": "Utvalgte varianter",
+      "price": null,
+      "unitPrice": "",
+      "category": "other",
+      "page": 11,
+      "ends": "12. des.",
+      "note": "Kundeavis 6.–12. desember 2026. Fast Trumf-bonus for MENY MER-kunder på stort utvalg Vilje-produkter. 20 % av ordinærpris tilbake til Trumf-kontoen; dette er bonus, ikke avslag i kasseprisen.",
+      "amount": "",
+      "image": "assets/offers/coverage-meny-p11-vilje.jpg",
+      "bounds": [
+        0.033812,
+        0.023333,
+        0.963652,
+        0.973333
+      ],
+      "offerLabel": "20 % Trumf-bonus",
+      "member": true
+    },
+    {
+      "id": "coverage-meny-p12-pizzadeig",
+      "chain": "meny",
+      "name": "Pizzadeig italiensk type",
+      "brand": "MENY",
+      "pack": "Ca. 230 g",
+      "price": 30,
+      "unitPrice": "130,43 kr/kg",
+      "category": "basics",
+      "page": 12,
+      "ends": "12. des.",
+      "note": "Kundeavis 6.–12. desember 2026. ",
+      "amount": "kr/pk",
+      "image": "assets/offers/coverage-meny-p12-pizzadeig.jpg",
+      "bounds": [
+        0.029586,
+        0.116667,
+        0.274725,
+        0.386667
+      ],
+      "offerLabel": "30,00 kr/pk"
+    },
+    {
+      "id": "coverage-meny-p12-pizzamel",
+      "chain": "meny",
+      "name": "Pizzamel",
+      "brand": "Caputo / Dallari",
+      "pack": "Utvalgte varianter",
+      "price": null,
+      "unitPrice": "",
+      "category": "basics",
+      "page": 12,
+      "ends": "12. des.",
+      "note": "Kundeavis 6.–12. desember 2026. Stort utvalg. 33 % rabatt ved kjøp av 3; enkeltpris er ikke trykt.",
+      "amount": "",
+      "image": "assets/offers/coverage-meny-p12-pizzamel.jpg",
+      "bounds": [
+        0.0,
+        0.4,
+        0.274725,
+        0.716667
+      ],
+      "offerLabel": "3 for 2"
+    },
+    {
+      "id": "coverage-meny-p12-mutti",
+      "chain": "meny",
+      "name": "Tomater og pizzasaus",
+      "brand": "Mutti",
+      "pack": "Utvalgte varianter",
+      "price": null,
+      "unitPrice": "",
+      "category": "basics",
+      "page": 12,
+      "ends": "12. des.",
+      "note": "Kundeavis 6.–12. desember 2026. Stort utvalg. 33 % rabatt ved kjøp av 3; enkeltpris er ikke trykt.",
+      "amount": "",
+      "image": "assets/offers/coverage-meny-p12-mutti.jpg",
+      "bounds": [
+        0.029586,
+        0.726667,
+        0.338123,
+        0.973333
+      ],
+      "offerLabel": "3 for 2"
+    },
+    {
+      "id": "coverage-meny-p12-ost",
+      "chain": "meny",
+      "name": "Mozzarella, parmesan og cheddar",
+      "brand": "Granarolo / Cathedral / Parmigiano Reggiano",
+      "pack": "Utvalgte varianter",
+      "price": null,
+      "unitPrice": "",
+      "category": "basics",
+      "page": 12,
+      "ends": "12. des.",
+      "note": "Kundeavis 6.–12. desember 2026. 33 % rabatt ved kjøp av 3; enkeltpris er ikke trykt.",
+      "amount": "",
+      "image": "assets/offers/coverage-meny-p12-ost.jpg",
+      "bounds": [
+        0.346577,
+        0.726667,
+        0.653423,
+        0.973333
+      ],
+      "offerLabel": "3 for 2"
+    },
+    {
+      "id": "coverage-meny-p12-spekeskinke",
+      "chain": "meny",
+      "name": "Tynnskåret spekeskinke",
+      "brand": "Utvalgte varianter",
+      "pack": "40–80 g",
+      "price": 34.9,
+      "unitPrice": "436,25–872,50 kr/kg",
+      "category": "basics",
+      "page": 12,
+      "ends": "12. des.",
+      "note": "Kundeavis 6.–12. desember 2026. ",
+      "amount": "kr/pk",
+      "image": "assets/offers/coverage-meny-p12-spekeskinke.jpg",
+      "bounds": [
+        0.659341,
+        0.726667,
+        0.963652,
+        0.973333
+      ],
+      "offerLabel": "34,90 kr/pk"
+    },
+    {
+      "id": "coverage-meny-p13-tannpleie",
+      "chain": "meny",
+      "name": "Tannpleie",
+      "brand": "Stort utvalg",
+      "pack": "Utvalgte varianter",
+      "price": null,
+      "unitPrice": "",
+      "category": "other",
+      "page": 13,
+      "ends": "12. des.",
+      "note": "Kundeavis 6.–12. desember 2026. Plukk & miks; 33 % rabatt ved kjøp av 3. Enkeltpris er ikke trykt.",
+      "amount": "",
+      "image": "assets/offers/coverage-meny-p13-tannpleie.jpg",
+      "bounds": [
+        0.033812,
+        0.116667,
+        0.336433,
+        0.371333
+      ],
+      "offerLabel": "3 for 2"
+    },
+    {
+      "id": "coverage-meny-p13-omo",
+      "chain": "meny",
+      "name": "Omo Color / Hvitt",
+      "brand": "Omo",
+      "pack": "14 stk kapsler, 5-i-1 Expert",
+      "price": null,
+      "unitPrice": "",
+      "category": "other",
+      "page": 13,
+      "ends": "12. des.",
+      "note": "Kundeavis 6.–12. desember 2026. Krever kjøp av 2 pakker. Enkeltpris er ikke trykt.",
+      "amount": "",
+      "image": "assets/offers/coverage-meny-p13-omo.jpg",
+      "bounds": [
+        0.346577,
+        0.116667,
+        0.653423,
+        0.371333
+      ],
+      "offerLabel": "2 for 99 kr"
+    },
+    {
+      "id": "coverage-meny-p13-batterier",
+      "chain": "meny",
+      "name": "Lyspærer og batterier",
+      "brand": "Stort utvalg",
+      "pack": "Utvalgte varianter",
+      "price": null,
+      "unitPrice": "",
+      "category": "other",
+      "page": 13,
+      "ends": "12. des.",
+      "note": "Kundeavis 6.–12. desember 2026. Plukk & miks; 33 % rabatt ved kjøp av 3. Enkeltpris er ikke trykt.",
+      "amount": "",
+      "image": "assets/offers/coverage-meny-p13-batterier.jpg",
+      "bounds": [
+        0.659341,
+        0.116667,
+        0.963652,
+        0.371333
+      ],
+      "offerLabel": "3 for 2"
+    },
+    {
+      "id": "coverage-meny-p13-torkeruller",
+      "chain": "meny",
+      "name": "Tørkeruller",
+      "brand": "Unik",
+      "pack": "8 ruller",
+      "price": 64.9,
+      "unitPrice": "65,96 kr/100 m",
+      "category": "other",
+      "page": 13,
+      "ends": "12. des.",
+      "note": "Kundeavis 6.–12. desember 2026. ",
+      "amount": "kr/pk",
+      "image": "assets/offers/coverage-meny-p13-torkeruller.jpg",
+      "bounds": [
+        0.033812,
+        0.383333,
+        0.336433,
+        0.636667
+      ],
+      "offerLabel": "64,90 kr/pk"
+    },
+    {
+      "id": "coverage-meny-p13-toalettpapir",
+      "chain": "meny",
+      "name": "Toalettpapir",
+      "brand": "Unik Soft",
+      "pack": "18 ruller",
+      "price": 79.9,
+      "unitPrice": "20,74 kr/100 m",
+      "category": "other",
+      "page": 13,
+      "ends": "12. des.",
+      "note": "Kundeavis 6.–12. desember 2026. ",
+      "amount": "kr/pk",
+      "image": "assets/offers/coverage-meny-p13-toalettpapir.jpg",
+      "bounds": [
+        0.346577,
+        0.383333,
+        0.653423,
+        0.636667
+      ],
+      "offerLabel": "79,90 kr/pk"
+    },
+    {
+      "id": "coverage-meny-p13-lys-servietter",
+      "chain": "meny",
+      "name": "Lys og servietter",
+      "brand": "Stort utvalg",
+      "pack": "Utvalgte varianter",
+      "price": null,
+      "unitPrice": "",
+      "category": "other",
+      "page": 13,
+      "ends": "12. des.",
+      "note": "Kundeavis 6.–12. desember 2026. Plukk & miks; 33 % rabatt ved kjøp av 3. Enkeltpris er ikke trykt.",
+      "amount": "",
+      "image": "assets/offers/coverage-meny-p13-lys-servietter.jpg",
+      "bounds": [
+        0.659341,
+        0.383333,
+        0.963652,
+        0.636667
+      ],
+      "offerLabel": "3 for 2"
+    },
+    {
+      "id": "coverage-meny-p13-smagodt",
+      "chain": "meny",
+      "name": "Smågodt i løsvekt",
+      "brand": "",
+      "pack": "Pr. hg",
+      "price": 12.9,
+      "unitPrice": "129,00 kr/kg",
+      "category": "other",
+      "page": 13,
+      "ends": "Helgetilbud",
+      "note": "Kundeavis 6.–12. desember 2026. Fast helgetilbud. Førpris 17,90 kr/hg. Pris per 100 g; kjøpsbeløp avhenger av vekt.",
+      "amount": "kr/hg",
+      "image": "assets/offers/coverage-meny-p13-smagodt.jpg",
+      "bounds": [
+        0.016906,
+        0.68,
+        0.336433,
+        0.973333
+      ],
+      "offerLabel": "12,90 kr/hg"
+    }
+  ],
+  "overrides": {
+    "expand-meny-evergood": {
+      "bounds": [
+        0.025359,
+        0.72,
+        0.263736,
+        0.95
+      ]
+    },
+    "expand-meny-mandelpotet": {
+      "bounds": [
+        0.025359,
+        0.133333,
+        0.260355,
+        0.36
+      ]
+    },
+    "expand-meny-julepolse": {
+      "bounds": [
+        0.025359,
+        0.372,
+        0.260355,
+        0.656667
+      ]
+    },
+    "expand-meny-medisterkaker": {
+      "bounds": [
+        0.01268,
+        0.676667,
+        0.260355,
+        0.973333
+      ]
+    },
+    "expand-meny-medisterdeig": {
+      "bounds": [
+        0.270499,
+        0.76,
+        0.497041,
+        0.973333
+      ]
+    },
+    "expand-meny-ribbe-varm": {
+      "bounds": [
+        0.270499,
+        0.136667,
+        0.961961,
+        0.751333
+      ]
+    },
+    "expand-meny-tynnribbe": {
+      "bounds": [
+        0.507185,
+        0.76,
+        0.961961,
+        0.973333
+      ]
+    },
+    "expand-meny-lutefisk": {
+      "bounds": [
+        0.038039,
+        0.136667,
+        0.726965,
+        0.751333
+      ]
+    },
+    "expand-meny-poteter-utvalg": {
+      "bounds": [
+        0.739645,
+        0.706667,
+        0.963652,
+        0.973333
+      ]
+    },
+    "expand-meny-kissabel": {
+      "bounds": [
+        0.029586,
+        0.116667,
+        0.652578,
+        0.519333
+      ]
+    },
+    "expand-meny-klementiner": {
+      "bounds": [
+        0.659341,
+        0.116667,
+        0.963652,
+        0.34
+      ]
+    },
+    "expand-meny-mango": {
+      "bounds": [
+        0.659341,
+        0.345333,
+        0.963652,
+        0.52
+      ]
+    },
+    "expand-meny-parer": {
+      "bounds": [
+        0.346577,
+        0.526667,
+        0.653423,
+        0.74
+      ]
+    },
+    "expand-meny-tomater": {
+      "bounds": [
+        0.033812,
+        0.753333,
+        0.338123,
+        0.973333
+      ]
+    },
+    "expand-meny-flotepoteter": {
+      "bounds": [
+        0.346577,
+        0.753333,
+        0.653423,
+        0.973333
+      ]
+    },
+    "expand-meny-kalrotstappe": {
+      "bounds": [
+        0.659341,
+        0.753333,
+        0.963652,
+        0.973333
+      ]
+    }
+  },
+  "reviewedPages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+  ],
+  "skipped": []
+}

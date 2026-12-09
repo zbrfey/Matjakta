@@ -1,0 +1,1968 @@
+{
+  "offers": [
+    {
+      "id": "coverage-spar-p01-taco",
+      "chain": "spar",
+      "name": "Taco",
+      "brand": "Stort utvalg",
+      "pack": "Utvalgte varianter",
+      "price": null,
+      "unitPrice": "",
+      "category": "dinner",
+      "page": 1,
+      "ends": "Uke 50",
+      "note": "SPAR riksutgave, uke 50/2026. Hentet med postnummer 0150. Førpris 11,90–54,90 kr. Sluttpris per produkt er ikke trykt.",
+      "amount": "",
+      "image": "assets/offers/coverage-spar-p01-taco.jpg",
+      "bounds": [
+        0.061905,
+        0.333333,
+        0.480952,
+        0.696667
+      ],
+      "offerLabel": "40 % rabatt"
+    },
+    {
+      "id": "coverage-spar-p01-dessertis",
+      "chain": "spar",
+      "name": "Dessertis",
+      "brand": "Hennig-Olsen",
+      "pack": "Stort utvalg, unntatt 2-liter",
+      "price": null,
+      "unitPrice": "",
+      "category": "other",
+      "page": 1,
+      "ends": "Uke 50",
+      "note": "SPAR riksutgave, uke 50/2026. Hentet med postnummer 0150. Gjelder ikke 2-liter. Førpris 69,90–99,90 kr. Sluttpris per produkt er ikke trykt.",
+      "amount": "",
+      "image": "assets/offers/coverage-spar-p01-dessertis.jpg",
+      "bounds": [
+        0.504762,
+        0.18,
+        0.961905,
+        0.638667
+      ],
+      "offerLabel": "40 % rabatt"
+    },
+    {
+      "id": "coverage-spar-p01-poteter",
+      "chain": "spar",
+      "name": "Poteter",
+      "brand": "Gartner",
+      "pack": "Et utvalg, 2 kg",
+      "price": null,
+      "unitPrice": "",
+      "category": "produce",
+      "page": 1,
+      "ends": "Uke 50",
+      "note": "SPAR riksutgave, uke 50/2026. Hentet med postnummer 0150. Sluttpris per pakke er ikke trykt.",
+      "amount": "",
+      "image": "assets/offers/coverage-spar-p01-poteter.jpg",
+      "bounds": [
+        0.061905,
+        0.696667,
+        0.480952,
+        0.946667
+      ],
+      "offerLabel": "30 % rabatt"
+    },
+    {
+      "id": "coverage-spar-p01-brus",
+      "chain": "spar",
+      "name": "Brus",
+      "brand": "Hele utvalget",
+      "pack": "1,5 l, plukk & miks",
+      "price": null,
+      "unitPrice": "",
+      "category": "other",
+      "page": 1,
+      "ends": "Uke 50",
+      "note": "SPAR riksutgave, uke 50/2026. Hentet med postnummer 0150. Krever kjøp av 4 flasker. Pant kommer i tillegg. Avisen oppgir 19,98 kr pr. flaske ved kjøp av 4; enkeltpris ved kjøp av én er ikke trykt.",
+      "amount": "",
+      "image": "assets/offers/coverage-spar-p01-brus.jpg",
+      "bounds": [
+        0.504762,
+        0.646667,
+        0.961905,
+        0.946667
+      ],
+      "offerLabel": "4 for 79,90 kr"
+    },
+    {
+      "id": "coverage-spar-p02-jacobs",
+      "chain": "spar",
+      "name": "Jacobs Utvalgte",
+      "brand": "Jacobs Utvalgte",
+      "pack": "Utvalgte varianter",
+      "price": null,
+      "unitPrice": "",
+      "category": "other",
+      "page": 2,
+      "ends": "31. des.",
+      "note": "SPAR riksutgave, uke 50/2026. Hentet med postnummer 0150. Stort utvalg. Førpris 29,90–139,00 kr. Gjelder t.o.m. 31.12.2026.",
+      "amount": "",
+      "image": "assets/offers/coverage-spar-p02-jacobs.jpg",
+      "bounds": [
+        0.061905,
+        0.116667,
+        0.957143,
+        0.493333
+      ],
+      "offerLabel": "30 % rabatt"
+    },
+    {
+      "id": "coverage-spar-p02-trofler",
+      "chain": "spar",
+      "name": "Belgiske trøfler",
+      "brand": "Jacobs Utvalgte",
+      "pack": "200 g, med kakaopulver",
+      "price": 41.93,
+      "unitPrice": "",
+      "category": "other",
+      "page": 2,
+      "ends": "31. des.",
+      "note": "SPAR riksutgave, uke 50/2026. Hentet med postnummer 0150. Trykt pris inkluderer 30 % rabatt. Førpris 59,90 kr. Gjelder t.o.m. 31.12.2026.",
+      "amount": "kr/pk",
+      "image": "assets/offers/coverage-spar-p02-trofler.jpg",
+      "bounds": [
+        0.380952,
+        0.523333,
+        0.647619,
+        0.736667
+      ],
+      "offerLabel": "41,93 kr/pk"
+    },
+    {
+      "id": "coverage-spar-p02-syltetoy",
+      "chain": "spar",
+      "name": "Syltetøy, fiken & honning",
+      "brand": "Jacobs Utvalgte",
+      "pack": "110 g",
+      "price": 20.93,
+      "unitPrice": "",
+      "category": "basics",
+      "page": 2,
+      "ends": "31. des.",
+      "note": "SPAR riksutgave, uke 50/2026. Hentet med postnummer 0150. Trykt pris inkluderer 30 % rabatt. Førpris 29,90 kr. Gjelder t.o.m. 31.12.2026.",
+      "amount": "kr/stk",
+      "image": "assets/offers/coverage-spar-p02-syltetoy.jpg",
+      "bounds": [
+        0.061905,
+        0.74,
+        0.37619,
+        0.92
+      ],
+      "offerLabel": "20,93 kr/stk"
+    },
+    {
+      "id": "coverage-spar-p07-tilbehor",
+      "chain": "spar",
+      "name": "Grønn & Frisk tilbehør",
+      "brand": "Grønn & Frisk",
+      "pack": "Et utvalg, 350–1200 g",
+      "price": null,
+      "unitPrice": "",
+      "category": "produce",
+      "page": 7,
+      "ends": "Uke 50",
+      "note": "SPAR riksutgave, uke 50/2026. Hentet med postnummer 0150. Sluttpris per produkt er ikke trykt.",
+      "amount": "",
+      "image": "assets/offers/coverage-spar-p07-tilbehor.jpg",
+      "bounds": [
+        0.038095,
+        0.543333,
+        0.961905,
+        0.923333
+      ],
+      "offerLabel": "30 % rabatt"
+    },
+    {
+      "id": "coverage-spar-p08-ribbenstek",
+      "chain": "spar",
+      "name": "Ribbenstek",
+      "brand": "Folkets",
+      "pack": "Krydret, ca. 1,3 kg",
+      "price": 119,
+      "unitPrice": "",
+      "category": "dinner",
+      "page": 8,
+      "ends": "Uke 50",
+      "note": "SPAR riksutgave, uke 50/2026. Hentet med postnummer 0150. Kilopris; pakkeprisen avhenger av vekt. Førpris 165,00 kr/kg.",
+      "amount": "kr/kg",
+      "image": "assets/offers/coverage-spar-p08-ribbenstek.jpg",
+      "bounds": [
+        0.061905,
+        0.06,
+        0.609524,
+        0.633333
+      ],
+      "offerLabel": "119,00 kr/kg"
+    },
+    {
+      "id": "coverage-spar-p08-vossakorv",
+      "chain": "spar",
+      "name": "Vossakorv",
+      "brand": "Vossakjøt",
+      "pack": "350 g",
+      "price": 59.9,
+      "unitPrice": "171,14 kr/kg",
+      "category": "dinner",
+      "page": 8,
+      "ends": "Uke 50",
+      "note": "SPAR riksutgave, uke 50/2026. Hentet med postnummer 0150. Førpris 72,90 kr.",
+      "amount": "kr/pk",
+      "image": "assets/offers/coverage-spar-p08-vossakorv.jpg",
+      "bounds": [
+        0.619048,
+        0.06,
+        0.957143,
+        0.476667
+      ],
+      "offerLabel": "59,90 kr/pk"
+    },
+    {
+      "id": "coverage-spar-p08-spaghetti",
+      "chain": "spar",
+      "name": "Spaghetti",
+      "brand": "Sopps",
+      "pack": "450–500 g, original/fullkorn",
+      "price": 14.9,
+      "unitPrice": "29,80–33,11 kr/kg",
+      "category": "basics",
+      "page": 8,
+      "ends": "Uke 50",
+      "note": "SPAR riksutgave, uke 50/2026. Hentet med postnummer 0150. Førpris 17,90–22,90 kr.",
+      "amount": "kr/pk",
+      "image": "assets/offers/coverage-spar-p08-spaghetti.jpg",
+      "bounds": [
+        0.061905,
+        0.64,
+        0.619048,
+        0.913333
+      ],
+      "offerLabel": "14,90 kr/pk"
+    },
+    {
+      "id": "coverage-spar-p08-sosiss",
+      "chain": "spar",
+      "name": "Sosisser",
+      "brand": "Gilde",
+      "pack": "400 g",
+      "price": 79.9,
+      "unitPrice": "199,75 kr/kg",
+      "category": "dinner",
+      "page": 8,
+      "ends": "Uke 50",
+      "note": "SPAR riksutgave, uke 50/2026. Hentet med postnummer 0150. Førpris 99,90 kr.",
+      "amount": "kr/pk",
+      "image": "assets/offers/coverage-spar-p08-sosiss.jpg",
+      "bounds": [
+        0.633333,
+        0.496667,
+        0.957143,
+        0.913333
+      ],
+      "offerLabel": "79,90 kr/pk"
+    },
+    {
+      "id": "coverage-spar-p09-ribbe-gilde",
+      "chain": "spar",
+      "name": "Tynnribbe",
+      "brand": "Gilde",
+      "pack": "Frossen, pr. kg",
+      "price": 119,
+      "unitPrice": "",
+      "category": "dinner",
+      "page": 9,
+      "ends": "Uke 50",
+      "note": "SPAR riksutgave, uke 50/2026. Hentet med postnummer 0150. Kilopris; pakkeprisen avhenger av vekt. Førpris 179,00 kr/kg.",
+      "amount": "kr/kg",
+      "image": "assets/offers/coverage-spar-p09-ribbe-gilde.jpg",
+      "bounds": [
+        0.061905,
+        0.05,
+        0.47619,
+        0.493333
+      ],
+      "offerLabel": "119,00 kr/kg"
+    },
+    {
+      "id": "coverage-spar-p09-ribbe-prima",
+      "chain": "spar",
+      "name": "Tynnribbe",
+      "brand": "Prima Jæren",
+      "pack": "Frossen, pr. kg",
+      "price": 209,
+      "unitPrice": "",
+      "category": "dinner",
+      "page": 9,
+      "ends": "Uke 50",
+      "note": "SPAR riksutgave, uke 50/2026. Hentet med postnummer 0150. Kilopris; pakkeprisen avhenger av vekt. Førpris 229,00 kr/kg.",
+      "amount": "kr/kg",
+      "image": "assets/offers/coverage-spar-p09-ribbe-prima.jpg",
+      "bounds": [
+        0.480952,
+        0.05,
+        0.957143,
+        0.45
+      ],
+      "offerLabel": "209,00 kr/kg"
+    },
+    {
+      "id": "coverage-spar-p09-bacon",
+      "chain": "spar",
+      "name": "Lutefiskbacon",
+      "brand": "Gilde",
+      "pack": "250 g",
+      "price": 59.9,
+      "unitPrice": "239,60 kr/kg",
+      "category": "dinner",
+      "page": 9,
+      "ends": "Uke 50",
+      "note": "SPAR riksutgave, uke 50/2026. Hentet med postnummer 0150. Førpris 73,90 kr.",
+      "amount": "kr/pk",
+      "image": "assets/offers/coverage-spar-p09-bacon.jpg",
+      "bounds": [
+        0.061905,
+        0.5,
+        0.338095,
+        0.916667
+      ],
+      "offerLabel": "59,90 kr/pk"
+    },
+    {
+      "id": "coverage-spar-p09-lutefisk-fiskemann",
+      "chain": "spar",
+      "name": "Lutefisk",
+      "brand": "Fiskemannen",
+      "pack": "Helside, med skinn",
+      "price": 189,
+      "unitPrice": "",
+      "category": "dinner",
+      "page": 9,
+      "ends": "Uke 50",
+      "note": "SPAR riksutgave, uke 50/2026. Hentet med postnummer 0150. Fast julepris. Kilopris; pakkeprisen avhenger av vekt.",
+      "amount": "kr/kg",
+      "image": "assets/offers/coverage-spar-p09-lutefisk-fiskemann.jpg",
+      "bounds": [
+        0.347619,
+        0.453333,
+        0.647619,
+        0.916667
+      ],
+      "offerLabel": "189,00 kr/kg"
+    },
+    {
+      "id": "coverage-spar-p09-lutefisk-leroy",
+      "chain": "spar",
+      "name": "Lutefisk",
+      "brand": "Lerøy",
+      "pack": "Midtstykke, pr. kg",
+      "price": 229,
+      "unitPrice": "",
+      "category": "dinner",
+      "page": 9,
+      "ends": "Uke 50",
+      "note": "SPAR riksutgave, uke 50/2026. Hentet med postnummer 0150. Kilopris; pakkeprisen avhenger av vekt. Førpris 269,00 kr/kg.",
+      "amount": "kr/kg",
+      "image": "assets/offers/coverage-spar-p09-lutefisk-leroy.jpg",
+      "bounds": [
+        0.652381,
+        0.453333,
+        0.957143,
+        0.916667
+      ],
+      "offerLabel": "229,00 kr/kg"
+    },
+    {
+      "id": "coverage-spar-p10-brusboks",
+      "chain": "spar",
+      "name": "Coca-Cola / Fanta / Sprite",
+      "brand": "",
+      "pack": "Et utvalg, 0,33 l",
+      "price": 9.9,
+      "unitPrice": "30,00 kr/l",
+      "category": "other",
+      "page": 10,
+      "ends": "Uke 50",
+      "note": "SPAR riksutgave, uke 50/2026. Hentet med postnummer 0150. Pant kommer i tillegg. Førpris 20,90 kr.",
+      "amount": "kr/stk",
+      "image": "assets/offers/coverage-spar-p10-brusboks.jpg",
+      "bounds": [
+        0.504762,
+        0.046667,
+        0.957143,
+        0.486667
+      ],
+      "offerLabel": "9,90 kr/stk"
+    },
+    {
+      "id": "coverage-spar-p10-pinnekjott",
+      "chain": "spar",
+      "name": "Pinnekjøtt",
+      "brand": "Gilde / Folkets / Jacobs Utvalgte / Vossakjøt",
+      "pack": "Bredt utvalg",
+      "price": null,
+      "unitPrice": "",
+      "category": "dinner",
+      "page": 10,
+      "ends": "Uke 50",
+      "note": "SPAR riksutgave, uke 50/2026. Hentet med postnummer 0150. Utvalget kan variere. Ingen pris er trykt for disse variantene.",
+      "amount": "",
+      "image": "assets/offers/coverage-spar-p10-pinnekjott.jpg",
+      "bounds": [
+        0.038095,
+        0.513333,
+        0.961905,
+        0.923333
+      ],
+      "offerLabel": "Se pris i butikk"
+    },
+    {
+      "id": "coverage-spar-p11-ribbe-varm",
+      "chain": "spar",
+      "name": "Nygrillet ribbe",
+      "brand": "Fra varmeskapet",
+      "pack": "Pr. hg",
+      "price": 34.9,
+      "unitPrice": "",
+      "category": "dinner",
+      "page": 11,
+      "ends": "Uke 50",
+      "note": "SPAR riksutgave, uke 50/2026. Hentet med postnummer 0150. Fast julepris. Pris per 100 g; kjøpsbeløp avhenger av vekt.",
+      "amount": "kr/hg",
+      "image": "assets/offers/coverage-spar-p11-ribbe-varm.jpg",
+      "bounds": [
+        0.038095,
+        0.04,
+        0.961905,
+        0.49
+      ],
+      "offerLabel": "34,90 kr/hg"
+    },
+    {
+      "id": "coverage-spar-p11-burger",
+      "chain": "spar",
+      "name": "Biffburger / kyllingburger",
+      "brand": "Fra varmeskapet",
+      "pack": "100–120 g",
+      "price": 64.9,
+      "unitPrice": "",
+      "category": "dinner",
+      "page": 11,
+      "ends": "Uke 50",
+      "note": "SPAR riksutgave, uke 50/2026. Hentet med postnummer 0150. Fast pris.",
+      "amount": "kr/stk",
+      "image": "assets/offers/coverage-spar-p11-burger.jpg",
+      "bounds": [
+        0.038095,
+        0.513333,
+        0.747619,
+        0.926667
+      ],
+      "offerLabel": "64,90 kr/stk"
+    },
+    {
+      "id": "coverage-spar-p11-drikke-burger",
+      "chain": "spar",
+      "name": "Drikke til burger",
+      "brand": "Coca-Cola / Farris / Frus / Bris / Imsdal",
+      "pack": "0,5 l, et utvalg",
+      "price": null,
+      "unitPrice": "",
+      "category": "other",
+      "page": 11,
+      "ends": "Uke 50",
+      "note": "SPAR riksutgave, uke 50/2026. Hentet med postnummer 0150. Tillegg ved kjøp av burger. Pant kommer i tillegg. Pris for drikke uten burger er ikke trykt.",
+      "amount": "",
+      "image": "assets/offers/coverage-spar-p11-drikke-burger.jpg",
+      "bounds": [
+        0.752381,
+        0.533333,
+        0.957143,
+        0.913333
+      ],
+      "offerLabel": "+19,90 kr med burger"
+    },
+    {
+      "id": "coverage-spar-p12-salater",
+      "chain": "spar",
+      "name": "Påleggssalater",
+      "brand": "Mills",
+      "pack": "Stort utvalg",
+      "price": null,
+      "unitPrice": "",
+      "category": "basics",
+      "page": 12,
+      "ends": "Uke 50",
+      "note": "SPAR riksutgave, uke 50/2026. Hentet med postnummer 0150. Førpris 31,90–59,90 kr. Sluttpris per produkt er ikke trykt.",
+      "amount": "",
+      "image": "assets/offers/coverage-spar-p12-salater.jpg",
+      "bounds": [
+        0.061905,
+        0.056667,
+        0.509524,
+        0.526667
+      ],
+      "offerLabel": "30 % rabatt"
+    },
+    {
+      "id": "coverage-spar-p12-norvegia",
+      "chain": "spar",
+      "name": "Norvegia",
+      "brand": "TINE",
+      "pack": "300 g, 26 %, skivet",
+      "price": 54.9,
+      "unitPrice": "183,00 kr/kg",
+      "category": "basics",
+      "page": 12,
+      "ends": "Uke 50",
+      "note": "SPAR riksutgave, uke 50/2026. Hentet med postnummer 0150. Førpris 59,90 kr.",
+      "amount": "kr/pk",
+      "image": "assets/offers/coverage-spar-p12-norvegia.jpg",
+      "bounds": [
+        0.547619,
+        0.056667,
+        0.952381,
+        0.34
+      ],
+      "offerLabel": "54,90 kr/pk"
+    },
+    {
+      "id": "coverage-spar-p12-stranda",
+      "chain": "spar",
+      "name": "Stranda spekemat",
+      "brand": "Stranda",
+      "pack": "Stort utvalg",
+      "price": null,
+      "unitPrice": "",
+      "category": "basics",
+      "page": 12,
+      "ends": "Uke 50",
+      "note": "SPAR riksutgave, uke 50/2026. Hentet med postnummer 0150. Krever kjøp av 3; enkeltpris er ikke trykt.",
+      "amount": "",
+      "image": "assets/offers/coverage-spar-p12-stranda.jpg",
+      "bounds": [
+        0.404762,
+        0.346667,
+        0.952381,
+        0.626667
+      ],
+      "offerLabel": "3 for 2"
+    },
+    {
+      "id": "coverage-spar-p12-kjottpalegg",
+      "chain": "spar",
+      "name": "Julens kjøttpålegg",
+      "brand": "Gilde / Folkets",
+      "pack": "Stort utvalg",
+      "price": null,
+      "unitPrice": "",
+      "category": "basics",
+      "page": 12,
+      "ends": "Uke 50",
+      "note": "SPAR riksutgave, uke 50/2026. Hentet med postnummer 0150. Krever kjøp av 3; enkeltpris er ikke trykt.",
+      "amount": "",
+      "image": "assets/offers/coverage-spar-p12-kjottpalegg.jpg",
+      "bounds": [
+        0.061905,
+        0.533333,
+        0.495238,
+        0.91
+      ],
+      "offerLabel": "3 for 2"
+    },
+    {
+      "id": "coverage-spar-p12-helpolser",
+      "chain": "spar",
+      "name": "Helpølser, gaveeske",
+      "brand": "Grilstad",
+      "pack": "3 × 240 g",
+      "price": 199,
+      "unitPrice": "276,39 kr/kg",
+      "category": "other",
+      "page": 12,
+      "ends": "Uke 50",
+      "note": "SPAR riksutgave, uke 50/2026. Hentet med postnummer 0150. Førpris 249,00 kr.",
+      "amount": "kr/pk",
+      "image": "assets/offers/coverage-spar-p12-helpolser.jpg",
+      "bounds": [
+        0.538095,
+        0.62,
+        0.952381,
+        0.91
+      ],
+      "offerLabel": "199,00 kr/pk"
+    },
+    {
+      "id": "coverage-spar-p13-castello",
+      "chain": "spar",
+      "name": "Castello",
+      "brand": "Castello",
+      "pack": "Stort utvalg",
+      "price": null,
+      "unitPrice": "",
+      "category": "basics",
+      "page": 13,
+      "ends": "Uke 50",
+      "note": "SPAR riksutgave, uke 50/2026. Hentet med postnummer 0150. Førpris 27,90–49,90 kr. Sluttpris per produkt er ikke trykt.",
+      "amount": "",
+      "image": "assets/offers/coverage-spar-p13-castello.jpg",
+      "bounds": [
+        0.038095,
+        0.366667,
+        0.957143,
+        0.913333
+      ],
+      "offerLabel": "30 % rabatt"
+    },
+    {
+      "id": "coverage-spar-p14-julebakst",
+      "chain": "spar",
+      "name": "Julebakst",
+      "brand": "Bakehuset",
+      "pack": "Et utvalg, 25–34 g",
+      "price": null,
+      "unitPrice": "",
+      "category": "other",
+      "page": 14,
+      "ends": "Uke 50",
+      "note": "SPAR riksutgave, uke 50/2026. Hentet med postnummer 0150. Plukk & miks. Krever kjøp av 4; enkeltpris er ikke trykt.",
+      "amount": "",
+      "image": "assets/offers/coverage-spar-p14-julebakst.jpg",
+      "bounds": [
+        0.038095,
+        0.056667,
+        0.538095,
+        0.466667
+      ],
+      "offerLabel": "4 for 30 kr"
+    },
+    {
+      "id": "coverage-spar-p14-julekake",
+      "chain": "spar",
+      "name": "Julekake",
+      "brand": "Bakehuset Premium",
+      "pack": "600 g",
+      "price": 39.9,
+      "unitPrice": "66,50 kr/kg",
+      "category": "basics",
+      "page": 14,
+      "ends": "Uke 50",
+      "note": "SPAR riksutgave, uke 50/2026. Hentet med postnummer 0150. Førpris 54,90 kr.",
+      "amount": "kr/stk",
+      "image": "assets/offers/coverage-spar-p14-julekake.jpg",
+      "bounds": [
+        0.547619,
+        0.056667,
+        0.957143,
+        0.466667
+      ],
+      "offerLabel": "39,90 kr/stk"
+    },
+    {
+      "id": "coverage-spar-p14-freia",
+      "chain": "spar",
+      "name": "Freia sjokolade",
+      "brand": "Freia",
+      "pack": "Et utvalg",
+      "price": null,
+      "unitPrice": "",
+      "category": "other",
+      "page": 14,
+      "ends": "Uke 50",
+      "note": "SPAR riksutgave, uke 50/2026. Hentet med postnummer 0150. Førpris 49,90–54,90 kr. Sluttpris per produkt er ikke trykt.",
+      "amount": "",
+      "image": "assets/offers/coverage-spar-p14-freia.jpg",
+      "bounds": [
+        0.057143,
+        0.486667,
+        0.5,
+        0.913333
+      ],
+      "offerLabel": "30 % rabatt"
+    },
+    {
+      "id": "coverage-spar-p14-chips",
+      "chain": "spar",
+      "name": "Sørlandschips",
+      "brand": "Sørlandschips",
+      "pack": "230 g, Verdens Tynneste, havsalt",
+      "price": 34.9,
+      "unitPrice": "151,74 kr/kg",
+      "category": "other",
+      "page": 14,
+      "ends": "Uke 50",
+      "note": "SPAR riksutgave, uke 50/2026. Hentet med postnummer 0150. Førpris 46,90 kr.",
+      "amount": "kr/pk",
+      "image": "assets/offers/coverage-spar-p14-chips.jpg",
+      "bounds": [
+        0.509524,
+        0.486667,
+        0.957143,
+        0.913333
+      ],
+      "offerLabel": "34,90 kr/pk"
+    },
+    {
+      "id": "coverage-spar-p15-strompebukse",
+      "chain": "spar",
+      "name": "Strømpebukser / tights",
+      "brand": "Pierre Robert / La Mote",
+      "pack": "Stort utvalg",
+      "price": null,
+      "unitPrice": "",
+      "category": "other",
+      "page": 15,
+      "ends": "Uke 50",
+      "note": "SPAR riksutgave, uke 50/2026. Hentet med postnummer 0150. Førpris 99,90–129,00 kr. Sluttpris per produkt er ikke trykt.",
+      "amount": "",
+      "image": "assets/offers/coverage-spar-p15-strompebukse.jpg",
+      "bounds": [
+        0.061905,
+        0.056667,
+        0.957143,
+        0.486667
+      ],
+      "offerLabel": "40 % rabatt"
+    },
+    {
+      "id": "coverage-spar-p15-define",
+      "chain": "spar",
+      "name": "Sjampo / balsam",
+      "brand": "Define",
+      "pack": "Et utvalg",
+      "price": null,
+      "unitPrice": "",
+      "category": "other",
+      "page": 15,
+      "ends": "Uke 50",
+      "note": "SPAR riksutgave, uke 50/2026. Hentet med postnummer 0150. Førpris 99,90 kr. Sluttpris per produkt er ikke trykt.",
+      "amount": "",
+      "image": "assets/offers/coverage-spar-p15-define.jpg",
+      "bounds": [
+        0.061905,
+        0.496667,
+        0.957143,
+        0.913333
+      ],
+      "offerLabel": "30 % rabatt"
+    },
+    {
+      "id": "coverage-spar-p16-tulipaner",
+      "chain": "spar",
+      "name": "Tulipaner",
+      "brand": "",
+      "pack": "14-pk",
+      "price": 189,
+      "unitPrice": "",
+      "category": "other",
+      "page": 16,
+      "ends": "Uke 50",
+      "note": "SPAR riksutgave, uke 50/2026. Hentet med postnummer 0150. ",
+      "amount": "kr/pk",
+      "image": "assets/offers/coverage-spar-p16-tulipaner.jpg",
+      "bounds": [
+        0.038095,
+        0.043333,
+        0.961905,
+        0.49
+      ],
+      "offerLabel": "189,00 kr/pk"
+    },
+    {
+      "id": "coverage-spar-p16-ildtopp",
+      "chain": "spar",
+      "name": "Ildtopp XL",
+      "brand": "",
+      "pack": "13 cm",
+      "price": 89.9,
+      "unitPrice": "",
+      "category": "other",
+      "page": 16,
+      "ends": "Uke 50",
+      "note": "SPAR riksutgave, uke 50/2026. Hentet med postnummer 0150. ",
+      "amount": "kr/stk",
+      "image": "assets/offers/coverage-spar-p16-ildtopp.jpg",
+      "bounds": [
+        0.038095,
+        0.513333,
+        0.961905,
+        0.926667
+      ],
+      "offerLabel": "89,90 kr/stk"
+    },
+    {
+      "id": "coverage-spar-p18-isklar",
+      "chain": "spar",
+      "name": "Isklar",
+      "brand": "Isklar",
+      "pack": "Hele utvalget, 1,5 l",
+      "price": null,
+      "unitPrice": "",
+      "category": "other",
+      "page": 18,
+      "ends": "Uke 50",
+      "note": "SPAR riksutgave, uke 50/2026. Hentet med postnummer 0150. 33,33 % rabatt trekkes fra i kassen ved kjøp av 3. Det er ikke mulig å mikse mellom varegruppene. Enkeltpris er ikke trykt. Pant kommer i tillegg.",
+      "amount": "",
+      "image": "assets/offers/coverage-spar-p18-isklar.jpg",
+      "bounds": [
+        0.061905,
+        0.216667,
+        0.495238,
+        0.546667
+      ],
+      "offerLabel": "3 for 2"
+    },
+    {
+      "id": "coverage-spar-p18-funlight",
+      "chain": "spar",
+      "name": "Fun Light",
+      "brand": "Fun Light",
+      "pack": "Stort utvalg, 0,8 l",
+      "price": null,
+      "unitPrice": "",
+      "category": "other",
+      "page": 18,
+      "ends": "Uke 50",
+      "note": "SPAR riksutgave, uke 50/2026. Hentet med postnummer 0150. 33,33 % rabatt trekkes fra i kassen ved kjøp av 3. Det er ikke mulig å mikse mellom varegruppene. Enkeltpris er ikke trykt. Pant kommer i tillegg.",
+      "amount": "",
+      "image": "assets/offers/coverage-spar-p18-funlight.jpg",
+      "bounds": [
+        0.509524,
+        0.066667,
+        0.957143,
+        0.366667
+      ],
+      "offerLabel": "3 for 2"
+    },
+    {
+      "id": "coverage-spar-p18-sunn-snaekk",
+      "chain": "spar",
+      "name": "Sunn Snækk",
+      "brand": "BAMA",
+      "pack": "Et utvalg",
+      "price": null,
+      "unitPrice": "",
+      "category": "produce",
+      "page": 18,
+      "ends": "Uke 50",
+      "note": "SPAR riksutgave, uke 50/2026. Hentet med postnummer 0150. 33,33 % rabatt trekkes fra i kassen ved kjøp av 3. Det er ikke mulig å mikse mellom varegruppene. Enkeltpris er ikke trykt. ",
+      "amount": "",
+      "image": "assets/offers/coverage-spar-p18-sunn-snaekk.jpg",
+      "bounds": [
+        0.452381,
+        0.383333,
+        0.957143,
+        0.636667
+      ],
+      "offerLabel": "3 for 2"
+    },
+    {
+      "id": "coverage-spar-p18-kuttet-frukt",
+      "chain": "spar",
+      "name": "Kuttet frukt",
+      "brand": "Cevita",
+      "pack": "Et utvalg",
+      "price": null,
+      "unitPrice": "",
+      "category": "produce",
+      "page": 18,
+      "ends": "Uke 50",
+      "note": "SPAR riksutgave, uke 50/2026. Hentet med postnummer 0150. 33,33 % rabatt trekkes fra i kassen ved kjøp av 3. Det er ikke mulig å mikse mellom varegruppene. Enkeltpris er ikke trykt. Utvalget kan variere.",
+      "amount": "",
+      "image": "assets/offers/coverage-spar-p18-kuttet-frukt.jpg",
+      "bounds": [
+        0.061905,
+        0.56,
+        0.442857,
+        0.913333
+      ],
+      "offerLabel": "3 for 2"
+    },
+    {
+      "id": "coverage-spar-p18-smoothie",
+      "chain": "spar",
+      "name": "Smoothie",
+      "brand": "Bendit",
+      "pack": "Stort utvalg, 250 ml",
+      "price": null,
+      "unitPrice": "",
+      "category": "other",
+      "page": 18,
+      "ends": "Uke 50",
+      "note": "SPAR riksutgave, uke 50/2026. Hentet med postnummer 0150. 33,33 % rabatt trekkes fra i kassen ved kjøp av 3. Det er ikke mulig å mikse mellom varegruppene. Enkeltpris er ikke trykt. Pant kommer i tillegg. Utvalget kan variere.",
+      "amount": "",
+      "image": "assets/offers/coverage-spar-p18-smoothie.jpg",
+      "bounds": [
+        0.485714,
+        0.61,
+        0.957143,
+        0.913333
+      ],
+      "offerLabel": "3 for 2"
+    },
+    {
+      "id": "coverage-spar-p19-maxim",
+      "chain": "spar",
+      "name": "Protein- / energibar",
+      "brand": "Maxim",
+      "pack": "Et utvalg",
+      "price": null,
+      "unitPrice": "",
+      "category": "other",
+      "page": 19,
+      "ends": "Uke 50",
+      "note": "SPAR riksutgave, uke 50/2026. Hentet med postnummer 0150. 33,33 % rabatt trekkes fra i kassen ved kjøp av 3. Det er ikke mulig å mikse mellom varegruppene. Enkeltpris er ikke trykt. ",
+      "amount": "",
+      "image": "assets/offers/coverage-spar-p19-maxim.jpg",
+      "bounds": [
+        0.061905,
+        0.196667,
+        0.495238,
+        0.533333
+      ],
+      "offerLabel": "3 for 2"
+    },
+    {
+      "id": "coverage-spar-p19-yoghurt",
+      "chain": "spar",
+      "name": "Yoghurt",
+      "brand": "Rørosmeieriet",
+      "pack": "Et utvalg, 500 g",
+      "price": null,
+      "unitPrice": "",
+      "category": "basics",
+      "page": 19,
+      "ends": "Uke 50",
+      "note": "SPAR riksutgave, uke 50/2026. Hentet med postnummer 0150. 33,33 % rabatt trekkes fra i kassen ved kjøp av 3. Det er ikke mulig å mikse mellom varegruppene. Enkeltpris er ikke trykt. Utvalget kan variere.",
+      "amount": "",
+      "image": "assets/offers/coverage-spar-p19-yoghurt.jpg",
+      "bounds": [
+        0.509524,
+        0.16,
+        0.957143,
+        0.506667
+      ],
+      "offerLabel": "3 for 2"
+    },
+    {
+      "id": "coverage-spar-p19-rettikoppen",
+      "chain": "spar",
+      "name": "Rett i koppen",
+      "brand": "Toro",
+      "pack": "Et utvalg",
+      "price": null,
+      "unitPrice": "",
+      "category": "basics",
+      "page": 19,
+      "ends": "Uke 50",
+      "note": "SPAR riksutgave, uke 50/2026. Hentet med postnummer 0150. 33,33 % rabatt trekkes fra i kassen ved kjøp av 3. Det er ikke mulig å mikse mellom varegruppene. Enkeltpris er ikke trykt. ",
+      "amount": "",
+      "image": "assets/offers/coverage-spar-p19-rettikoppen.jpg",
+      "bounds": [
+        0.061905,
+        0.533333,
+        0.495238,
+        0.913333
+      ],
+      "offerLabel": "3 for 2"
+    },
+    {
+      "id": "coverage-spar-p19-wasa",
+      "chain": "spar",
+      "name": "Sandwich",
+      "brand": "Wasa",
+      "pack": "Et utvalg",
+      "price": null,
+      "unitPrice": "",
+      "category": "basics",
+      "page": 19,
+      "ends": "Uke 50",
+      "note": "SPAR riksutgave, uke 50/2026. Hentet med postnummer 0150. 33,33 % rabatt trekkes fra i kassen ved kjøp av 3. Det er ikke mulig å mikse mellom varegruppene. Enkeltpris er ikke trykt. ",
+      "amount": "",
+      "image": "assets/offers/coverage-spar-p19-wasa.jpg",
+      "bounds": [
+        0.547619,
+        0.52,
+        0.957143,
+        0.913333
+      ],
+      "offerLabel": "3 for 2"
+    },
+    {
+      "id": "coverage-spar-p20-alkoholfri",
+      "chain": "spar",
+      "name": "Clausthaler / Munkholm",
+      "brand": "Clausthaler / Munkholm",
+      "pack": "Et utvalg, 0,33 l",
+      "price": null,
+      "unitPrice": "",
+      "category": "other",
+      "page": 20,
+      "ends": "Uke 50",
+      "note": "SPAR riksutgave, uke 50/2026. Hentet med postnummer 0150. 33,33 % rabatt trekkes fra i kassen ved kjøp av 3. Det er ikke mulig å mikse mellom varegruppene. Enkeltpris er ikke trykt. Pant kommer i tillegg.",
+      "amount": "",
+      "image": "assets/offers/coverage-spar-p20-alkoholfri.jpg",
+      "bounds": [
+        0.061905,
+        0.196667,
+        0.6,
+        0.533333
+      ],
+      "offerLabel": "3 for 2"
+    },
+    {
+      "id": "coverage-spar-p20-tyggegummi",
+      "chain": "spar",
+      "name": "Tyggegummi",
+      "brand": "Extra",
+      "pack": "Stort utvalg",
+      "price": null,
+      "unitPrice": "",
+      "category": "other",
+      "page": 20,
+      "ends": "Uke 50",
+      "note": "SPAR riksutgave, uke 50/2026. Hentet med postnummer 0150. 33,33 % rabatt trekkes fra i kassen ved kjøp av 3. Det er ikke mulig å mikse mellom varegruppene. Enkeltpris er ikke trykt. ",
+      "amount": "",
+      "image": "assets/offers/coverage-spar-p20-tyggegummi.jpg",
+      "bounds": [
+        0.52381,
+        0.083333,
+        0.957143,
+        0.633333
+      ],
+      "offerLabel": "3 for 2"
+    },
+    {
+      "id": "coverage-spar-p20-yoghurt",
+      "chain": "spar",
+      "name": "Yoghurt",
+      "brand": "Synnøve / Q",
+      "pack": "Stort utvalg",
+      "price": null,
+      "unitPrice": "",
+      "category": "basics",
+      "page": 20,
+      "ends": "Uke 50",
+      "note": "SPAR riksutgave, uke 50/2026. Hentet med postnummer 0150. 33,33 % rabatt trekkes fra i kassen ved kjøp av 3. Det er ikke mulig å mikse mellom varegruppene. Enkeltpris er ikke trykt. ",
+      "amount": "",
+      "image": "assets/offers/coverage-spar-p20-yoghurt.jpg",
+      "bounds": [
+        0.057143,
+        0.546667,
+        0.514286,
+        0.913333
+      ],
+      "offerLabel": "3 for 2"
+    },
+    {
+      "id": "coverage-spar-p20-finsbraten",
+      "chain": "spar",
+      "name": "Pålegg",
+      "brand": "Finsbråten",
+      "pack": "Et utvalg, 90 g",
+      "price": null,
+      "unitPrice": "",
+      "category": "basics",
+      "page": 20,
+      "ends": "Uke 50",
+      "note": "SPAR riksutgave, uke 50/2026. Hentet med postnummer 0150. 33,33 % rabatt trekkes fra i kassen ved kjøp av 3. Det er ikke mulig å mikse mellom varegruppene. Enkeltpris er ikke trykt. ",
+      "amount": "",
+      "image": "assets/offers/coverage-spar-p20-finsbraten.jpg",
+      "bounds": [
+        0.542857,
+        0.653333,
+        0.957143,
+        0.913333
+      ],
+      "offerLabel": "3 for 2"
+    },
+    {
+      "id": "coverage-spar-p21-oatly",
+      "chain": "spar",
+      "name": "Oatly!",
+      "brand": "Oatly",
+      "pack": "Et utvalg",
+      "price": null,
+      "unitPrice": "",
+      "category": "basics",
+      "page": 21,
+      "ends": "Uke 50",
+      "note": "SPAR riksutgave, uke 50/2026. Hentet med postnummer 0150. 33,33 % rabatt trekkes fra i kassen ved kjøp av 3. Det er ikke mulig å mikse mellom varegruppene. Enkeltpris er ikke trykt. ",
+      "amount": "",
+      "image": "assets/offers/coverage-spar-p21-oatly.jpg",
+      "bounds": [
+        0.061905,
+        0.256667,
+        0.485714,
+        0.626667
+      ],
+      "offerLabel": "3 for 2"
+    },
+    {
+      "id": "coverage-spar-p21-skivet-ost",
+      "chain": "spar",
+      "name": "Skivet ost",
+      "brand": "Synnøve",
+      "pack": "Et utvalg",
+      "price": null,
+      "unitPrice": "",
+      "category": "basics",
+      "page": 21,
+      "ends": "Uke 50",
+      "note": "SPAR riksutgave, uke 50/2026. Hentet med postnummer 0150. 33,33 % rabatt trekkes fra i kassen ved kjøp av 3. Det er ikke mulig å mikse mellom varegruppene. Enkeltpris er ikke trykt. ",
+      "amount": "",
+      "image": "assets/offers/coverage-spar-p21-skivet-ost.jpg",
+      "bounds": [
+        0.514286,
+        0.066667,
+        0.957143,
+        0.333333
+      ],
+      "offerLabel": "3 for 2"
+    },
+    {
+      "id": "coverage-spar-p21-smaksrik-ost",
+      "chain": "spar",
+      "name": "Smaksrike oster",
+      "brand": "TINE",
+      "pack": "Bit, et utvalg",
+      "price": null,
+      "unitPrice": "",
+      "category": "basics",
+      "page": 21,
+      "ends": "Uke 50",
+      "note": "SPAR riksutgave, uke 50/2026. Hentet med postnummer 0150. 33,33 % rabatt trekkes fra i kassen ved kjøp av 3. Det er ikke mulig å mikse mellom varegruppene. Enkeltpris er ikke trykt. ",
+      "amount": "",
+      "image": "assets/offers/coverage-spar-p21-smaksrik-ost.jpg",
+      "bounds": [
+        0.514286,
+        0.34,
+        0.957143,
+        0.626667
+      ],
+      "offerLabel": "3 for 2"
+    },
+    {
+      "id": "coverage-spar-p21-farris",
+      "chain": "spar",
+      "name": "Farris / Bris / Frus",
+      "brand": "Farris",
+      "pack": "Hele utvalget, 1,5 l",
+      "price": null,
+      "unitPrice": "",
+      "category": "other",
+      "page": 21,
+      "ends": "Uke 50",
+      "note": "SPAR riksutgave, uke 50/2026. Hentet med postnummer 0150. 33,33 % rabatt trekkes fra i kassen ved kjøp av 3. Det er ikke mulig å mikse mellom varegruppene. Enkeltpris er ikke trykt. Pant kommer i tillegg.",
+      "amount": "",
+      "image": "assets/offers/coverage-spar-p21-farris.jpg",
+      "bounds": [
+        0.057143,
+        0.64,
+        0.957143,
+        0.913333
+      ],
+      "offerLabel": "3 for 2"
+    },
+    {
+      "id": "coverage-spar-p22-avfallsposer",
+      "chain": "spar",
+      "name": "Avfallsposer / avfallssekker",
+      "brand": "Vilje / Fixa / Unik",
+      "pack": "Et utvalg",
+      "price": null,
+      "unitPrice": "",
+      "category": "other",
+      "page": 22,
+      "ends": "Uke 50",
+      "note": "SPAR riksutgave, uke 50/2026. Hentet med postnummer 0150. 33,33 % rabatt trekkes fra i kassen ved kjøp av 3. Det er ikke mulig å mikse mellom varegruppene. Enkeltpris er ikke trykt. ",
+      "amount": "",
+      "image": "assets/offers/coverage-spar-p22-avfallsposer.jpg",
+      "bounds": [
+        0.061905,
+        0.22,
+        0.47619,
+        0.466667
+      ],
+      "offerLabel": "3 for 2"
+    },
+    {
+      "id": "coverage-spar-p22-neutral",
+      "chain": "spar",
+      "name": "Neutral",
+      "brand": "Neutral",
+      "pack": "Stort utvalg",
+      "price": null,
+      "unitPrice": "",
+      "category": "other",
+      "page": 22,
+      "ends": "Uke 50",
+      "note": "SPAR riksutgave, uke 50/2026. Hentet med postnummer 0150. 33,33 % rabatt trekkes fra i kassen ved kjøp av 3. Det er ikke mulig å mikse mellom varegruppene. Enkeltpris er ikke trykt. ",
+      "amount": "",
+      "image": "assets/offers/coverage-spar-p22-neutral.jpg",
+      "bounds": [
+        0.480952,
+        0.1,
+        0.957143,
+        0.503333
+      ],
+      "offerLabel": "3 for 2"
+    },
+    {
+      "id": "coverage-spar-p22-servietter",
+      "chain": "spar",
+      "name": "Servietter / lys",
+      "brand": "Unik",
+      "pack": "Stort utvalg",
+      "price": null,
+      "unitPrice": "",
+      "category": "other",
+      "page": 22,
+      "ends": "Uke 50",
+      "note": "SPAR riksutgave, uke 50/2026. Hentet med postnummer 0150. 33,33 % rabatt trekkes fra i kassen ved kjøp av 3. Det er ikke mulig å mikse mellom varegruppene. Enkeltpris er ikke trykt. ",
+      "amount": "",
+      "image": "assets/offers/coverage-spar-p22-servietter.jpg",
+      "bounds": [
+        0.061905,
+        0.476667,
+        0.480952,
+        0.913333
+      ],
+      "offerLabel": "3 for 2"
+    },
+    {
+      "id": "coverage-spar-p22-osram",
+      "chain": "spar",
+      "name": "Lyspærer",
+      "brand": "Osram",
+      "pack": "Stort utvalg",
+      "price": null,
+      "unitPrice": "",
+      "category": "other",
+      "page": 22,
+      "ends": "Uke 50",
+      "note": "SPAR riksutgave, uke 50/2026. Hentet med postnummer 0150. 33,33 % rabatt trekkes fra i kassen ved kjøp av 3. Det er ikke mulig å mikse mellom varegruppene. Enkeltpris er ikke trykt. Utvalget kan variere.",
+      "amount": "",
+      "image": "assets/offers/coverage-spar-p22-osram.jpg",
+      "bounds": [
+        0.514286,
+        0.503333,
+        0.957143,
+        0.913333
+      ],
+      "offerLabel": "3 for 2"
+    },
+    {
+      "id": "coverage-spar-p23-kaffekapsler",
+      "chain": "spar",
+      "name": "Kaffekapsler",
+      "brand": "Et stort utvalg",
+      "pack": "Stort utvalg",
+      "price": null,
+      "unitPrice": "",
+      "category": "basics",
+      "page": 23,
+      "ends": "Uke 50",
+      "note": "SPAR riksutgave, uke 50/2026. Hentet med postnummer 0150. 33,33 % rabatt trekkes fra i kassen ved kjøp av 3. Det er ikke mulig å mikse mellom varegruppene. Enkeltpris er ikke trykt. ",
+      "amount": "",
+      "image": "assets/offers/coverage-spar-p23-kaffekapsler.jpg",
+      "bounds": [
+        0.061905,
+        0.206667,
+        0.385714,
+        0.913333
+      ],
+      "offerLabel": "3 for 2"
+    },
+    {
+      "id": "coverage-spar-p23-fevertree",
+      "chain": "spar",
+      "name": "Fever-Tree",
+      "brand": "Fever-Tree",
+      "pack": "Et utvalg, 0,5 l",
+      "price": null,
+      "unitPrice": "",
+      "category": "other",
+      "page": 23,
+      "ends": "Uke 50",
+      "note": "SPAR riksutgave, uke 50/2026. Hentet med postnummer 0150. 33,33 % rabatt trekkes fra i kassen ved kjøp av 3. Det er ikke mulig å mikse mellom varegruppene. Enkeltpris er ikke trykt. ",
+      "amount": "",
+      "image": "assets/offers/coverage-spar-p23-fevertree.jpg",
+      "bounds": [
+        0.557143,
+        0.04,
+        0.957143,
+        0.356667
+      ],
+      "offerLabel": "3 for 2"
+    },
+    {
+      "id": "coverage-spar-p23-iskaffe",
+      "chain": "spar",
+      "name": "Iskaffe",
+      "brand": "TINE",
+      "pack": "Et utvalg, 330 ml",
+      "price": null,
+      "unitPrice": "",
+      "category": "other",
+      "page": 23,
+      "ends": "Uke 50",
+      "note": "SPAR riksutgave, uke 50/2026. Hentet med postnummer 0150. 33,33 % rabatt trekkes fra i kassen ved kjøp av 3. Det er ikke mulig å mikse mellom varegruppene. Enkeltpris er ikke trykt. ",
+      "amount": "",
+      "image": "assets/offers/coverage-spar-p23-iskaffe.jpg",
+      "bounds": [
+        0.380952,
+        0.303333,
+        0.957143,
+        0.586667
+      ],
+      "offerLabel": "3 for 2"
+    },
+    {
+      "id": "coverage-spar-p23-barnemat",
+      "chain": "spar",
+      "name": "Klemmeposer / mellommåltid",
+      "brand": "Stort utvalg",
+      "pack": "Stort utvalg",
+      "price": null,
+      "unitPrice": "",
+      "category": "basics",
+      "page": 23,
+      "ends": "Uke 50",
+      "note": "SPAR riksutgave, uke 50/2026. Hentet med postnummer 0150. 33,33 % rabatt trekkes fra i kassen ved kjøp av 3. Det er ikke mulig å mikse mellom varegruppene. Enkeltpris er ikke trykt. ",
+      "amount": "",
+      "image": "assets/offers/coverage-spar-p23-barnemat.jpg",
+      "bounds": [
+        0.409524,
+        0.566667,
+        0.957143,
+        0.913333
+      ],
+      "offerLabel": "3 for 2"
+    },
+    {
+      "id": "coverage-spar-p24-drgreve",
+      "chain": "spar",
+      "name": "Dr. Greve",
+      "brand": "Dr. Greve",
+      "pack": "Stort utvalg",
+      "price": null,
+      "unitPrice": "",
+      "category": "other",
+      "page": 24,
+      "ends": "Uke 50",
+      "note": "SPAR riksutgave, uke 50/2026. Hentet med postnummer 0150. 33,33 % rabatt trekkes fra i kassen ved kjøp av 3. Det er ikke mulig å mikse mellom varegruppene. Enkeltpris er ikke trykt. ",
+      "amount": "",
+      "image": "assets/offers/coverage-spar-p24-drgreve.jpg",
+      "bounds": [
+        0.061905,
+        0.22,
+        0.452381,
+        0.586667
+      ],
+      "offerLabel": "3 for 2"
+    },
+    {
+      "id": "coverage-spar-p24-makrell",
+      "chain": "spar",
+      "name": "Makrell i tomat",
+      "brand": "Lofoten",
+      "pack": "Et utvalg, 110 g",
+      "price": null,
+      "unitPrice": "",
+      "category": "basics",
+      "page": 24,
+      "ends": "Uke 50",
+      "note": "SPAR riksutgave, uke 50/2026. Hentet med postnummer 0150. 33,33 % rabatt trekkes fra i kassen ved kjøp av 3. Det er ikke mulig å mikse mellom varegruppene. Enkeltpris er ikke trykt. ",
+      "amount": "",
+      "image": "assets/offers/coverage-spar-p24-makrell.jpg",
+      "bounds": [
+        0.504762,
+        0.083333,
+        0.957143,
+        0.333333
+      ],
+      "offerLabel": "3 for 2"
+    },
+    {
+      "id": "coverage-spar-p24-bakst",
+      "chain": "spar",
+      "name": "Boller / wienerbakst",
+      "brand": "Bakehuset",
+      "pack": "Et utvalg",
+      "price": null,
+      "unitPrice": "",
+      "category": "basics",
+      "page": 24,
+      "ends": "Uke 50",
+      "note": "SPAR riksutgave, uke 50/2026. Hentet med postnummer 0150. 33,33 % rabatt trekkes fra i kassen ved kjøp av 3. Det er ikke mulig å mikse mellom varegruppene. Enkeltpris er ikke trykt. Alltid nystekt. Utvalget kan variere.",
+      "amount": "",
+      "image": "assets/offers/coverage-spar-p24-bakst.jpg",
+      "bounds": [
+        0.47619,
+        0.346667,
+        0.957143,
+        0.63
+      ],
+      "offerLabel": "3 for 2"
+    },
+    {
+      "id": "coverage-spar-p24-frifor",
+      "chain": "spar",
+      "name": "Fri for-produkter",
+      "brand": "Stort utvalg",
+      "pack": "Stort utvalg",
+      "price": null,
+      "unitPrice": "",
+      "category": "basics",
+      "page": 24,
+      "ends": "Uke 50",
+      "note": "SPAR riksutgave, uke 50/2026. Hentet med postnummer 0150. 33,33 % rabatt trekkes fra i kassen ved kjøp av 3. Det er ikke mulig å mikse mellom varegruppene. Enkeltpris er ikke trykt. ",
+      "amount": "",
+      "image": "assets/offers/coverage-spar-p24-frifor.jpg",
+      "bounds": [
+        0.061905,
+        0.6,
+        0.547619,
+        0.913333
+      ],
+      "offerLabel": "3 for 2"
+    },
+    {
+      "id": "coverage-spar-p24-notter",
+      "chain": "spar",
+      "name": "Nøtter",
+      "brand": "Den Lille Nøttefabrikken",
+      "pack": "Et utvalg",
+      "price": null,
+      "unitPrice": "",
+      "category": "other",
+      "page": 24,
+      "ends": "Uke 50",
+      "note": "SPAR riksutgave, uke 50/2026. Hentet med postnummer 0150. 33,33 % rabatt trekkes fra i kassen ved kjøp av 3. Det er ikke mulig å mikse mellom varegruppene. Enkeltpris er ikke trykt. ",
+      "amount": "",
+      "image": "assets/offers/coverage-spar-p24-notter.jpg",
+      "bounds": [
+        0.566667,
+        0.613333,
+        0.957143,
+        0.913333
+      ],
+      "offerLabel": "3 for 2"
+    },
+    {
+      "id": "coverage-spar-p25-gavekort",
+      "chain": "spar",
+      "name": "Digitalt gavekort",
+      "brand": "SPAR / EUROSPAR",
+      "pack": "Valgfri sum",
+      "price": null,
+      "unitPrice": "",
+      "category": "other",
+      "page": 25,
+      "ends": "Uke 50",
+      "note": "SPAR riksutgave, uke 50/2026. Hentet med postnummer 0150. Kjøpes digitalt i butikk eller på nett. Fast pris er ikke trykt.",
+      "amount": "",
+      "image": "assets/offers/coverage-spar-p25-gavekort.jpg",
+      "bounds": [
+        0.128571,
+        0.186667,
+        0.861905,
+        0.66
+      ],
+      "offerLabel": "Se beløp ved kjøp"
+    },
+    {
+      "id": "coverage-spar-p26-kalrot",
+      "chain": "spar",
+      "name": "Kålrot",
+      "brand": "",
+      "pack": "Pr. kg",
+      "price": 9.9,
+      "unitPrice": "",
+      "category": "produce",
+      "page": 26,
+      "ends": "Uke 50",
+      "note": "SPAR riksutgave, uke 50/2026. Hentet med postnummer 0150. Kilopris; kjøpsbeløp avhenger av vekt.",
+      "amount": "kr/kg",
+      "image": "assets/offers/coverage-spar-p26-kalrot.jpg",
+      "bounds": [
+        0.252381,
+        0.243333,
+        0.957143,
+        0.55
+      ],
+      "offerLabel": "9,90 kr/kg"
+    },
+    {
+      "id": "coverage-spar-p26-banan",
+      "chain": "spar",
+      "name": "Bananer",
+      "brand": "Bendit",
+      "pack": "Pr. kg",
+      "price": 29.9,
+      "unitPrice": "",
+      "category": "produce",
+      "page": 26,
+      "ends": "Uke 50",
+      "note": "SPAR riksutgave, uke 50/2026. Hentet med postnummer 0150. Kilopris; kjøpsbeløp avhenger av vekt.",
+      "amount": "kr/kg",
+      "image": "assets/offers/coverage-spar-p26-banan.jpg",
+      "bounds": [
+        0.090476,
+        0.546667,
+        0.957143,
+        0.913333
+      ],
+      "offerLabel": "29,90 kr/kg"
+    },
+    {
+      "id": "coverage-spar-p27-ali",
+      "chain": "spar",
+      "name": "Ali kaffe",
+      "brand": "Ali",
+      "pack": "Et utvalg, 250 g",
+      "price": 42.9,
+      "unitPrice": "171,60 kr/kg",
+      "category": "basics",
+      "page": 27,
+      "ends": "Uke 50",
+      "note": "SPAR riksutgave, uke 50/2026. Hentet med postnummer 0150. ",
+      "amount": "kr/pk",
+      "image": "assets/offers/coverage-spar-p27-ali.jpg",
+      "bounds": [
+        0.061905,
+        0.206667,
+        0.957143,
+        0.913333
+      ],
+      "offerLabel": "42,90 kr/pk"
+    },
+    {
+      "id": "coverage-spar-p28-nottemiks",
+      "chain": "spar",
+      "name": "Nøttemiks",
+      "brand": "First Price",
+      "pack": "600 g",
+      "price": null,
+      "unitPrice": "",
+      "category": "other",
+      "page": 28,
+      "ends": "Uke 50",
+      "note": "SPAR riksutgave, uke 50/2026. Hentet med postnummer 0150. Alltid lav pris-kampanje. Ingen konkret pris er trykt på siden.",
+      "amount": "",
+      "image": "assets/offers/coverage-spar-p28-nottemiks.jpg",
+      "bounds": [
+        0.019048,
+        0.116667,
+        0.266667,
+        0.36
+      ],
+      "offerLabel": "Se pris i butikk"
+    },
+    {
+      "id": "coverage-spar-p28-syltetoy",
+      "chain": "spar",
+      "name": "Tyttebærsyltetøy",
+      "brand": "First Price",
+      "pack": "960 g",
+      "price": null,
+      "unitPrice": "",
+      "category": "basics",
+      "page": 28,
+      "ends": "Uke 50",
+      "note": "SPAR riksutgave, uke 50/2026. Hentet med postnummer 0150. Alltid lav pris-kampanje. Ingen konkret pris er trykt på siden.",
+      "amount": "",
+      "image": "assets/offers/coverage-spar-p28-syltetoy.jpg",
+      "bounds": [
+        0.271429,
+        0.156667,
+        0.504762,
+        0.35
+      ],
+      "offerLabel": "Se pris i butikk"
+    },
+    {
+      "id": "coverage-spar-p28-gulrot",
+      "chain": "spar",
+      "name": "Norske gulrøtter",
+      "brand": "First Price",
+      "pack": "1 kg",
+      "price": null,
+      "unitPrice": "",
+      "category": "produce",
+      "page": 28,
+      "ends": "Uke 50",
+      "note": "SPAR riksutgave, uke 50/2026. Hentet med postnummer 0150. Alltid lav pris-kampanje. Ingen konkret pris er trykt på siden.",
+      "amount": "",
+      "image": "assets/offers/coverage-spar-p28-gulrot.jpg",
+      "bounds": [
+        0.52381,
+        0.14,
+        0.742857,
+        0.383333
+      ],
+      "offerLabel": "Se pris i butikk"
+    },
+    {
+      "id": "coverage-spar-p28-rosenkal",
+      "chain": "spar",
+      "name": "Rosenkål",
+      "brand": "First Price",
+      "pack": "600 g, dypfryst",
+      "price": null,
+      "unitPrice": "",
+      "category": "produce",
+      "page": 28,
+      "ends": "Uke 50",
+      "note": "SPAR riksutgave, uke 50/2026. Hentet med postnummer 0150. Alltid lav pris-kampanje. Ingen konkret pris er trykt på siden.",
+      "amount": "",
+      "image": "assets/offers/coverage-spar-p28-rosenkal.jpg",
+      "bounds": [
+        0.747619,
+        0.15,
+        0.995238,
+        0.4
+      ],
+      "offerLabel": "Se pris i butikk"
+    },
+    {
+      "id": "coverage-spar-p28-saft",
+      "chain": "spar",
+      "name": "Husholdningssaft",
+      "brand": "First Price",
+      "pack": "1,5 l",
+      "price": null,
+      "unitPrice": "",
+      "category": "other",
+      "page": 28,
+      "ends": "Uke 50",
+      "note": "SPAR riksutgave, uke 50/2026. Hentet med postnummer 0150. Alltid lav pris-kampanje. Ingen konkret pris er trykt på siden.",
+      "amount": "",
+      "image": "assets/offers/coverage-spar-p28-saft.jpg",
+      "bounds": [
+        0.061905,
+        0.293333,
+        0.285714,
+        0.68
+      ],
+      "offerLabel": "Se pris i butikk"
+    },
+    {
+      "id": "coverage-spar-p28-svisker",
+      "chain": "spar",
+      "name": "Svisker",
+      "brand": "First Price",
+      "pack": "227 g",
+      "price": null,
+      "unitPrice": "",
+      "category": "basics",
+      "page": 28,
+      "ends": "Uke 50",
+      "note": "SPAR riksutgave, uke 50/2026. Hentet med postnummer 0150. Alltid lav pris-kampanje. Ingen konkret pris er trykt på siden.",
+      "amount": "",
+      "image": "assets/offers/coverage-spar-p28-svisker.jpg",
+      "bounds": [
+        0.728571,
+        0.413333,
+        0.957143,
+        0.633333
+      ],
+      "offerLabel": "Se pris i butikk"
+    },
+    {
+      "id": "coverage-spar-p28-risgrot",
+      "chain": "spar",
+      "name": "Risgrøt",
+      "brand": "First Price",
+      "pack": "900 g",
+      "price": null,
+      "unitPrice": "",
+      "category": "dinner",
+      "page": 28,
+      "ends": "Uke 50",
+      "note": "SPAR riksutgave, uke 50/2026. Hentet med postnummer 0150. Alltid lav pris-kampanje. Ingen konkret pris er trykt på siden.",
+      "amount": "",
+      "image": "assets/offers/coverage-spar-p28-risgrot.jpg",
+      "bounds": [
+        0.02381,
+        0.656667,
+        0.266667,
+        0.946667
+      ],
+      "offerLabel": "Se pris i butikk"
+    },
+    {
+      "id": "coverage-spar-p28-surkal",
+      "chain": "spar",
+      "name": "Surkål",
+      "brand": "First Price",
+      "pack": "450 g",
+      "price": null,
+      "unitPrice": "",
+      "category": "basics",
+      "page": 28,
+      "ends": "Uke 50",
+      "note": "SPAR riksutgave, uke 50/2026. Hentet med postnummer 0150. Alltid lav pris-kampanje. Ingen konkret pris er trykt på siden.",
+      "amount": "",
+      "image": "assets/offers/coverage-spar-p28-surkal.jpg",
+      "bounds": [
+        0.271429,
+        0.746667,
+        0.480952,
+        0.973333
+      ],
+      "offerLabel": "Se pris i butikk"
+    },
+    {
+      "id": "coverage-spar-p28-rokt-laks",
+      "chain": "spar",
+      "name": "Røkt laks i skiver",
+      "brand": "First Price",
+      "pack": "200 g",
+      "price": null,
+      "unitPrice": "",
+      "category": "basics",
+      "page": 28,
+      "ends": "Uke 50",
+      "note": "SPAR riksutgave, uke 50/2026. Hentet med postnummer 0150. Alltid lav pris-kampanje. Ingen konkret pris er trykt på siden.",
+      "amount": "",
+      "image": "assets/offers/coverage-spar-p28-rokt-laks.jpg",
+      "bounds": [
+        0.485714,
+        0.663333,
+        0.709524,
+        0.933333
+      ],
+      "offerLabel": "Se pris i butikk"
+    },
+    {
+      "id": "coverage-spar-p28-poteter",
+      "chain": "spar",
+      "name": "Norske poteter",
+      "brand": "First Price",
+      "pack": "2,5 kg",
+      "price": null,
+      "unitPrice": "",
+      "category": "produce",
+      "page": 28,
+      "ends": "Uke 50",
+      "note": "SPAR riksutgave, uke 50/2026. Hentet med postnummer 0150. Alltid lav pris-kampanje. Ingen konkret pris er trykt på siden.",
+      "amount": "",
+      "image": "assets/offers/coverage-spar-p28-poteter.jpg",
+      "bounds": [
+        0.714286,
+        0.6,
+        0.971429,
+        0.973333
+      ],
+      "offerLabel": "Se pris i butikk"
+    },
+    {
+      "id": "coverage-spar-p30-libero",
+      "chain": "spar",
+      "name": "Bleier",
+      "brand": "Libero",
+      "pack": "Hele utvalget",
+      "price": null,
+      "unitPrice": "",
+      "category": "other",
+      "page": 30,
+      "ends": "Uke 50",
+      "note": "SPAR riksutgave, uke 50/2026. Hentet med postnummer 0150. 51 % avslag i kassen for Trumf-medlemmer. Sluttpris per pakke er ikke trykt.",
+      "amount": "",
+      "image": "assets/offers/coverage-spar-p30-libero.jpg",
+      "bounds": [
+        0.061905,
+        0.043333,
+        0.957143,
+        0.32
+      ],
+      "offerLabel": "51 % medlemsrabatt",
+      "member": true
+    }
+  ],
+  "overrides": {
+    "expand-spar-croissanter": {
+      "bounds": [
+        0.061905,
+        0.52,
+        0.37619,
+        0.736667
+      ]
+    },
+    "expand-spar-rokt-orret": {
+      "bounds": [
+        0.657143,
+        0.496667,
+        0.957143,
+        0.74
+      ]
+    },
+    "expand-spar-oksekraft": {
+      "bounds": [
+        0.380952,
+        0.74,
+        0.642857,
+        0.92
+      ]
+    },
+    "expand-spar-sennep": {
+      "bounds": [
+        0.657143,
+        0.743333,
+        0.957143,
+        0.92
+      ]
+    },
+    "expand-spar-kalkun": {
+      "bounds": [
+        0.052381,
+        0.406667,
+        0.580952,
+        0.913333
+      ]
+    },
+    "expand-spar-druer": {
+      "bounds": [
+        0.590476,
+        0.406667,
+        0.957143,
+        0.913333
+      ]
+    },
+    "expand-spar-klementiner": {
+      "bounds": [
+        0.057143,
+        0.063333,
+        0.957143,
+        0.49
+      ]
+    },
+    "expand-spar-avokado": {
+      "bounds": [
+        0.057143,
+        0.49,
+        0.957143,
+        0.913333
+      ]
+    },
+    "expand-spar-blabar": {
+      "bounds": [
+        0.057143,
+        0.043333,
+        0.495238,
+        0.436667
+      ]
+    },
+    "expand-spar-kissabel": {
+      "bounds": [
+        0.52381,
+        0.043333,
+        0.952381,
+        0.436667
+      ]
+    },
+    "expand-spar-ambrosia": {
+      "bounds": [
+        0.057143,
+        0.453333,
+        0.952381,
+        0.723333
+      ]
+    },
+    "expand-spar-parer": {
+      "bounds": [
+        0.057143,
+        0.723333,
+        0.952381,
+        0.913333
+      ]
+    },
+    "expand-spar-gulrot": {
+      "bounds": [
+        0.061905,
+        0.043333,
+        0.952381,
+        0.316667
+      ]
+    },
+    "expand-spar-tomater": {
+      "bounds": [
+        0.495238,
+        0.326667,
+        0.952381,
+        0.653333
+      ]
+    },
+    "expand-spar-poteter": {
+      "bounds": [
+        0.057143,
+        0.656667,
+        0.952381,
+        0.913333
+      ]
+    },
+    "expand-spar-salat": {
+      "bounds": [
+        0.038095,
+        0.1,
+        0.961905,
+        0.536667
+      ]
+    }
+  },
+  "reviewedPages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31
+  ],
+  "skipped": [
+    {
+      "page": 17,
+      "reason": "Julekalenderkonkurranse, ingen produkttilbud."
+    },
+    {
+      "page": 29,
+      "reason": "Generisk profilside for kaldt alkoholfritt øl; ingen konkret pris eller tilbudsbetingelse."
+    },
+    {
+      "page": 30,
+      "reason": "Nedre deler gjelder Trumf Pay og digital reklamasjon, ikke egne produkttilbud."
+    },
+    {
+      "page": 31,
+      "reason": "Informasjon om legemidler og datovarer i appen. Produktprisene på telefonskjermen er uttrykkelig illustrasjoner; faktiske tilbud kan avvike."
+    }
+  ]
+}

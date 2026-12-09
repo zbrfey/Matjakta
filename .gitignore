@@ -1,0 +1,6 @@
+node_modules/
+dist/
+__pycache__/
+# Screenshots written by the test scripts
+app/app-*.png
+app/coverage-catalog/*-controls-mobile.png

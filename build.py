@@ -1,0 +1,33 @@
+"""Build the deployable static site from app/ into dist/."""
+from pathlib import Path
+from PIL import Image
+import shutil,json
+
+root=Path(__file__).resolve().parent
+source=root/'app'
+target=root/'dist'
+target.mkdir(parents=True,exist_ok=True)
+shutil.copy2(source/'index.html',target/'index.html')
+data=json.loads((source/'sources.json').read_text(encoding='utf-8'))
+for file in (source/'assets').rglob('*'):
+    if file.is_file() and file.suffix.lower() in {'.jpg','.js'}:
+        destination=target/'assets'/file.relative_to(source/'assets')
+        destination.parent.mkdir(parents=True,exist_ok=True)
+        shutil.copy2(file,destination)
+(target/'pdfs').mkdir(exist_ok=True)
+for publication in data['sources']:
+    destination=target/publication['pdf']
+    if publication['id']=='meny':
+        # Keep the print-quality original untouched. The hosted copy uses the
+        # same full pages already rendered for the reader, reducing download size.
+        if not destination.exists() or destination.stat().st_mtime<(source/publication['pdf']).stat().st_mtime:
+            images=[Image.open(source/f'assets/meny/{number:02d}.jpg').convert('RGB') for number in range(1,publication['pages']+1)]
+            images[0].save(destination,save_all=True,append_images=images[1:],resolution=150)
+            for image in images:image.close()
+        publication['format']='PDF optimalisert for nett fra MENYs originale avissider.'
+    else:
+        shutil.copy2(source/publication['pdf'],destination)
+(target/'data.js').write_text('window.MATKUPP_DATA = '+json.dumps(data,ensure_ascii=False,indent=2)+';\n',encoding='utf-8')
+(target/'sources.json').write_text(json.dumps(data,ensure_ascii=False,indent=2),encoding='utf-8')
+files=[file for file in target.rglob('*') if file.is_file()]
+print(json.dumps({'files':len(files),'bytes':sum(f.stat().st_size for f in files),'largest':max(({'name':str(f.relative_to(target)),'bytes':f.stat().st_size} for f in files),key=lambda x:x['bytes']),'flyer_pages':sum(s['pages'] for s in data['sources'])}))

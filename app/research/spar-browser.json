@@ -1,0 +1,16 @@
+{
+  "observed": [
+    "https://spar.no/spar-kundeavis",
+    "https://spar.no/api/kundeavis?postCode=0150"
+  ],
+  "frames": [
+    "https://policy.app.cookieinformation.com/cookiesharingiframe.html"
+  ],
+  "links": [
+    {
+      "text": "Hopp til hovedinnhold",
+      "href": "https://spar.no/spar-kundeavis#hovedinnhold"
+    }
+  ],
+  "buttons": []
+}

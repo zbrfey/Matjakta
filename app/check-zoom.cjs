@@ -1,0 +1,56 @@
+const {chromium}=require('playwright-core');
+const {pathToFileURL}=require('node:url');const path=require('node:path');const assert=require('node:assert/strict');
+(async()=>{
+ const browser=await chromium.launch({headless:true,executablePath:'C:/Program Files/Google/Chrome/Application/chrome.exe'});
+ try{
+  const page=await browser.newPage({viewport:{width:390,height:844},isMobile:true,hasTouch:true});
+  const errors=[];page.on('pageerror',e=>errors.push(e.message));
+  await page.goto(process.argv[2]||pathToFileURL(path.join(__dirname,'index.html')).href);
+  await page.locator('[data-view="flyers"]').click();await page.locator('.publication').first().click();
+  const viewport=page.locator('#reader-viewport');const level={textContent:()=>page.evaluate(()=>Math.round(document.getElementById('reader-pages').offsetWidth/document.getElementById('reader-viewport').clientWidth*100)+' %')};
+  assert.equal(await level.textContent(),'100 %');
+  const baseWidth=await page.locator('#reader-pages').evaluate(el=>el.offsetWidth);
+  for(let n=0;n<12;n++)await page.locator('#reader-viewport').press('+');
+  assert.equal(await level.textContent(),'400 %');
+  assert.equal(await page.locator('#reader-pages').evaluate(el=>el.offsetWidth),baseWidth*4);
+  await viewport.evaluate(el=>{el.scrollLeft=500;el.scrollTop=document.querySelector('[data-reader-page="8"]').offsetTop+100;});
+  await page.waitForFunction(()=>document.querySelector('#reader-position').textContent==='Side 8 av 27');
+  await page.locator('#reader-viewport').press('-');assert.equal(await level.textContent(),'375 %');
+  assert.equal(await page.locator('#reader-position').textContent(),'Side 8 av 27');
+  assert.ok(await viewport.evaluate(el=>el.scrollLeft)>0,'Zoomed flyer pans horizontally');
+  await page.locator('#reader-viewport').press('0');assert.equal(await level.textContent(),'100 %');
+  assert.equal(await viewport.evaluate(el=>el.scrollLeft),0);
+  await viewport.focus();await page.keyboard.press('+');assert.equal(await level.textContent(),'125 %');await page.keyboard.press('0');
+  const box=await viewport.boundingBox();const x=Math.round(box.x+box.width*.5),y=Math.round(box.y+150);
+  await page.mouse.dblclick(box.x+5,y);assert.equal(await level.textContent(),'200 %');
+  await page.mouse.dblclick(box.x+5,y);assert.equal(await level.textContent(),'100 %');
+  await viewport.dispatchEvent('wheel',{ctrlKey:true,deltaY:-100,clientX:x,clientY:y});assert.ok(parseInt(await level.textContent())>100);
+  await page.locator('#reader-viewport').press('0');
+  const cdp=await page.context().newCDPSession(page);
+  const send=(type,touchPoints)=>cdp.send('Input.dispatchTouchEvent',{type,touchPoints});
+  const fingers=distance=>[{x:x-distance/2,y,id:1},{x:x+distance/2,y,id:2}];
+  // Real browser touch events exercise pinch and double tap without synthetic DOM handlers.
+  await send('touchStart',fingers(80));await send('touchMove',fingers(160));await send('touchEnd',[]);
+  assert.ok(Math.abs(parseInt(await level.textContent())-200)<=2,'Two-finger pinch enlarges the flyer');
+  await send('touchStart',fingers(160));await send('touchMove',fingers(80));await send('touchEnd',[]);
+  assert.ok(Math.abs(parseInt(await level.textContent())-100)<=2,'Pinch inward returns to fit width');
+  assert.equal(await page.locator('#product-actions').evaluate(el=>el.open),false,'Pinching a product never opens the action popup');
+  const tap=async()=>{await send('touchStart',[{x:box.x+5,y,id:1}]);await send('touchEnd',[]);};
+  await tap();await tap();assert.equal(await level.textContent(),'200 %');
+  const leftBefore=await viewport.evaluate(el=>el.scrollLeft);
+  await send('touchStart',[{x,y,id:1}]);await send('touchMove',[{x:x-100,y,id:1}]);await send('touchEnd',[]);
+  await page.waitForFunction(left=>document.querySelector('#reader-viewport').scrollLeft>left+30,leftBefore);
+  await page.locator('#reader-viewport').press('0');
+  const before=await viewport.evaluate(el=>el.scrollTop);
+  await send('touchStart',[{x,y:y+100,id:1}]);await send('touchMove',[{x,y:y-100,id:1}]);await send('touchEnd',[]);
+  await page.waitForFunction(top=>document.querySelector('#reader-viewport').scrollTop>top+50,before);
+  assert.equal(await level.textContent(),'100 %','One-finger scrolling does not zoom');
+  assert.equal(await page.locator('#product-actions').evaluate(el=>el.open),false,'Scrolling a product does not open the action popup');
+  await page.locator('#reader-viewport').press('+');
+  await page.locator('[data-reader-page="8"] img').evaluate(el=>el.decode());
+  await page.screenshot({path:path.join(__dirname,'app-reader-zoom.png')});
+  await page.locator('[data-close="reader"]').click();await page.locator('.publication').nth(1).click();
+  assert.equal(await level.textContent(),'100 %','Opening another flyer resets zoom');
+  assert.deepEqual(errors,[]);console.log('PASS: 100–400% controls, pan, position retention, reset, keyboard, double click, wheel, mobile pinch, double tap, and one-finger scrolling.');
+ }finally{await browser.close();}
+})().catch(error=>{console.error(error);process.exit(1);});

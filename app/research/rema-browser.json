@@ -1,0 +1,11 @@
+{
+  "observed": [
+    "https://api.etilbudsavis.dk/v2/sessions?api_key=00jcirhrd4ic6d13phb3ggz99suzddlu&token_ttl=5184000"
+  ],
+  "frames": [
+    "",
+    "https://consentcdn.cookiebot.com/sdk/bc-v5.min.html"
+  ],
+  "links": [],
+  "buttons": []
+}
