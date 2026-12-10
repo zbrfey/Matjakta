@@ -65,3 +65,14 @@ also renders **Nettavisa** with `scripts/render-online-avis.cjs`: a cover with t
 from four shops, one page per shop with at least 4 offers (partners first, 12 per page) and
 "Flere nettbutikker" pages for the rest. Pages are JPEGs in `app/online/pages/`, and each placed
 offer gets `page` + `bounds`, so it opens in the normal reader with tappable products.
+
+### Shops' own catalogs
+
+When a shop does publish a catalog, it is shown as its own paper next to the chains:
+`npm run catalog -- natur path/to/julekatalog-2026.pdf` (needs `pip install pymupdf`) renders
+the pages to `app/catalogs/natur/`, finds each product tile (a link area with a price on the
+page), crops its photo and writes `app/catalogs.js`. The products join "På nett" under the shop
+(links get the shop's affiliate parameter) and carry `paper` + `page` + `bounds`, so they are
+tappable in the catalog. A product printed on two pages is listed once (`repeat`). A catalog
+disappears by itself after its `validUntil` date. New papers start switched on, also for
+users whose store choices were saved before the paper existed.

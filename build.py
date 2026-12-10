@@ -21,6 +21,11 @@ if (source/'online.js').exists():
     shutil.copy2(source/'online.js',target/'online.js')
     if (target/'online').exists():shutil.rmtree(target/'online')
     shutil.copytree(source/'online',target/'online')
+# Shops' own catalogs (scripts/import-catalog.py); optional.
+if (source/'catalogs.js').exists():
+    shutil.copy2(source/'catalogs.js',target/'catalogs.js')
+    if (target/'catalogs').exists():shutil.rmtree(target/'catalogs')
+    shutil.copytree(source/'catalogs',target/'catalogs')
 (target/'pdfs').mkdir(exist_ok=True)
 for publication in data['sources']:
     destination=target/publication['pdf']
