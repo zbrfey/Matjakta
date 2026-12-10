@@ -54,7 +54,18 @@ const {pathToFileURL}=require('node:url');const path=require('node:path'),fs=req
   await p.locator('.reader-nav [data-reader-view="list"]').click();assert.equal(await p.locator('#reader').evaluate(el=>el.open),false,'Reader tab closes the paper');
   assert.equal(await p.locator('#list-panel').isVisible(),true,'Reader tab opens Handleliste');assert.equal(await p.locator('.list-row').count(),1);
   await p.locator('[data-view="flyers"]').click();
-  await p.locator('[data-view="list"]').click();assert.equal(await p.locator('.list-row').count(),1);await p.reload();assert.equal(await p.locator('.list-row').count(),1);assert.deepEqual(errors,[]);
-  console.log('PASS: 572 clear clickable product areas across all stores and responsive widths; two-sided product popup, outside dismissal, add/remove state, details, focus, zoom alignment and shopping-list persistence.');
+  await p.locator('[data-view="list"]').click();assert.equal(await p.locator('.list-row').count(),1);await p.reload();assert.equal(await p.locator('.list-row').count(),1);
+  // Sharing: formatted text, and a shared-list link opening a save dialog for the recipient.
+  const text=await p.evaluate(()=>{let t='';window.MatjaktaAndroid={share:(_,x)=>t=x};document.querySelector('[data-action="share"]').click();delete window.MatjaktaAndroid;return t;});
+  assert.match(text,/^🛒 Handleliste fra Matjakta/);assert.match(text,/\n☐ /);assert.match(text,/Sum ca\. /);
+  const enc=t=>Buffer.from(t,'utf8').toString('base64url');
+  await p.goto(p.url().split('#')[0]+'#liste=v1.'+enc(JSON.stringify({v:1,i:['chicken','gone-item'],n:'Husk handlenett'})));
+  const sharedDialog=p.locator('#shared-list');await sharedDialog.waitFor({state:'visible'});
+  assert.equal(await p.locator('.shared-row').count(),1);assert.match(await p.locator('.shared-missing').innerText(),/1 vare er ikke lenger/);assert.match(await p.locator('.shared-note').innerText(),/Husk handlenett/);
+  assert.equal(p.url().includes('#liste'),false,'Shared payload is cleared from the address bar');
+  await p.locator('#save-shared').click();assert.equal(await sharedDialog.evaluate(el=>el.open),false);assert.equal(await p.locator('.list-row').count(),2,'Shared items merge into the list');
+  assert.equal(await p.locator('#note-text').inputValue(),'Husk handlenett');
+  assert.deepEqual(errors,[]);
+  console.log('PASS: 572 clear clickable product areas across all stores and responsive widths; two-sided product popup, outside dismissal, add/remove state, details, focus, zoom alignment, shopping-list persistence, share text and shared-list links.');
  }finally{await browser.close();}
 })().catch(e=>{console.error(e);process.exit(1)});

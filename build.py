@@ -8,6 +8,8 @@ source=root/'app'
 target=root/'dist'
 target.mkdir(parents=True,exist_ok=True)
 shutil.copy2(source/'index.html',target/'index.html')
+(target/'l').mkdir(exist_ok=True)
+shutil.copy2(source/'l'/'index.html',target/'l'/'index.html')  # shared-list links: /l/#liste=...
 data=json.loads((source/'sources.json').read_text(encoding='utf-8'))
 for file in (source/'assets').rglob('*'):
     if file.is_file() and file.suffix.lower() in {'.jpg','.js'}:

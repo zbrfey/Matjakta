@@ -35,3 +35,18 @@ cd android
 ```
 
 Set `JAVA_HOME` to `C:/Program Files/Android/Android Studio/jbr` when building outside Studio.
+
+## Sharing the shopping list
+
+The share button sends plain text (grouped by store, ☐ per item, rough total) plus a link
+`https://<site>/l/#liste=v1.<data>`. The list itself is inside the link after `#`, so no
+server stores it and it never reaches one. Opening the link shows the list with a
+"Lagre i min liste" button. `app/l/index.html` forwards `/l/` links to the app page;
+later, Android App Links can claim `/l/` so the link opens the app when installed.
+
+Two settings at the top of the sharing code in `app/index.html` to fill in later:
+
+- `SHARE_ORIGIN` – the hosted site, e.g. `https://matjakta.no`. Until set, links use the
+  current web address, and the Android app (which runs from local files) shares text only.
+- `PLAY_URL` – the Google Play listing; when set, recipients without the app see a
+  "Hent Matjakta-appen" banner.
