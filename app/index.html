@@ -16,7 +16,7 @@
     .main { padding:0 18px; }
     .search { display:flex; align-items:center; gap:8px; background:#f3f5f2; border-radius:12px; padding:0 12px; margin-bottom:15px; border:1px solid transparent; }
     .search:focus-within { border-color:#8fbd9d; } .search svg { color:#8b938d; width:18px; height:18px; } .search input { height:44px; min-width:0; width:100%; background:none; color:#19231e; border:0; outline:0; font-size:16px; } .search input::placeholder { color:#818b83; font-size:14px; } .clear { padding:9px 0; font-size:12px; color:var(--green); }
-    .chains { display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:7px; margin-bottom:17px; }
+    .chains { display:grid; grid-auto-flow:column; grid-auto-columns:minmax(0,1fr); gap:7px; margin-bottom:17px; }
     .chain { border:1px solid var(--line); border-radius:11px; min-height:55px; padding:7px 3px; display:flex; flex-direction:column; justify-content:center; align-items:center; transition:border-color .12s,background .12s; }
     .chain[aria-pressed="true"] { border-color:#4c9666; background:#f0f7f0; box-shadow:inset 0 0 0 1px #4c9666; }
     .wordmark { font-weight:850; font-size:17px; line-height:1; letter-spacing:-.8px; } .wordmark[data-brand="rema"] { font-size:12px; color:#0649a4; letter-spacing:-.6px; } .wordmark[data-brand="rema"] small { font-size:14px; display:block; line-height:1; } .wordmark[data-brand="kiwi"] { color:#298800; font-style:italic; font-size:20px; } .wordmark[data-brand="extra"] { color:#e21232; font-style:italic; } .wordmark[data-brand="meny"] { color:#a11925; } .wordmark[data-brand="spar"] { color:#c41627; font-size:16px; letter-spacing:0; }
@@ -119,7 +119,18 @@
     @keyframes product-rise { from { transform:translateY(100%); } to { transform:translateY(0); } }
     @media(max-width:350px) { .product-summary { grid-template-columns:105px minmax(0,1fr); gap:12px; } .product-photo { width:105px; height:130px; } .product-sheet-header,.product-sheet-body { padding-inline:16px; } .product-sheet-header h2 { font-size:21px; } }
     @media(prefers-reduced-motion:reduce) { * { transition:none!important; animation:none!important; } }
-  </style>
+  /* På nett */
+.wordmark[data-brand="online"] { color:var(--green); font-size:11px; letter-spacing:0; font-weight:800; white-space:nowrap; display:flex; flex-direction:column; align-items:center; gap:3px; }
+.wordmark[data-brand="online"] svg { width:19px; height:19px; }
+.is-online .offer-image img { object-fit:contain; padding:8px; background:#fff; }
+.off-badge { position:absolute; top:7px; left:7px; background:#c8102e; color:#fff; font-size:11px; font-weight:800; padding:3px 6px; border-radius:6px; }
+.before-price { color:var(--muted); font-size:11px; margin-left:4px; }
+.online-cover { display:grid; grid-template-columns:1fr 1fr; grid-template-rows:1fr 1fr; gap:2px; background:#fff; padding:4px; }
+.online-cover img { width:100%; height:100%; object-fit:contain; min-height:0; }
+.buy-button { display:flex; align-items:center; justify-content:center; min-height:48px; margin-top:6px; border-radius:12px; background:var(--green); color:#fff; font-weight:750; font-size:15px; text-decoration:none; }
+.ad-label { color:var(--muted); font-size:11px; margin-top:6px; text-align:center; }
+a.source-link { display:inline; }
+</style>
 </head>
 <body>
 <div class="app">
@@ -152,23 +163,33 @@
 <dialog class="quick-product" id="product-actions" aria-labelledby="quick-title"><div class="quick-card"><header class="quick-header"><img class="quick-photo" id="quick-photo" alt=""><div class="quick-context"><h2 id="quick-title"></h2><p id="quick-price"></p></div><button type="button" class="icon-button" data-close="product-actions" aria-label="Lukk produktvalg"><i data-lucide="x" aria-hidden="true"></i></button></header><div class="quick-options"><button type="button" class="quick-option quick-info" id="quick-info" data-product-info="" autofocus><span class="quick-symbol" aria-hidden="true">i</span><strong>Mer info</strong><small>Pris og detaljer</small></button><button type="button" class="quick-option quick-add" id="quick-add" data-quick-save="" aria-pressed="false"></button></div></div></dialog>
 <dialog class="product-sheet" id="product-sheet" aria-labelledby="product-title"><div class="product-sheet-shell"><div class="sheet-grip" aria-hidden="true"></div><header class="product-sheet-header"><div><p id="product-chain"></p><h2 id="product-title"></h2></div><button type="button" class="icon-button" data-close="product-sheet" aria-label="Lukk produktinformasjon" autofocus><i data-lucide="x" aria-hidden="true"></i></button></header><div class="product-sheet-body" id="product-body"></div><footer class="product-sheet-footer"><button type="button" class="primary" id="product-save" data-product-save="" aria-pressed="false"></button></footer></div></dialog>
 <script src="data.js"></script>
+<script src="online.js"></script>
 <script>
 (()=>{
   const data=window.MATKUPP_DATA;
+  /* "På nett": online-shop offers (from Datohylla's catalog, scripts/export-online.mts) shown as
+     one more store next to the chains. Their links open the shop; affiliate links are labelled. */
+  const online=window.MATJAKTA_ONLINE;
+  if(online?.items?.length){
+    data.sources.push({id:'online',name:'På nett',label:'På nett',online:true,region:'Nettbutikker med levering',pages:0});
+    for(const i of online.items){const shop=online.shops[i.shop]||{name:i.shop,shipping:''};data.offers.push({...i,chain:'online',online:true,shopName:shop.name,shipping:shop.shipping,amount:'kr'});}
+  }
+  const isOnline=offer=>offer.chain==='online';
+  const buyLink=(o,cls,text)=>`<a class="${cls}" href="${esc(o.url)}" target="_blank" rel="noopener${o.affiliate?' sponsored':''}">${text||`Kjøp hos ${esc(o.shopName)}`} ↗</a>`;
   const $=selector=>document.querySelector(selector);
   const esc=value=>String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const byId=id=>data.offers.find(o=>o.id===id);
   const source=id=>data.sources.find(s=>s.id===id);
   let stored={};try{stored=JSON.parse(localStorage.getItem('matkupp-app-v2')||'{}')||{};}catch{}
   const state={note:typeof stored.note==='string'?stored.note.slice(0,200):'',view:['deals','flyers','list'].includes(stored.view)?stored.view:'deals',category:'dinner',chain:'all',query:'',saved:Array.isArray(stored.saved)?stored.saved.filter(id=>byId(id)):[],preferred:Array.isArray(stored.preferred)?stored.preferred.filter(id=>source(id)):data.sources.map(s=>s.id),reader:null,page:1,zoom:false};
-  const titles={dinner:'Middag på tilbud',basics:'Fyll opp kjøleskapet',produce:'Frukt & grønt',all:'Utvalgte fra avisene'};
+  const titles={dinner:'Middag på tilbud',basics:'Fyll opp kjøleskapet',produce:'Frukt & grønt',all:'Utvalgte tilbud'};
   const money=value=>value.toLocaleString('nb-NO',{minimumFractionDigits:2,maximumFractionDigits:2});
   const priceHTML=value=>{const [whole,decimal]=money(value).split(',');return `${whole}<sup>${decimal}</sup>`;};
   const hasPrice=offer=>typeof offer.price==='number'&&Number.isFinite(offer.price);
   const offerPriceHTML=offer=>hasPrice(offer)?priceHTML(offer.price):esc(offer.offerLabel);
   const offerPriceText=offer=>hasPrice(offer)?`${money(offer.price)} ${offer.amount}`:offer.offerLabel;
   const fold=value=>value.toLocaleLowerCase('nb-NO').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replaceAll('ø','o').replaceAll('æ','ae');
-  const wordmark=s=>`<span class="wordmark" data-brand="${s.id}">${s.id==='rema'?'REMA<small>1000</small>':esc(s.label)}</span>`;
+  const wordmark=s=>`<span class="wordmark" data-brand="${s.id}">${s.id==='rema'?'REMA<small>1000</small>':s.online?'<i data-lucide="truck" aria-hidden="true"></i>På nett':esc(s.label)}</span>`;
   const icons=()=>window.lucide?.createIcons();
   function persist(){try{localStorage.setItem('matkupp-app-v2',JSON.stringify({view:state.view,saved:state.saved,preferred:state.preferred,note:state.note}));}catch{}}
   /* Sharing. The list travels inside the link (after #, which browsers never send to a server):
@@ -192,7 +213,7 @@
     let sum=0,priced=0,unpriced=0;
     for(const s of data.sources){const items=state.saved.map(byId).filter(o=>o&&o.chain===s.id);if(!items.length)continue;
       lines.push('',s.ends?`${s.name} (til ${shortDate(s.ends)})`:s.name);
-      for(const o of items){lines.push(`☐ ${o.name}${offerPriceText(o)?` – ${offerPriceText(o)}`:''}`);if(hasPrice(o)){sum+=o.price;priced++;}else unpriced++;}}
+      for(const o of items){lines.push(`☐ ${o.name}${offerPriceText(o)?` – ${offerPriceText(o)}`:''}${isOnline(o)?` (${o.shopName})`:''}`);if(hasPrice(o)){sum+=o.price;priced++;}else unpriced++;}}
     if(priced)lines.push('',`Sum ca. ${money(sum)} kr${unpriced?` + ${unpriced} uten fast pris`:''}`);
     const link=shareLink();if(link)lines.push('',`Åpne lista i Matjakta: ${link}`);
     return lines.join('\n');
@@ -210,7 +231,7 @@
     sharedIncoming={ids:items.map(o=>o.id),note};
     const groups=data.sources.map(s=>({s,items:items.filter(o=>o.chain===s.id)})).filter(g=>g.items.length);
     $('#shared-body').innerHTML=(note?`<p class="shared-note">📝 ${esc(note)}</p>`:'')
-      +groups.map(g=>`<section class="shared-group"><h3>${esc(g.s.name)}</h3>${g.items.map(o=>`<div class="shared-row"><img src="${o.image}" alt=""><div><strong>${esc(o.name)}</strong><small>${esc(o.pack)} · ${esc(offerPriceText(o)||'')}</small></div></div>`).join('')}</section>`).join('')
+      +groups.map(g=>`<section class="shared-group"><h3>${esc(g.s.name)}</h3>${g.items.map(o=>`<div class="shared-row"><img src="${o.image}" alt=""><div><strong>${esc(o.name)}</strong><small>${esc([isOnline(o)?o.shopName:'',o.pack,offerPriceText(o)].filter(Boolean).join(' · '))}</small></div></div>`).join('')}</section>`).join('')
       +(missing?`<p class="shared-missing">${missing} ${missing===1?'vare er':'varer er'} ikke lenger på tilbud.</p>`:'')
       +(!items.length&&!note?'<p class="empty">Tilbudene i denne lista er utløpt.</p>':'');
     $('#save-shared').hidden=!items.length&&!note;
@@ -233,22 +254,31 @@
     for(let row=0;queues.some(queue=>row<queue.length);row++)for(const queue of queues)if(queue[row])mixed.push(queue[row]);
     return mixed;
   }
+  const addButton=o=>{const saved=state.saved.includes(o.id);return `<button type="button" class="add" data-save="${o.id}" aria-pressed="${saved}" aria-label="${saved?'Fjern':'Legg til'} ${esc(o.name)} ${saved?'fra':'i'} handlelisten"><i data-lucide="${saved?'check':'plus'}" aria-hidden="true"></i></button>`;};
+  const beforeHTML=o=>o.before?`<s class="before-price">${money(o.before)}</s>`:'';
+  function onlineCard(o){
+    return `<article class="offer is-online"><button type="button" class="offer-image" data-product-info="${o.id}" aria-label="Mer om ${esc(o.name)}"><img src="${o.image}" alt="${esc(o.name)}" loading="lazy">${o.before?`<span class="off-badge">−${Math.round((1-o.price/o.before)*100)} %</span>`:''}</button><div class="offer-body"><p class="offer-chain">På nett · ${esc(o.shopName)}</p><h3>${esc(o.name)}</h3><p class="pack">${esc([o.brand,o.pack].filter(Boolean).join(' · '))}</p><div class="price-row"><div><div class="price">${priceHTML(o.price)}</div><div class="price-basis">kr ${beforeHTML(o)}</div></div>${addButton(o)}</div><div class="validity"><span>${o.affiliate?'Annonse':'Nettbutikk'}</span>${buyLink(o,'source-link','Kjøp')}</div></div></article>`;
+  }
   function renderOffers(){
     $('#preferred-count').textContent=`${state.preferred.length} ${state.preferred.length===1?'butikk':'butikker'} valgt`;
-    const offers=results();$('#deals-title').textContent=state.query.trim()?`Søk: ${state.query.trim()}`:titles[state.category];$('#deal-count').textContent=`${offers.length} tilbud`;
+    const offers=results();$('#deals-title').textContent=state.query.trim()?`Søk: ${state.query.trim()}`:state.chain==='online'?'På nett':titles[state.category];$('#deal-count').textContent=`${offers.length} tilbud`;
     $('.clear').hidden=!state.query;document.querySelectorAll('[data-category]').forEach(button=>button.setAttribute('aria-pressed',String(!state.query.trim()&&button.dataset.category===state.category)));
     $('#chains').innerHTML=data.sources.filter(s=>state.preferred.includes(s.id)).map(s=>`<button type="button" class="chain" data-chain="${s.id}" aria-pressed="${state.chain===s.id}" aria-label="${state.chain===s.id?'Vis alle butikker':'Vis tilbud fra '+esc(s.name)}">${wordmark(s)}</button>`).join('');
-    $('#offers').innerHTML=offers.map(o=>`<article class="offer"><button type="button" class="offer-image" data-open="${o.chain}" data-page="${o.page}" aria-label="Se ${esc(o.name)} i originalavisen"><img src="${o.image}" alt="Utsnitt fra ${esc(source(o.chain).name)} sin kundeavis" loading="lazy"></button><div class="offer-body"><p class="offer-chain">${esc(source(o.chain).name)}</p><h3>${esc(o.name)}</h3><p class="pack">${esc([o.brand,o.pack].filter(Boolean).join(' · '))}</p><div class="price-row"><div><div class="price ${hasPrice(o)?'':'is-label'}">${offerPriceHTML(o)}</div><div class="price-basis">${esc(o.amount)}</div>${o.member?'<span class="member-price">Medlemspris</span>':''}</div><button type="button" class="add" data-save="${o.id}" aria-pressed="${state.saved.includes(o.id)}" aria-label="${state.saved.includes(o.id)?'Fjern':'Legg til'} ${esc(o.name)} ${state.saved.includes(o.id)?'fra':'i'} handlelisten"><i data-lucide="${state.saved.includes(o.id)?'check':'plus'}" aria-hidden="true"></i></button></div>${o.unitPrice?`<p class="unit">${esc(o.unitPrice)}</p>`:''}<div class="validity"><span>${o.ends==='Uke 50'?'Uke 50':'Til '+esc(o.ends)}</span><button type="button" class="source-link" data-open="${o.chain}" data-page="${o.page}">Se i avis</button></div></div></article>`).join('')||'<p class="empty">Ingen tilbud i dette utvalget. Prøv en annen kategori eller butikk.<br><button type="button" class="text-button" data-action="preferences">Velg butikker</button></p>';
+    $('#offers').innerHTML=offers.map(o=>isOnline(o)?onlineCard(o):`<article class="offer"><button type="button" class="offer-image" data-open="${o.chain}" data-page="${o.page}" aria-label="Se ${esc(o.name)} i originalavisen"><img src="${o.image}" alt="Utsnitt fra ${esc(source(o.chain).name)} sin kundeavis" loading="lazy"></button><div class="offer-body"><p class="offer-chain">${esc(source(o.chain).name)}</p><h3>${esc(o.name)}</h3><p class="pack">${esc([o.brand,o.pack].filter(Boolean).join(' · '))}</p><div class="price-row"><div><div class="price ${hasPrice(o)?'':'is-label'}">${offerPriceHTML(o)}</div><div class="price-basis">${esc(o.amount)}</div>${o.member?'<span class="member-price">Medlemspris</span>':''}</div><button type="button" class="add" data-save="${o.id}" aria-pressed="${state.saved.includes(o.id)}" aria-label="${state.saved.includes(o.id)?'Fjern':'Legg til'} ${esc(o.name)} ${state.saved.includes(o.id)?'fra':'i'} handlelisten"><i data-lucide="${state.saved.includes(o.id)?'check':'plus'}" aria-hidden="true"></i></button></div>${o.unitPrice?`<p class="unit">${esc(o.unitPrice)}</p>`:''}<div class="validity"><span>${o.ends==='Uke 50'?'Uke 50':'Til '+esc(o.ends)}</span><button type="button" class="source-link" data-open="${o.chain}" data-page="${o.page}">Se i avis</button></div></div></article>`).join('')||'<p class="empty">Ingen tilbud i dette utvalget. Prøv en annen kategori eller butikk.<br><button type="button" class="text-button" data-action="preferences">Velg butikker</button></p>';
     icons();
   }
   function renderFlyers(){
-    const publications=data.sources.filter(s=>state.preferred.includes(s.id));$('#publication-count').textContent=`${publications.length} originale aviser`;
-    $('#publications').innerHTML=publications.map(s=>`<button type="button" class="publication" data-open="${s.id}" data-page="1" aria-label="Les ${esc(s.name)} sin kundeavis, ${s.pages} sider"><div class="pub-cover"><img src="${s.cover}" alt="Forsiden til ${esc(s.name)} sin ekte kundeavis, uke 50" loading="lazy"></div><div class="pub-label"><span>${esc(s.name)}</span><i data-lucide="chevron-right" aria-hidden="true"></i></div><p class="pub-dates">${esc(s.dates)} · ${s.pages} sider</p><p class="pub-region">${esc(s.region)}</p></button>`).join('')||'<p class="empty">Ingen butikker valgt. Bruk Mine butikker for å vise avisene.</p>';icons();
+    const publications=data.sources.filter(s=>state.preferred.includes(s.id));const papers=publications.filter(s=>!s.online).length;$('#publication-count').textContent=`${papers} originale ${papers===1?'avis':'aviser'}`;
+    $('#publications').innerHTML=publications.map(s=>s.online?onlineShelf(s):`<button type="button" class="publication" data-open="${s.id}" data-page="1" aria-label="Les ${esc(s.name)} sin kundeavis, ${s.pages} sider"><div class="pub-cover"><img src="${s.cover}" alt="Forsiden til ${esc(s.name)} sin ekte kundeavis, uke 50" loading="lazy"></div><div class="pub-label"><span>${esc(s.name)}</span><i data-lucide="chevron-right" aria-hidden="true"></i></div><p class="pub-dates">${esc(s.dates)} · ${s.pages} sider</p><p class="pub-region">${esc(s.region)}</p></button>`).join('')||'<p class="empty">Ingen butikker valgt. Bruk Mine butikker for å vise avisene.</p>';icons();
+  }
+  function onlineShelf(s){
+    const items=data.offers.filter(isOnline),shops=new Set(items.map(o=>o.shop)).size;
+    return `<button type="button" class="publication" data-action="online-shelf" aria-label="Se ${items.length} tilbud fra nettbutikker"><div class="pub-cover online-cover">${[...new Map(items.map(o=>[o.shop,o])).values()].slice(0,4).map(o=>`<img src="${o.image}" alt="" loading="lazy">`).join('')}</div><div class="pub-label"><span>På nett</span><i data-lucide="chevron-right" aria-hidden="true"></i></div><p class="pub-dates">${items.length} tilbud · ${shops} nettbutikker</p><p class="pub-region">Levering hjem eller til hentested</p></button>`;
   }
   let noteOpen=false;
   function renderList(){
     for(const el of [$('#nav-count'),$('#reader-nav-count')]){el.hidden=!state.saved.length;el.textContent=state.saved.length;}$('#list-count').textContent=`${state.saved.length} varer`;$('[data-action="share"]').disabled=!state.saved.length&&!state.note.trim();$('#clear-list').disabled=!state.saved.length;if(state.note||noteOpen){$('#list-note').hidden=false;$('#note-toggle').hidden=true;if(document.activeElement!==$('#note-text'))$('#note-text').value=state.note;}else{$('#list-note').hidden=true;$('#note-toggle').hidden=false;}
-    $('#shopping-list').innerHTML=data.sources.map(s=>{const offers=state.saved.map(byId).filter(o=>o.chain===s.id);if(!offers.length)return '';return `<section class="list-group"><h2>${esc(s.name)}</h2>${offers.map(o=>`<div class="list-row"><img src="${o.image}" alt=""><div class="list-info"><strong>${esc(o.name)}</strong><p class="subtle">${esc(o.pack)} · ${esc(offerPriceText(o))}${o.member?' · Medlemspris':''}</p><button type="button" class="source-link" data-open="${s.id}" data-page="${o.page}">Se tilbud og vilkår i avisen</button></div><button type="button" class="remove" data-save="${o.id}" aria-label="Fjern ${esc(o.name)}"><i data-lucide="x" aria-hidden="true"></i></button></div>`).join('')}</section>`;}).join('')||'<p class="empty">Fant du noe som frister?<br>Trykk + på et tilbud for å lagre det her.</p>';icons();
+    $('#shopping-list').innerHTML=data.sources.map(s=>{const offers=state.saved.map(byId).filter(o=>o.chain===s.id);if(!offers.length)return '';return `<section class="list-group"><h2>${esc(s.name)}</h2>${offers.map(o=>`<div class="list-row"><img src="${o.image}" alt=""><div class="list-info"><strong>${esc(o.name)}</strong><p class="subtle">${esc([isOnline(o)?o.shopName:'',o.pack,offerPriceText(o)].filter(Boolean).join(' · '))}${o.member?' · Medlemspris':''}</p>${isOnline(o)?buyLink(o,'source-link'):`<button type="button" class="source-link" data-open="${s.id}" data-page="${o.page}">Se tilbud og vilkår i avisen</button>`}</div><button type="button" class="remove" data-save="${o.id}" aria-label="Fjern ${esc(o.name)}"><i data-lucide="x" aria-hidden="true"></i></button></div>`).join('')}</section>`;}).join('')||'<p class="empty">Fant du noe som frister?<br>Trykk + på et tilbud for å lagre det her.</p>';icons();
   }
   function renderView(){for(const name of ['deals','flyers','list']){$('#'+name+'-panel').hidden=state.view!==name;const button=$(`[data-view="${name}"]`);if(state.view===name)button.setAttribute('aria-current','page');else button.removeAttribute('aria-current');}renderOffers();renderFlyers();renderList();}
   function flyerProduct(offer){
@@ -291,11 +321,19 @@
       .map(other=>({offer:other,score:words.reduce((sum,word)=>sum+(fold(other.name).includes(word)?4:0),0)+(other.brand&&other.brand===offer.brand?2:0)+(other.chain===offer.chain?1:0)}))
       .sort((a,b)=>b.score-a.score).slice(0,6).map(item=>item.offer);
   }
+  const relatedHTML=related=>related.length?`<h3 class="related-heading">Relaterte produkter</h3><div class="related-products" aria-label="Relaterte produkter">${related.map(other=>`<button type="button" class="related-product" data-product-info="${other.id}" aria-label="Se ${esc(other.name)} fra ${esc(source(other.chain).name)}"><img src="${other.image}" alt="${esc(other.name)}" loading="lazy"><small>${esc(source(other.chain).name)}</small><strong>${esc(other.name)}</strong><span>${esc(offerPriceText(other))}</span></button>`).join('')}</div>`:'';
+  function showOnlineProduct(offer){
+    const longDate=iso=>new Date(iso+'T12:00:00').toLocaleDateString('nb-NO',{day:'numeric',month:'long',year:'numeric'});
+    $('#product-chain').textContent=`På nett · ${offer.shopName}`;$('#product-title').textContent=offer.name;
+    $('#product-body').innerHTML=`<div class="product-summary"><img class="product-photo" src="${offer.image}" alt="${esc(offer.name)}"><div><p class="product-pack">${esc([offer.brand,offer.pack].filter(Boolean).join(' · '))}</p><p class="product-price">${priceHTML(offer.price)}<small>kr</small></p>${offer.before?`<p class="product-unit">Før ${money(offer.before)} kr · spar ${Math.round((1-offer.price/offer.before)*100)} %</p>`:''}</div></div><dl class="product-facts"><dt>Nettbutikk</dt><dd>${esc(offer.shopName)}</dd>${offer.shipping?`<dt>Frakt</dt><dd>${esc(offer.shipping)}</dd>`:''}${offer.bestBefore?`<dt>Best før</dt><dd>${longDate(offer.bestBefore)}</dd>`:''}</dl><p class="product-note">Pris fra nettbutikken${online?.retrieved?`, sjekket ${shortDate(online.retrieved)}`:''}. Pris, lager og frakt kan ha endret seg.</p>${buyLink(offer,'buy-button')}${offer.affiliate?'<p class="ad-label">Annonselenke: Matjakta kan få provisjon når du handler.</p>':''}${relatedHTML(relatedOffers(offer))}`;
+  }
   function showProduct(id){
-    const offer=byId(id);if(!offer)return;closeQuickActions();const publication=source(offer.chain);const related=relatedOffers(offer);
+    const offer=byId(id);if(!offer)return;closeQuickActions();
+    if(isOnline(offer))showOnlineProduct(offer);else{const publication=source(offer.chain);const related=relatedOffers(offer);
     $('#product-chain').textContent=`${publication.name} · Side ${offer.page} i kundeavisen`;
     $('#product-title').textContent=offer.name;
-    $('#product-body').innerHTML=`<div class="product-summary"><img class="product-photo" src="${offer.image}" alt="${esc(offer.name)}, utsnitt fra kundeavisen"><div><p class="product-pack">${esc([offer.brand,offer.pack].filter(Boolean).join(' · '))}</p><p class="product-price ${hasPrice(offer)?'':'is-label'}">${offerPriceHTML(offer)}<small>${esc(offer.amount)}</small></p>${offer.member?'<p class="member-price">Medlemspris</p>':''}${offer.unitPrice?`<p class="product-unit">${esc(offer.unitPrice)}</p>`:''}</div></div><dl class="product-facts"><dt>Gyldighet</dt><dd>${offer.ends==='Uke 50'?'Uke 50, 2026':`Til og med ${esc(offer.ends)} 2026`}</dd><dt>Utgave</dt><dd>${esc(publication.region)}</dd></dl><p class="product-note">${esc(offer.note||'Pris og vilkår fra butikkens kundeavis.')}</p><button type="button" class="product-source" data-product-source="${offer.id}">Se i ${esc(publication.name)} sin avis · side ${offer.page}</button>${related.length?`<h3 class="related-heading">Relaterte produkter</h3><div class="related-products" aria-label="Relaterte produkter">${related.map(other=>`<button type="button" class="related-product" data-product-info="${other.id}" aria-label="Se ${esc(other.name)} fra ${esc(source(other.chain).name)}"><img src="${other.image}" alt="${esc(other.name)}" loading="lazy"><small>${esc(source(other.chain).name)}</small><strong>${esc(other.name)}</strong><span>${esc(offerPriceText(other))}</span></button>`).join('')}</div>`:''}`;
+    $('#product-body').innerHTML=`<div class="product-summary"><img class="product-photo" src="${offer.image}" alt="${esc(offer.name)}, utsnitt fra kundeavisen"><div><p class="product-pack">${esc([offer.brand,offer.pack].filter(Boolean).join(' · '))}</p><p class="product-price ${hasPrice(offer)?'':'is-label'}">${offerPriceHTML(offer)}<small>${esc(offer.amount)}</small></p>${offer.member?'<p class="member-price">Medlemspris</p>':''}${offer.unitPrice?`<p class="product-unit">${esc(offer.unitPrice)}</p>`:''}</div></div><dl class="product-facts"><dt>Gyldighet</dt><dd>${offer.ends==='Uke 50'?'Uke 50, 2026':`Til og med ${esc(offer.ends)} 2026`}</dd><dt>Utgave</dt><dd>${esc(publication.region)}</dd></dl><p class="product-note">${esc(offer.note||'Pris og vilkår fra butikkens kundeavis.')}</p><button type="button" class="product-source" data-product-source="${offer.id}">Se i ${esc(publication.name)} sin avis · side ${offer.page}</button>${relatedHTML(related)}`;
+    }
     $('#product-save').dataset.productSave=id;syncProductActions();
     $('#product-body').scrollTop=0;
     if(!$('#product-sheet').open)$('#product-sheet').showModal();
@@ -372,7 +410,7 @@
     if(b.dataset.productInfo){showProduct(b.dataset.productInfo);return;}
     if(b.dataset.productSource){const offer=byId(b.dataset.productSource);if(offer){$('#product-sheet').close();openReader(offer.chain,offer.page);}return;}
     if(b.dataset.open){openReader(b.dataset.open,b.dataset.page);return;}
-    switch(b.dataset.action){case 'share':shareList();break;case 'save-shared':saveShared();break;case 'note':noteOpen=true;renderList();$('#note-text').focus();break;case 'clear-note':state.note='';noteOpen=false;$('#note-text').value='';persist();renderList();break;case 'clear-list':if(state.saved.length&&confirm(`Tømme handlelisten? ${state.saved.length} varer fjernes.`)){state.saved=[];persist();renderView();syncProductActions();notify('Handlelisten er tømt');}break;case 'area':$('#area-dialog').showModal();break;case 'preferences':showPreferences();break;case 'clear':state.query='';$('#search').value='';renderOffers();$('#search').focus();break;case 'zoom-in':zoomBy(.25);break;case 'zoom-out':zoomBy(-.25);break;case 'zoom-reset':zoomBy(1-state.zoom);break;}
+    switch(b.dataset.action){case 'online-shelf':state.chain='online';state.category='all';state.query='';$('#search').value='';setView('deals');window.scrollTo({top:0,behavior:'instant'});break;case 'share':shareList();break;case 'save-shared':saveShared();break;case 'note':noteOpen=true;renderList();$('#note-text').focus();break;case 'clear-note':state.note='';noteOpen=false;$('#note-text').value='';persist();renderList();break;case 'clear-list':if(state.saved.length&&confirm(`Tømme handlelisten? ${state.saved.length} varer fjernes.`)){state.saved=[];persist();renderView();syncProductActions();notify('Handlelisten er tømt');}break;case 'area':$('#area-dialog').showModal();break;case 'preferences':showPreferences();break;case 'clear':state.query='';$('#search').value='';renderOffers();$('#search').focus();break;case 'zoom-in':zoomBy(.25);break;case 'zoom-out':zoomBy(-.25);break;case 'zoom-reset':zoomBy(1-state.zoom);break;}
   });
   /* Android/browser back button: every open dialog and every non-home tab gets one history
      entry, so Back closes the top overlay, then returns to Utvalgte tilbud, and only then leaves. */

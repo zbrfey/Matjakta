@@ -16,6 +16,11 @@ for file in (source/'assets').rglob('*'):
         destination=target/'assets'/file.relative_to(source/'assets')
         destination.parent.mkdir(parents=True,exist_ok=True)
         shutil.copy2(file,destination)
+# "På nett" feed exported from Datohylla (npm run online); optional.
+if (source/'online.js').exists():
+    shutil.copy2(source/'online.js',target/'online.js')
+    if (target/'online').exists():shutil.rmtree(target/'online')
+    shutil.copytree(source/'online',target/'online')
 (target/'pdfs').mkdir(exist_ok=True)
 for publication in data['sources']:
     destination=target/publication['pdf']

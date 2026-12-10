@@ -9,13 +9,17 @@ const {pathToFileURL}=require('node:url');const path=require('node:path');const 
   const allowedOrigin=new URL(baseUrl).origin;
   const manifest=JSON.parse(fs.readFileSync(path.join(__dirname,'sources.json'),'utf8'));
   const selectedOffers=manifest.offers.filter(offer=>!offer.flyerOnly);
+  // "På nett" feed (app/online.js, from Datohylla). Optional: the flyer checks count flyer cards only.
+  const onlineFile=path.join(__dirname,'online.js');
+  const onlineFeed=fs.existsSync(onlineFile)?JSON.parse(fs.readFileSync(onlineFile,'utf8').replace(/^window\.MATJAKTA_ONLINE = /,'').replace(/;\s*$/,'')):null;
+  const onlineSources=onlineFeed?.items?.length?1:0;
   const network=[];page.on('request',request=>{if(/^https?:/.test(request.url())&&new URL(request.url()).origin!==allowedOrigin)network.push(request.url());});
   await page.goto(baseUrl);
-  assert.equal(await page.locator('.offer').count(),selectedOffers.filter(offer=>offer.category==='dinner').length);
+  assert.equal(await page.locator('.offer:not(.is-online)').count(),selectedOffers.filter(offer=>offer.category==='dinner').length);
   assert.ok(manifest.offers.length>=100,'Expanded selection must contain at least 100 products.');
   const firstChains=await page.locator('.offer-chain').allTextContents();
   assert.equal(new Set(firstChains.slice(0,5)).size,5,'First five dinner offers should represent all five chains.');
-  assert.equal(await page.locator('.chain').count(),5);
+  assert.equal(await page.locator('.chain').count(),5+onlineSources);
   await page.locator('#search').fill('laksefilet');
   assert.ok(await page.locator('.offer').count()>=1);
   const salmonCard=page.locator('.offer').filter({has:page.locator('[data-save="salmon"]')});
@@ -43,7 +47,7 @@ const {pathToFileURL}=require('node:url');const path=require('node:path');const 
   await page.keyboard.press('Escape');
   await page.locator('[data-save="salmon"]').click();
   await page.locator('[data-view="list"]').click();assert.match(await page.locator('#shopping-list').innerText(),/Laksefilet/);
-  await page.locator('[data-view="flyers"]').click();assert.equal(await page.locator('.publication').count(),5);
+  await page.locator('[data-view="flyers"]').click();assert.equal(await page.locator('.publication').count(),5+onlineSources);
   await page.locator('[data-open="rema"]').filter({has:page.locator('.pub-cover')}).click();
   
   assert.equal(await page.locator('.reader-sheet').count(),27);
@@ -53,17 +57,37 @@ const {pathToFileURL}=require('node:url');const path=require('node:path');const 
   await page.locator('[data-action="preferences"]:visible').first().click();
   await page.locator('[data-preferred="extra"]').uncheck();
   await page.locator('[data-close="preferences-dialog"]').last().click();
-  assert.equal(await page.locator('.publication').count(),4);
-  await page.reload();assert.equal(await page.locator('.publication').count(),4);assert.equal(await page.locator('#nav-count').textContent(),'1');
+  assert.equal(await page.locator('.publication').count(),4+onlineSources);
+  await page.reload();assert.equal(await page.locator('.publication').count(),4+onlineSources);assert.equal(await page.locator('#nav-count').textContent(),'1');
   await page.locator('[data-action="preferences"]:visible').first().click();await page.locator('[data-preferred="extra"]').check();await page.locator('[data-close="preferences-dialog"]').last().click();
   await page.locator('[data-view="deals"]').click();
   await page.locator('[data-category="all"]').click();
-  assert.equal(await page.locator('.offer').count(),selectedOffers.length);
+  assert.equal(await page.locator('.offer:not(.is-online)').count(),selectedOffers.length);
   for(const chain of manifest.sources){
     await page.locator(`[data-chain="${chain.id}"]`).click();
     assert.equal(await page.locator('.offer').count(),selectedOffers.filter(offer=>offer.chain===chain.id).length);
     assert.ok(await page.locator('.offer').count()>=16,'Each chain has a substantial selection');
     await page.locator(`[data-chain="${chain.id}"]`).click();
+  }
+  if(onlineFeed){
+    await page.locator('[data-chain="online"]').click();
+    assert.equal(await page.locator('.offer').count(),onlineFeed.items.length,'På nett shows every online offer');
+    assert.equal(await page.locator('.offer.is-online').count(),onlineFeed.items.length);
+    for(const item of onlineFeed.items){assert.equal(fs.existsSync(path.join(__dirname,item.image)),true,item.id+' image');assert.match(item.url,/^https:\/\//,item.id+' link');assert.ok(item.price>0,item.id+' price');}
+    assert.equal(new Set(onlineFeed.items.map(item=>item.id)).size,onlineFeed.items.length,'online ids are unique');
+    const ad=onlineFeed.items.find(item=>item.affiliate);
+    if(ad){
+      await page.locator(`.offer-image[data-product-info="${ad.id}"]`).click();
+      assert.equal(await page.locator('#product-body a.buy-button').getAttribute('href'),ad.url);
+      assert.match(await page.locator('#product-body a.buy-button').getAttribute('rel'),/sponsored/);
+      await assert.doesNotReject(page.locator('#product-body .ad-label').waitFor());
+      await page.locator('#product-save').click();await page.keyboard.press('Escape');
+      await page.locator('[data-view="list"]').click();
+      assert.equal(await page.locator(`#shopping-list a[href="${ad.url}"]`).count(),1,'online item links to the shop from the list');
+      await page.locator(`#shopping-list [data-save="${ad.id}"]`).click();
+      await page.locator('[data-view="deals"]').click();
+    }
+    await page.locator('[data-chain="online"]').click();
   }
   for(const offer of manifest.offers){assert.equal(fs.existsSync(path.join(__dirname,offer.image)),true,offer.id+' crop');assert.ok(offer.price===null?Boolean(offer.offerLabel):offer.price>0&&Number.isFinite(offer.price),offer.id+' price or offer terms');assert.ok(offer.page>=1&&offer.page<=manifest.sources.find(s=>s.id===offer.chain).pages,offer.id+' source page');}
   let count=0;for(const source of manifest.sources){assert.equal(fs.readFileSync(path.join(__dirname,source.pdf)).subarray(0,4).toString(),'%PDF');if(/^https?:/.test(baseUrl)){const response=await page.request.head(new URL(source.pdf,baseUrl).href);assert.equal(response.status(),200,source.id+' hosted PDF');assert.match(response.headers()['content-type'],/application\/pdf/);}for(let n=1;n<=source.pages;n++){assert.equal(fs.existsSync(path.join(__dirname,`assets/${source.id}/${String(n).padStart(2,'0')}.jpg`)),true);count++;}}

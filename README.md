@@ -50,3 +50,12 @@ Two settings at the top of the sharing code in `app/index.html` to fill in later
   current web address, and the Android app (which runs from local files) shares text only.
 - `PLAY_URL` – the Google Play listing; when set, recipients without the app see a
   "Hent Matjakta-appen" banner.
+
+## På nett (online shops)
+
+"På nett" is shown as one more store next to the chains. Its offers come from Datohylla's
+catalog: `npm run online` (needs `../Datovarer/web`, or set `DATOHYLLA_WEB`) writes
+`app/online.js` and `app/online/*.webp`, then `npm run build` copies them to `dist/`.
+Affiliate offers come first (links made by Datohylla's own `affiliateForOffer`), then the
+biggest discounts; at most a fifth of the feed per shop, and never products without an image.
+Affiliate links are marked "Annonse" and open with `rel="sponsored"`.
