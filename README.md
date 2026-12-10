@@ -59,3 +59,9 @@ catalog: `npm run online` (needs `../Datovarer/web`, or set `DATOHYLLA_WEB`) wri
 Affiliate offers come first (links made by Datohylla's own `affiliateForOffer`), then the
 biggest discounts; at most a fifth of the feed per shop, and never products without an image.
 Affiliate links are marked "Annonse" and open with `rel="sponsored"`.
+
+The shops publish no flyers of their own (only Natur has a Christmas PDF), so `npm run online`
+also renders **Nettavisa** with `scripts/render-online-avis.cjs`: a cover with the best deal
+from four shops, one page per shop with at least 4 offers (partners first, 12 per page) and
+"Flere nettbutikker" pages for the rest. Pages are JPEGs in `app/online/pages/`, and each placed
+offer gets `page` + `bounds`, so it opens in the normal reader with tappable products.

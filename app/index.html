@@ -171,7 +171,9 @@ a.source-link { display:inline; }
      one more store next to the chains. Their links open the shop; affiliate links are labelled. */
   const online=window.MATJAKTA_ONLINE;
   if(online?.items?.length){
-    data.sources.push({id:'online',name:'På nett',label:'På nett',online:true,region:'Nettbutikker med levering',pages:0});
+    const avis=online.avis,updated=online.retrieved?new Date(online.retrieved+'T12:00:00').toLocaleDateString('nb-NO',{day:'numeric',month:'short'}):'';
+    data.sources.push({id:'online',name:'På nett',label:'På nett',online:true,region:'Nettbutikker med levering',dates:updated?`Oppdatert ${updated}`:'Nettbutikker',
+      pages:avis?.pages||0,pageDimensions:avis?Array.from({length:avis.pages},()=>avis.size):[],pagePath:avis?.path,cover:avis?avis.path+'01.jpg':'',paperName:avis?.title||'Nettavisa'});
     for(const i of online.items){const shop=online.shops[i.shop]||{name:i.shop,shipping:''};data.offers.push({...i,chain:'online',online:true,shopName:shop.name,shipping:shop.shipping,amount:'kr'});}
   }
   const isOnline=offer=>offer.chain==='online';
@@ -268,8 +270,8 @@ a.source-link { display:inline; }
     icons();
   }
   function renderFlyers(){
-    const publications=data.sources.filter(s=>state.preferred.includes(s.id));const papers=publications.filter(s=>!s.online).length;$('#publication-count').textContent=`${papers} originale ${papers===1?'avis':'aviser'}`;
-    $('#publications').innerHTML=publications.map(s=>s.online?onlineShelf(s):`<button type="button" class="publication" data-open="${s.id}" data-page="1" aria-label="Les ${esc(s.name)} sin kundeavis, ${s.pages} sider"><div class="pub-cover"><img src="${s.cover}" alt="Forsiden til ${esc(s.name)} sin ekte kundeavis, uke 50" loading="lazy"></div><div class="pub-label"><span>${esc(s.name)}</span><i data-lucide="chevron-right" aria-hidden="true"></i></div><p class="pub-dates">${esc(s.dates)} · ${s.pages} sider</p><p class="pub-region">${esc(s.region)}</p></button>`).join('')||'<p class="empty">Ingen butikker valgt. Bruk Mine butikker for å vise avisene.</p>';icons();
+    const publications=data.sources.filter(s=>state.preferred.includes(s.id));const papers=publications.filter(s=>!s.online).length;$('#publication-count').textContent=`${papers} originale ${papers===1?'avis':'aviser'}${publications.some(s=>s.online&&s.pages)?' + Nettavisa':''}`;
+    $('#publications').innerHTML=publications.map(s=>s.online&&!s.pages?onlineShelf(s):`<button type="button" class="publication" data-open="${s.id}" data-page="1" aria-label="Les ${esc(s.name)} sin kundeavis, ${s.pages} sider"><div class="pub-cover"><img src="${s.cover}" alt="${s.online?'Forsiden til Nettavisa med tilbud fra nettbutikker':`Forsiden til ${esc(s.name)} sin ekte kundeavis, uke 50`}" loading="lazy"></div><div class="pub-label"><span>${esc(s.name)}</span><i data-lucide="chevron-right" aria-hidden="true"></i></div><p class="pub-dates">${esc(s.dates)} · ${s.pages} sider</p><p class="pub-region">${esc(s.region)}</p></button>`).join('')||'<p class="empty">Ingen butikker valgt. Bruk Mine butikker for å vise avisene.</p>';icons();
   }
   function onlineShelf(s){
     const items=data.offers.filter(isOnline),shops=new Set(items.map(o=>o.shop)).size;
@@ -293,7 +295,7 @@ a.source-link { display:inline; }
     const [l,t,r,b]=offer.bounds,w=r-l,h=b-t,img=origin.parentElement.querySelector('.reader-page');
     if(img){origin.style.backgroundImage=`url("${img.currentSrc||img.src}")`;origin.style.backgroundSize=`${100/w}% ${100/h}%`;origin.style.backgroundPosition=`${w<1?l/(1-w)*100:0}% ${h<1?t/(1-h)*100:0}%`;}
     origin.setAttribute('aria-expanded','true');origin.dataset.active='true';
-    $('#quick-title').textContent=offer.name;$('#quick-price').textContent=`${source(offer.chain).name} · ${offerPriceText(offer)}`;$('#quick-photo').src=offer.image;
+    $('#quick-title').textContent=offer.name;$('#quick-price').textContent=`${isOnline(offer)?offer.shopName:source(offer.chain).name} · ${offerPriceText(offer)}`;$('#quick-photo').src=offer.image;
     $('#quick-info').dataset.productInfo=id;$('#quick-add').dataset.quickSave=id;syncProductActions();
     if(!$('#product-actions').open)$('#product-actions').showModal();
     requestAnimationFrame(()=>{const v=$('#reader-viewport'),vr=v.getBoundingClientRect(),dr=$('#product-actions').getBoundingClientRect(),pr=origin.getBoundingClientRect();
@@ -325,7 +327,7 @@ a.source-link { display:inline; }
   function showOnlineProduct(offer){
     const longDate=iso=>new Date(iso+'T12:00:00').toLocaleDateString('nb-NO',{day:'numeric',month:'long',year:'numeric'});
     $('#product-chain').textContent=`På nett · ${offer.shopName}`;$('#product-title').textContent=offer.name;
-    $('#product-body').innerHTML=`<div class="product-summary"><img class="product-photo" src="${offer.image}" alt="${esc(offer.name)}"><div><p class="product-pack">${esc([offer.brand,offer.pack].filter(Boolean).join(' · '))}</p><p class="product-price">${priceHTML(offer.price)}<small>kr</small></p>${offer.before?`<p class="product-unit">Før ${money(offer.before)} kr · spar ${Math.round((1-offer.price/offer.before)*100)} %</p>`:''}</div></div><dl class="product-facts"><dt>Nettbutikk</dt><dd>${esc(offer.shopName)}</dd>${offer.shipping?`<dt>Frakt</dt><dd>${esc(offer.shipping)}</dd>`:''}${offer.bestBefore?`<dt>Best før</dt><dd>${longDate(offer.bestBefore)}</dd>`:''}</dl><p class="product-note">Pris fra nettbutikken${online?.retrieved?`, sjekket ${shortDate(online.retrieved)}`:''}. Pris, lager og frakt kan ha endret seg.</p>${buyLink(offer,'buy-button')}${offer.affiliate?'<p class="ad-label">Annonselenke: Matjakta kan få provisjon når du handler.</p>':''}${relatedHTML(relatedOffers(offer))}`;
+    $('#product-body').innerHTML=`<div class="product-summary"><img class="product-photo" src="${offer.image}" alt="${esc(offer.name)}"><div><p class="product-pack">${esc([offer.brand,offer.pack].filter(Boolean).join(' · '))}</p><p class="product-price">${priceHTML(offer.price)}<small>kr</small></p>${offer.before?`<p class="product-unit">Før ${money(offer.before)} kr · spar ${Math.round((1-offer.price/offer.before)*100)} %</p>`:''}</div></div><dl class="product-facts"><dt>Nettbutikk</dt><dd>${esc(offer.shopName)}</dd>${offer.shipping?`<dt>Frakt</dt><dd>${esc(offer.shipping)}</dd>`:''}${offer.bestBefore?`<dt>Best før</dt><dd>${longDate(offer.bestBefore)}</dd>`:''}</dl><p class="product-note">Pris fra nettbutikken${online?.retrieved?`, sjekket ${shortDate(online.retrieved)}`:''}. Pris, lager og frakt kan ha endret seg.</p>${buyLink(offer,'buy-button')}${offer.page?`<button type="button" class="product-source" data-product-source="${offer.id}">Se i Nettavisa · side ${offer.page}</button>`:''}${offer.affiliate?'<p class="ad-label">Annonselenke: Matjakta kan få provisjon når du handler.</p>':''}${relatedHTML(relatedOffers(offer))}`;
   }
   function showProduct(id){
     const offer=byId(id);if(!offer)return;closeQuickActions();
@@ -343,9 +345,9 @@ a.source-link { display:inline; }
   function openReader(id,page=1){
     const s=source(id);if(!s)return;state.reader=id;state.page=Math.max(1,Math.min(Number(page)||1,s.pages));state.zoom=1;pinch=null;tap=null;lastTap=null;
     closeQuickActions();
-    $('#reader-title').textContent=s.name;$('#pdf-link').href=s.pdf;$('#pdf-link').hidden=!!window.MatjaktaAndroid;/* the Android app doesn't bundle PDFs */$('#pdf-link').setAttribute('aria-label',`Åpne PDF for ${s.name}`);
+    $('#reader-title').textContent=s.name;$('#pdf-link').href=s.pdf;$('#pdf-link').hidden=!!window.MatjaktaAndroid||!!s.online;/* the Android app doesn't bundle PDFs */$('#pdf-link').setAttribute('aria-label',`Åpne PDF for ${s.name}`);
     $('#reader-pages').style.width='100%';
-    $('#reader-pages').innerHTML=Array.from({length:s.pages},(_,i)=>{const [width,height]=s.pageDimensions[i];const area=offer=>(offer.bounds[2]-offer.bounds[0])*(offer.bounds[3]-offer.bounds[1]);const offers=data.offers.filter(offer=>offer.chain===id&&offer.page===i+1&&offer.bounds).sort((a,b)=>area(b)-area(a));return `<figure class="reader-sheet" data-reader-page="${i+1}"><img class="reader-page" src="assets/${s.id}/${String(i+1).padStart(2,'0')}.jpg" width="${width}" height="${height}" loading="lazy" decoding="async" draggable="false" alt="${esc(s.name)}, original kundeavis uke 50, side ${i+1} av ${s.pages}">${offers.map(flyerProduct).join('')}</figure>`;}).join('');
+    $('#reader-pages').innerHTML=Array.from({length:s.pages},(_,i)=>{const [width,height]=s.pageDimensions[i];const area=offer=>(offer.bounds[2]-offer.bounds[0])*(offer.bounds[3]-offer.bounds[1]);const offers=data.offers.filter(offer=>offer.chain===id&&offer.page===i+1&&offer.bounds).sort((a,b)=>area(b)-area(a));return `<figure class="reader-sheet" data-reader-page="${i+1}"><img class="reader-page" src="${s.pagePath||`assets/${s.id}/`}${String(i+1).padStart(2,'0')}.jpg" width="${width}" height="${height}" loading="lazy" decoding="async" draggable="false" alt="${esc(s.online?s.paperName:s.name)}, ${s.online?'laget av Matjakta':'original kundeavis uke 50'}, side ${i+1} av ${s.pages}">${offers.map(flyerProduct).join('')}</figure>`;}).join('');
     syncProductActions();
     updateZoomControls();
     if(!$('#reader').open)$('#reader').showModal();

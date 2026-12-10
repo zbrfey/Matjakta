@@ -71,11 +71,11 @@ for (const c of candidates) {
 const outDir = join(matjakta, "app", "online");
 if (existsSync(outDir)) rmSync(outDir, { recursive: true });
 mkdirSync(outDir, { recursive: true });
-const shops: Record<string, { name: string; shipping: string }> = {};
+const shops: Record<string, { name: string; shipping: string; focus: string; partner: boolean }> = {};
 const items = picked.map(({ p, o, store, before, url, affiliate, img320 }) => {
   const file = img320.split(/[\\/]/).pop()!;
   copyFileSync(img320, join(outDir, file));
-  shops[o.storeId] = { name: store.name, shipping: store.shipping ?? "" };
+  shops[o.storeId] = { name: store.name, shipping: store.shipping ?? "", focus: store.focus ?? "", partner: !!store.affiliate };
   return {
     // Short, stable id: it travels in shared-list links.
     id: `n-${createHash("sha1").update(p.id).digest("base64url").slice(0, 8)}`,

@@ -6,7 +6,7 @@
     "build": "python build.py",
     "serve": "python -m http.server 4319 --bind 127.0.0.1 --directory dist",
     "test": "node app/check-flyer-products.cjs && node app/check-zoom.cjs && node app/check-app.cjs",
-    "online": "cd ../Datovarer/web && npx tsx ../../Matjakta/scripts/export-online.mts"
+    "online": "cd ../Datovarer/web && npx tsx ../../Matjakta/scripts/export-online.mts && cd ../../Matjakta && node scripts/render-online-avis.cjs"
   },
   "devDependencies": {
     "playwright-core": "^1.62.1"

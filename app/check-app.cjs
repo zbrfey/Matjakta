@@ -88,6 +88,18 @@ const {pathToFileURL}=require('node:url');const path=require('node:path');const 
       await page.locator('[data-view="deals"]').click();
     }
     await page.locator('[data-chain="online"]').click();
+    if(onlineFeed.avis){
+      const placed=onlineFeed.items.filter(item=>item.page);
+      for(let n=1;n<=onlineFeed.avis.pages;n++)assert.equal(fs.existsSync(path.join(__dirname,onlineFeed.avis.path,`${String(n).padStart(2,'0')}.jpg`)),true,'Nettavisa page '+n);
+      for(const item of placed){const [l,t,r,b]=item.bounds;assert.ok(l>=0&&t>=0&&r<=1&&b<=1&&r>l&&b>t,item.id+' bounds');assert.ok(item.page>=1&&item.page<=onlineFeed.avis.pages,item.id+' page');}
+      await page.locator('[data-view="flyers"]').click();
+      await page.locator('.publication[data-open="online"]').click();
+      assert.equal(await page.locator('.reader-sheet').count(),onlineFeed.avis.pages);
+      assert.equal(await page.locator('.flyer-product').count(),placed.length,'every placed online item is tappable');
+      assert.equal(await page.locator('#pdf-link').isHidden(),true,'Nettavisa has no PDF');
+      await page.keyboard.press('Escape');
+      await page.locator('[data-view="deals"]').click();
+    }
   }
   for(const offer of manifest.offers){assert.equal(fs.existsSync(path.join(__dirname,offer.image)),true,offer.id+' crop');assert.ok(offer.price===null?Boolean(offer.offerLabel):offer.price>0&&Number.isFinite(offer.price),offer.id+' price or offer terms');assert.ok(offer.page>=1&&offer.page<=manifest.sources.find(s=>s.id===offer.chain).pages,offer.id+' source page');}
   let count=0;for(const source of manifest.sources){assert.equal(fs.readFileSync(path.join(__dirname,source.pdf)).subarray(0,4).toString(),'%PDF');if(/^https?:/.test(baseUrl)){const response=await page.request.head(new URL(source.pdf,baseUrl).href);assert.equal(response.status(),200,source.id+' hosted PDF');assert.match(response.headers()['content-type'],/application\/pdf/);}for(let n=1;n<=source.pages;n++){assert.equal(fs.existsSync(path.join(__dirname,`assets/${source.id}/${String(n).padStart(2,'0')}.jpg`)),true);count++;}}
