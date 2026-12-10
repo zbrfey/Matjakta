@@ -49,7 +49,7 @@ const {pathToFileURL}=require('node:url');const path=require('node:path');const 
   await page.locator('#reader-viewport').press('+');
   await page.locator('[data-reader-page="8"] img').evaluate(el=>el.decode());
   await page.screenshot({path:path.join(__dirname,'app-reader-zoom.png')});
-  await page.locator('[data-close="reader"]').click();await page.locator('.publication').nth(1).click();
+  await page.keyboard.press('Escape');await page.locator('.publication').nth(1).click();
   assert.equal(await level.textContent(),'100 %','Opening another flyer resets zoom');
   assert.deepEqual(errors,[]);console.log('PASS: 100–400% controls, pan, position retention, reset, keyboard, double click, wheel, mobile pinch, double tap, and one-finger scrolling.');
  }finally{await browser.close();}

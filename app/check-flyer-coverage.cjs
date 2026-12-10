@@ -14,7 +14,7 @@ const fs=require('node:fs'),path=require('node:path'),assert=require('node:asser
   const firstPageNames=await p.locator('[data-reader-page="1"] .flyer-product').evaluateAll(groups=>groups.map(g=>g.getAttribute('aria-label')).join(' '));
   for(const term of [/tynnribbe/i,/klementiner/i,/julebrus/i,/pinnekjøtt/i,/kål/i])assert.match(firstPageNames,term,'All five products in the supplied KIWI example');
   await p.locator('[data-reader-page="1"] .reader-page').evaluate(img=>img.decode());await p.screenshot({path:path.join(__dirname,'coverage-catalog/kiwi-controls-mobile.png')});
-  await p.locator('[data-close="reader"]').click();await p.locator('.publication[data-open="meny"]').click();
+  await p.keyboard.press('Escape');await p.locator('.publication[data-open="meny"]').click();
   assert.equal(await p.locator('[data-reader-page="1"] .flyer-product').count(),5,'All five MENY cover offers get controls');
   await p.locator('[data-reader-page="1"] .reader-page').evaluate(img=>img.decode());await p.screenshot({path:path.join(__dirname,'coverage-catalog/meny-controls-mobile.png')});
   for(const [id,label] of [['coverage-meny-p01-fiskeloins','20 % rabatt'],['coverage-meny-p01-jacobs','3 for 2']]){
@@ -23,7 +23,7 @@ const fs=require('node:fs'),path=require('node:path'),assert=require('node:asser
    await p.locator('#product-save').click();await p.locator('[data-close="product-sheet"]').click();
    await p.locator(`[data-product="${id}"]`).click();assert.equal(await p.locator("#quick-add").getAttribute("aria-pressed"),"true");await p.locator('[data-close="product-actions"]').click();
   }
-  await p.locator('[data-close="reader"]').click();await p.locator('[data-view="list"]').click();
+  await p.keyboard.press('Escape');await p.locator('[data-view="list"]').click();
   assert.equal(await p.locator('.list-row').count(),2);assert.match(await p.locator('#shopping-list').textContent(),/20 % rabatt/);assert.match(await p.locator('#shopping-list').textContent(),/3 for 2/);
   await p.reload();assert.equal(await p.locator('.list-row').count(),2);
   await p.locator('[data-view="deals"]').click();await p.locator('#search').fill('fiskeloins');assert.ok(await p.locator('.offer').count()>=1,'New flyer products are searchable');

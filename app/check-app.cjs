@@ -40,7 +40,7 @@ const {pathToFileURL}=require('node:url');const path=require('node:path');const 
   await page.locator('#reader-viewport').evaluate(el=>el.scrollTop=0);
   await page.waitForFunction(()=>document.querySelector('#reader-position').textContent==='Side 1 av 31');
   assert.equal(fs.readFileSync(path.join(__dirname,'pdfs/kiwi.pdf')).subarray(0,4).toString(),'%PDF');
-  await page.locator('[data-close="reader"]').click();
+  await page.keyboard.press('Escape');
   await page.locator('[data-save="salmon"]').click();
   await page.locator('[data-view="list"]').click();assert.match(await page.locator('#shopping-list').innerText(),/Laksefilet/);
   await page.locator('[data-view="flyers"]').click();assert.equal(await page.locator('.publication').count(),5);
@@ -49,7 +49,7 @@ const {pathToFileURL}=require('node:url');const path=require('node:path');const 
   assert.equal(await page.locator('.reader-sheet').count(),27);
   await page.locator('#reader-viewport').evaluate(el=>el.scrollTop=document.querySelector('[data-reader-page="27"]').offsetTop);
   await page.waitForFunction(()=>document.querySelector('#reader-position').textContent==='Side 27 av 27');
-  await page.locator('[data-close="reader"]').click();
+  await page.keyboard.press('Escape');
   await page.locator('[data-action="preferences"]:visible').first().click();
   await page.locator('[data-preferred="extra"]').uncheck();
   await page.locator('[data-close="preferences-dialog"]').last().click();

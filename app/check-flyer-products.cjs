@@ -19,14 +19,15 @@ const {pathToFileURL}=require('node:url');const path=require('node:path'),fs=req
     }));
     for(const item of geometry){const o=expected.find(o=>o.id===item.id);for(let n=0;n<4;n++)assert.ok(Math.abs(item.bounds[n]-o.bounds[n])<.001);assert.equal(item.text,'');assert.equal(item.background,'rgba(0, 0, 0, 0)');if(item.hit!==item.id)hits.push(item.id+' center hits '+item.hit+' at '+width);}
    }
-   checked+=expected.length;await p.locator('[data-close="reader"]').click();
+   checked+=expected.length;await p.keyboard.press('Escape');
   }
   assert.equal(checked,572);assert.deepEqual(hits,[],'Each product photo center opens its own action panel');
   await p.setViewportSize({width:390,height:844});await p.locator('.publication[data-open="rema"]').click();
   const product=p.locator('[data-product="pizza"]'),dialog=p.locator('#product-actions');
+  // Reading position before the tap: the popup may scroll the product into view, and closing must return here.
+  const reader=p.locator('#reader-viewport');const top=await reader.evaluate(el=>el.scrollTop);
   await product.tap();assert.equal(await dialog.evaluate(el=>el.open),true);assert.equal(await p.locator('#quick-title').textContent(),'Grandiosa Original');
   assert.equal(await p.locator('#quick-add').getAttribute('aria-pressed'),'false');
-  const reader=p.locator('#reader-viewport');const top=await reader.evaluate(el=>el.scrollTop);
   await dialog.evaluate(el=>el.getAnimations().forEach(a=>a.finish()));await p.screenshot({path:path.join(__dirname,'app-product-actions.png')});
   await p.touchscreen.tap(8,170);assert.equal(await dialog.evaluate(el=>el.open),false,'Tap outside dismisses');await p.waitForFunction(t=>Math.abs(document.getElementById('reader-viewport').scrollTop-t)<1,top);
   assert.equal(await p.locator('#nav-count').textContent(),'0','Outside tap does not add anything');
@@ -38,15 +39,21 @@ const {pathToFileURL}=require('node:url');const path=require('node:path'),fs=req
   await product.focus();await p.keyboard.press('Enter');assert.equal(await dialog.evaluate(el=>el.open),true);await p.keyboard.press('Escape');assert.equal(await dialog.evaluate(el=>el.open),false);assert.equal(await p.locator('#reader').evaluate(el=>el.open),true);
   assert.equal(await product.evaluate(el=>el===document.activeElement),true,'Escape restores focus');
   for(let n=0;n<4;n++)await p.locator('#reader-viewport').press('+');await product.click();assert.equal(await dialog.evaluate(el=>el.open),true,'Product taps remain aligned after zoom');await p.keyboard.press('Escape');await p.locator('#reader-viewport').press('0');
-  await p.locator('[data-close="reader"]').click();
+  await p.keyboard.press('Escape');
   for(const width of [320,390,1280]){
    await p.setViewportSize({width,height:844});await p.locator('.publication[data-open="spar"]').click();await p.locator('[data-product="expand-spar-croissanter"]').click();
    const info=await p.locator('#quick-info').boundingBox(),add=await p.locator('#quick-add').boundingBox(),popup=await dialog.boundingBox();
    assert.ok(info.width>=130&&add.width>=130&&info.height>=100&&add.height>=100,'Two generous mobile touch areas');assert.ok(Math.abs(info.width-add.width)<1);assert.ok(info.x+info.width<=add.x+1);
    assert.ok(popup.x>=0&&popup.x+popup.width<=width&&popup.y>=0&&popup.y+popup.height<=844,'Popup stays on-screen');
    if(width===390){await dialog.evaluate(el=>el.getAnimations().forEach(a=>a.finish()));await p.screenshot({path:path.join(__dirname,'app-product-actions-spar.png')});}
-   await p.locator('[data-close="product-actions"]').click();await p.locator('[data-close="reader"]').click();
+   await p.locator('[data-close="product-actions"]').click();await p.keyboard.press('Escape');
   }
+  // The reader shows the app's own tab menu: a tab closes the paper and switches view.
+  await p.locator('.publication[data-open="spar"]').click();assert.equal(await p.locator('.reader-nav [data-reader-view="flyers"]').getAttribute('aria-current'),'page');
+  assert.equal(await p.locator('#reader-nav-count').textContent(),'1','Reader tab menu shows the list badge');
+  await p.locator('.reader-nav [data-reader-view="list"]').click();assert.equal(await p.locator('#reader').evaluate(el=>el.open),false,'Reader tab closes the paper');
+  assert.equal(await p.locator('#list-panel').isVisible(),true,'Reader tab opens Handleliste');assert.equal(await p.locator('.list-row').count(),1);
+  await p.locator('[data-view="flyers"]').click();
   await p.locator('[data-view="list"]').click();assert.equal(await p.locator('.list-row').count(),1);await p.reload();assert.equal(await p.locator('.list-row').count(),1);assert.deepEqual(errors,[]);
   console.log('PASS: 572 clear clickable product areas across all stores and responsive widths; two-sided product popup, outside dismissal, add/remove state, details, focus, zoom alignment and shopping-list persistence.');
  }finally{await browser.close();}
