@@ -3,10 +3,15 @@
   "private": true,
   "description": "Matjakta – grocery flyers, offers and shopping list (web app, to be wrapped for Android).",
   "scripts": {
+    "refresh": "python scripts/refresh-all.py",
+    "core": "python scripts/refresh-core-chains.py",
     "build": "python build.py",
     "serve": "python -m http.server 4319 --bind 127.0.0.1 --directory dist",
     "test": "node app/check-flyer-products.cjs && node app/check-zoom.cjs && node app/check-app.cjs",
     "catalog": "python -I scripts/import-catalog.py",
+    "oda": "python scripts/match-oda.py",
+    "regions": "python scripts/fetch-regions.py",
+    "chains": "python scripts/fetch-extra-chains.py",
     "online": "cd ../Datovarer/web && npx tsx ../../Matjakta/scripts/export-online.mts && cd ../../Matjakta && node scripts/render-online-avis.cjs"
   },
   "devDependencies": {

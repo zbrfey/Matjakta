@@ -1,8 +1,12 @@
 package no.matjakta.app
 
+import android.Manifest
 import android.annotation.SuppressLint
+import android.content.Context
 import android.content.Intent
+import android.content.pm.PackageManager
 import android.graphics.Color
+import android.os.Build
 import android.os.Bundle
 import android.webkit.JavascriptInterface
 import android.webkit.WebChromeClient
@@ -15,11 +19,14 @@ import androidx.activity.ComponentActivity
 import androidx.activity.OnBackPressedCallback
 import androidx.activity.SystemBarStyle
 import androidx.activity.enableEdgeToEdge
+import androidx.activity.result.contract.ActivityResultContracts
+import androidx.core.content.ContextCompat
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
 import androidx.core.view.updatePadding
 import androidx.webkit.WebViewAssetLoader
 import androidx.webkit.WebViewClientCompat
+import com.google.firebase.messaging.FirebaseMessaging
 
 /**
  * Hosts the Matjakta web app (bundled under assets/www) in a WebView.
@@ -32,6 +39,14 @@ import androidx.webkit.WebViewClientCompat
 class MainActivity : ComponentActivity() {
 
     private lateinit var webView: WebView
+    private val prefs by lazy { getSharedPreferences("matjakta_native", Context.MODE_PRIVATE) }
+
+    private val requestNotifPermission = registerForActivityResult(
+        ActivityResultContracts.RequestPermission(),
+    ) { granted ->
+        applyNotificationSubscription(granted)
+        notifyWebNotifications(granted)
+    }
 
     @SuppressLint("SetJavaScriptEnabled")
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -40,6 +55,7 @@ class MainActivity : ComponentActivity() {
             navigationBarStyle = SystemBarStyle.light(Color.WHITE, Color.WHITE),
         )
         super.onCreate(savedInstanceState)
+        MatjaktaMessagingService.ensureNotificationChannel(this)
 
         val assetLoader = WebViewAssetLoader.Builder()
             .addPathHandler("/assets/", WebViewAssetLoader.AssetsPathHandler(this))
@@ -118,6 +134,32 @@ class MainActivity : ComponentActivity() {
         }
     }
 
+    private fun hasNotificationPermission(): Boolean =
+        Build.VERSION.SDK_INT < Build.VERSION_CODES.TIRAMISU ||
+            ContextCompat.checkSelfPermission(this, Manifest.permission.POST_NOTIFICATIONS) == PackageManager.PERMISSION_GRANTED
+
+    private fun applyNotificationSubscription(enabled: Boolean) {
+        prefs.edit().putBoolean(PREF_NOTIF_ENABLED, enabled).apply()
+        val fcm = FirebaseMessaging.getInstance()
+        val region = prefs.getString(PREF_REGION, "ost") ?: "ost"
+        if (enabled) {
+            fcm.subscribeToTopic(TOPIC_WEEKLY)
+            for (r in ALL_REGIONS) {
+                if (r == region) fcm.subscribeToTopic("region_$r")
+                else fcm.unsubscribeFromTopic("region_$r")
+            }
+        } else {
+            fcm.unsubscribeFromTopic(TOPIC_WEEKLY)
+            for (r in ALL_REGIONS) fcm.unsubscribeFromTopic("region_$r")
+        }
+    }
+
+    private fun notifyWebNotifications(enabled: Boolean) {
+        runOnUiThread {
+            webView.evaluateJavascript("window.MatjaktaNotificationsChanged?.($enabled)", null)
+        }
+    }
+
     /** Called from the web app as `window.MatjaktaAndroid.*`. */
     inner class AndroidBridge {
         @JavascriptInterface
@@ -131,9 +173,38 @@ class MainActivity : ComponentActivity() {
                 startActivity(Intent.createChooser(send, getString(R.string.share_list)))
             }
         }
+
+        @JavascriptInterface
+        fun notificationsEnabled(): Boolean =
+            prefs.getBoolean(PREF_NOTIF_ENABLED, false) && hasNotificationPermission()
+
+        @JavascriptInterface
+        fun setNotifications(enabled: Boolean) {
+            runOnUiThread {
+                if (enabled && Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU && !hasNotificationPermission()) {
+                    requestNotifPermission.launch(Manifest.permission.POST_NOTIFICATIONS)
+                } else {
+                    applyNotificationSubscription(enabled)
+                    notifyWebNotifications(enabled)
+                }
+            }
+        }
+
+        @JavascriptInterface
+        fun setRegion(regionId: String) {
+            val clean = if (regionId in ALL_REGIONS) regionId else "ost"
+            prefs.edit().putString(PREF_REGION, clean).apply()
+            if (notificationsEnabled()) {
+                applyNotificationSubscription(true)
+            }
+        }
     }
 
     private companion object {
         const val APP_URL = "https://" + WebViewAssetLoader.DEFAULT_DOMAIN + "/assets/www/index.html"
+        const val PREF_NOTIF_ENABLED = "notif_enabled"
+        const val PREF_REGION = "region"
+        const val TOPIC_WEEKLY = "weekly_flyers"
+        val ALL_REGIONS = listOf("ost", "sor", "vest", "midt", "nord")
     }
 }

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1080540260056",
+    "project_id": "matjakta",
+    "storage_bucket": "matjakta.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1080540260056:android:9c1bd94acb97ac19bf99ad",
+        "android_client_info": {
+          "package_name": "no.matjakta.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCaoP2sNq1BoDDHd31J66z43tkgQgAjHCk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

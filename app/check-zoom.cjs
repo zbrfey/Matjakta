@@ -1,8 +1,13 @@
 const {chromium}=require('playwright-core');
-const {pathToFileURL}=require('node:url');const path=require('node:path');const assert=require('node:assert/strict');
+const {pathToFileURL}=require('node:url');const path=require('node:path'),fs=require('node:fs'),assert=require('node:assert/strict');
+const {findChrome}=require('./test-chrome.cjs');
 (async()=>{
- const browser=await chromium.launch({headless:true,executablePath:'C:/Program Files/Google/Chrome/Application/chrome.exe'});
+ const executablePath=findChrome();
+ const browser=await chromium.launch({headless:true,...(executablePath?{executablePath}:{})});
  try{
+  const manifest=JSON.parse(fs.readFileSync(path.join(__dirname,'sources.json'),'utf8'));
+  const firstPages=manifest.sources[0].pages;
+  const targetPage=Math.min(8,firstPages);
   const page=await browser.newPage({viewport:{width:390,height:844},isMobile:true,hasTouch:true});
   const errors=[];page.on('pageerror',e=>errors.push(e.message));
   await page.goto(process.argv[2]||pathToFileURL(path.join(__dirname,'index.html')).href);
@@ -13,10 +18,10 @@ const {pathToFileURL}=require('node:url');const path=require('node:path');const 
   for(let n=0;n<12;n++)await page.locator('#reader-viewport').press('+');
   assert.equal(await level.textContent(),'400 %');
   assert.equal(await page.locator('#reader-pages').evaluate(el=>el.offsetWidth),baseWidth*4);
-  await viewport.evaluate(el=>{el.scrollLeft=500;el.scrollTop=document.querySelector('[data-reader-page="8"]').offsetTop+100;});
-  await page.waitForFunction(()=>document.querySelector('#reader-position').textContent==='Side 8 av 27');
+  await viewport.evaluate((el,tp)=>{el.scrollLeft=500;el.scrollTop=document.querySelector(`[data-reader-page="${tp}"]`).offsetTop+100;},targetPage);
+  await page.waitForFunction(({tp,fp})=>document.querySelector('#reader-position').textContent===`Side ${tp} av ${fp}`,{tp:targetPage,fp:firstPages});
   await page.locator('#reader-viewport').press('-');assert.equal(await level.textContent(),'375 %');
-  assert.equal(await page.locator('#reader-position').textContent(),'Side 8 av 27');
+  assert.equal(await page.locator('#reader-position').textContent(),`Side ${targetPage} av ${firstPages}`);
   assert.ok(await viewport.evaluate(el=>el.scrollLeft)>0,'Zoomed flyer pans horizontally');
   await page.locator('#reader-viewport').press('0');assert.equal(await level.textContent(),'100 %');
   assert.equal(await viewport.evaluate(el=>el.scrollLeft),0);
@@ -29,7 +34,6 @@ const {pathToFileURL}=require('node:url');const path=require('node:path');const 
   const cdp=await page.context().newCDPSession(page);
   const send=(type,touchPoints)=>cdp.send('Input.dispatchTouchEvent',{type,touchPoints});
   const fingers=distance=>[{x:x-distance/2,y,id:1},{x:x+distance/2,y,id:2}];
-  // Real browser touch events exercise pinch and double tap without synthetic DOM handlers.
   await send('touchStart',fingers(80));await send('touchMove',fingers(160));await send('touchEnd',[]);
   assert.ok(Math.abs(parseInt(await level.textContent())-200)<=2,'Two-finger pinch enlarges the flyer');
   await send('touchStart',fingers(160));await send('touchMove',fingers(80));await send('touchEnd',[]);
@@ -47,7 +51,7 @@ const {pathToFileURL}=require('node:url');const path=require('node:path');const 
   assert.equal(await level.textContent(),'100 %','One-finger scrolling does not zoom');
   assert.equal(await page.locator('#product-actions').evaluate(el=>el.open),false,'Scrolling a product does not open the action popup');
   await page.locator('#reader-viewport').press('+');
-  await page.locator('[data-reader-page="8"] img').evaluate(el=>el.decode());
+  await page.locator(`[data-reader-page="${targetPage}"] img`).evaluate(el=>el.decode());
   await page.screenshot({path:path.join(__dirname,'app-reader-zoom.png')});
   await page.keyboard.press('Escape');await page.locator('.publication').nth(1).click();
   assert.equal(await level.textContent(),'100 %','Opening another flyer resets zoom');

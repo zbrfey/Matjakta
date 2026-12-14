@@ -13,12 +13,25 @@ Originally prototyped by Codex; moved here from its scratch folder on 2026-12-09
 
 ```
 npm install
+pip install -r requirements.txt
+npm run refresh # fetch latest weekly flyers, hotspots, regions, Oda matches -> dist/
 npm run build   # app/ -> dist/
 npm run serve   # http://127.0.0.1:4319/
 npm test        # popup/flyer, zoom and full-app checks (uses installed Google Chrome)
 ```
 
-The tests open `app/index.html` directly and need Chrome at `C:/Program Files/Google/Chrome/Application/chrome.exe`.
+The tests open `app/index.html` directly and auto-detect Google Chrome on Windows, Linux, and macOS (or set `CHROME_PATH`).
+
+## Scheduled updates (GitHub Actions & GitHub Pages)
+
+`.github/workflows/update-flyers.yml` automatically refreshes all chains (REMA 1000, KIWI, Extra, MENY, SPAR, Obs, Bunnpris, Joker, Matkroken, plus the 6 regional editions and Oda price matches), runs `npm test`, and deploys `dist/` to GitHub Pages:
+
+- **Daily at 05:00 UTC** (06:00 CET / 07:00 CEST)
+- **Sunday at 19:00 UTC** (20:00 CET / 21:00 CEST) when next week's flyers drop
+- **Monday at 08:00 UTC** (09:00 CET / 10:00 CEST) catch-up
+- Manually anytime via **Actions → Update flyers and deploy → Run workflow**
+
+To enable it on GitHub: push this repository, then go to **Settings → Pages → Build and deployment → Source** and select **GitHub Actions**.
 
 ## Android app
 

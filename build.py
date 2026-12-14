@@ -11,6 +11,8 @@ shutil.copy2(source/'index.html',target/'index.html')
 (target/'l').mkdir(exist_ok=True)
 shutil.copy2(source/'l'/'index.html',target/'l'/'index.html')  # shared-list links: /l/#liste=...
 data=json.loads((source/'sources.json').read_text(encoding='utf-8'))
+if (target/'assets').exists():
+    shutil.rmtree(target/'assets')
 for file in (source/'assets').rglob('*'):
     if file.is_file() and file.suffix.lower() in {'.jpg','.js'}:
         destination=target/'assets'/file.relative_to(source/'assets')
@@ -26,6 +28,24 @@ if (source/'catalogs.js').exists():
     shutil.copy2(source/'catalogs.js',target/'catalogs.js')
     if (target/'catalogs').exists():shutil.rmtree(target/'catalogs')
     shutil.copytree(source/'catalogs',target/'catalogs')
+# Oda.no price matches (scripts/match-oda.py); optional.
+if (source/'oda.js').exists():
+    shutil.copy2(source/'oda.js',target/'oda.js')
+# Regional flyer editions (scripts/fetch-regions.py); optional.
+if (source/'regions.js').exists():
+    shutil.copy2(source/'regions.js',target/'regions.js')
+    regions_data=json.loads((source/'regions.js').read_text(encoding='utf-8').removeprefix('window.MATJAKTA_REGIONS = ').rstrip(';\r\n '))
+    (target/'pdfs').mkdir(exist_ok=True)
+    for ed in regions_data.get('editions',{}).values():
+        pdf_src=source/ed['pdf']
+        if pdf_src.exists():
+            shutil.copy2(pdf_src,target/ed['pdf'])
+# Official Norwegian postcode -> place table (scripts/fetch-postcodes.py); optional.
+if (source/'postcodes.js').exists():
+    shutil.copy2(source/'postcodes.js',target/'postcodes.js')
+# Extra grocery chains (scripts/fetch-extra-chains.py); optional.
+if (source/'extra-chains.js').exists():
+    shutil.copy2(source/'extra-chains.js',target/'extra-chains.js')
 (target/'pdfs').mkdir(exist_ok=True)
 for publication in data['sources']:
     destination=target/publication['pdf']

@@ -16,10 +16,10 @@
     .main { padding:0 18px; }
     .search { display:flex; align-items:center; gap:8px; background:#f3f5f2; border-radius:12px; padding:0 12px; margin-bottom:15px; border:1px solid transparent; }
     .search:focus-within { border-color:#8fbd9d; } .search svg { color:#8b938d; width:18px; height:18px; } .search input { height:44px; min-width:0; width:100%; background:none; color:#19231e; border:0; outline:0; font-size:16px; } .search input::placeholder { color:#818b83; font-size:14px; } .clear { padding:9px 0; font-size:12px; color:var(--green); }
-    .chains { display:grid; grid-auto-flow:column; grid-auto-columns:minmax(0,1fr); gap:7px; margin-bottom:17px; }
-    .chain { border:1px solid var(--line); border-radius:11px; min-height:55px; padding:7px 3px; display:flex; flex-direction:column; justify-content:center; align-items:center; transition:border-color .12s,background .12s; }
+    .chains { display:flex; gap:7px; overflow-x:auto; scrollbar-width:none; -webkit-overflow-scrolling:touch; margin:0 0 17px; } .chains::-webkit-scrollbar { display:none; }
+    .chain { flex:0 0 auto; min-width:68px; border:1px solid var(--line); border-radius:11px; min-height:55px; padding:7px 10px; display:flex; flex-direction:column; justify-content:center; align-items:center; transition:border-color .12s,background .12s; }
     .chain[aria-pressed="true"] { border-color:#4c9666; background:#f0f7f0; box-shadow:inset 0 0 0 1px #4c9666; }
-    .wordmark { font-weight:850; font-size:17px; line-height:1; letter-spacing:-.8px; } .wordmark[data-brand="rema"] { font-size:12px; color:#0649a4; letter-spacing:-.6px; } .wordmark[data-brand="rema"] small { font-size:14px; display:block; line-height:1; } .wordmark[data-brand="kiwi"] { color:#298800; font-style:italic; font-size:20px; } .wordmark[data-brand="extra"] { color:#e21232; font-style:italic; } .wordmark[data-brand="meny"] { color:#a11925; } .wordmark[data-brand="spar"] { color:#c41627; font-size:16px; letter-spacing:0; }
+    .wordmark { font-weight:850; font-size:17px; line-height:1; letter-spacing:-.8px; white-space:nowrap; } .wordmark[data-brand="rema"] { font-size:12px; color:#0649a4; letter-spacing:-.6px; } .wordmark[data-brand="rema"] small { font-size:14px; display:block; line-height:1; } .wordmark[data-brand="kiwi"] { color:#298800; font-style:italic; font-size:20px; } .wordmark[data-brand="extra"] { color:#e21232; font-style:italic; } .wordmark[data-brand="meny"] { color:#a11925; } .wordmark[data-brand="spar"] { color:#c41627; font-size:16px; letter-spacing:0; } .wordmark[data-brand="obs"] { color:#004b93; font-size:19px; } .wordmark[data-brand="bunnpris"] { color:#e30613; font-size:13px; letter-spacing:-.5px; } .wordmark[data-brand="joker"] { color:#d61a21; font-size:17px; font-style:italic; } .wordmark[data-brand="matkroken"] { color:#2f6b2f; font-size:12px; letter-spacing:-.4px; }
     .categories { display:flex; gap:7px; flex-wrap:wrap; margin:0 0 17px; } .category { padding:9px 12px; font-size:12px; font-weight:600; border-radius:8px; background:#f3f5f2; min-height:37px; } .category[aria-pressed="true"] { color:#fff; background:var(--green); }
     .section-top { display:flex; justify-content:space-between; align-items:center; gap:8px; margin:0 0 12px; } h1 { font-size:21px; line-height:1.2; letter-spacing:-.65px; font-weight:750; } h2 { font-size:17px; letter-spacing:-.35px; } .subtle { color:var(--muted); font-size:11px; line-height:1.4; } .section-top .subtle { white-space:nowrap; } .list-tools { display:flex; align-items:center; gap:10px; } .share-button { display:grid; place-items:center; width:44px; height:44px; border-radius:12px; color:var(--green); background:var(--soft); transition:background .15s, transform .1s; } .share-button:hover { background:#dcefe1; } .share-button:active { transform:scale(.94); } .share-button:disabled { opacity:.4; pointer-events:none; }
     .offer-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:13px 11px; }
@@ -46,7 +46,13 @@
     #shared-list .dialog-content { max-height:85dvh; overflow:auto; } .shared-note { margin:0 0 6px; padding:10px 14px; background:#fff8dc; border:1px solid #f0e2a8; border-radius:12px; font-size:15px; line-height:1.45; }
     .shared-group h3 { font-size:13px; color:var(--green); margin:14px 0 4px; } .shared-row { display:flex; align-items:center; gap:10px; padding:6px 0; } .shared-row img { width:40px; height:46px; object-fit:contain; border-radius:6px; background:#f3f5f2; flex-shrink:0; } .shared-row strong { display:block; font-size:14px; } .shared-row small { color:var(--muted); font-size:12px; }
     .shared-missing { margin-top:12px; font-size:12px; color:var(--muted); } #shared-list .primary { margin-top:16px; }
-    .get-app { display:flex; align-items:center; gap:12px; margin-top:12px; padding:12px 14px; border:1px solid var(--line); border-radius:12px; color:#19231e; text-decoration:none; } .get-app[hidden] { display:none; } .get-app svg { color:var(--green); flex-shrink:0; } .get-app strong { display:block; font-size:14px; } .get-app small { color:var(--muted); font-size:12px; } .list-group h2 { font-size:14px; color:var(--green); margin-bottom:5px; } .list-row { display:flex; align-items:center; justify-content:space-between; gap:10px; padding:12px 0; } .list-row img { width:52px; height:60px; object-fit:contain; border-radius:7px; background:#f3f5f2; } .list-info { flex:1; font-size:13px; } .list-info p { margin-top:3px; } .remove { padding:8px; color:var(--muted); } .remove svg { width:17px; height:17px; }
+    .list-summary-card { margin:12px 0 4px; border-radius:14px; border:1px solid #d5e8da; background:#fff; overflow:hidden; }
+    .list-sum { padding:12px 14px; background:var(--soft); } .list-sum-row { display:flex; align-items:baseline; justify-content:space-between; gap:10px; } .list-sum-row span { font-size:13px; font-weight:600; color:#234532; } .list-sum-row strong { font-size:18px; font-weight:800; color:var(--green); font-variant-numeric:tabular-nums; white-space:nowrap; } .list-sum small { display:block; margin-top:3px; font-size:11px; color:#52695b; }
+    .oda-remark { width:100%; text-align:left; padding:11px 14px; background:#fffaf4; border-top:1px solid #e6ece7; display:flex; align-items:center; justify-content:space-between; gap:10px; transition:background .12s; } .oda-remark:hover { background:#fff2e4; } .oda-remark-main { min-width:0; flex:1; } .oda-remark-top { display:flex; align-items:center; gap:7px; flex-wrap:wrap; } .oda-mark { display:inline-block; font-weight:850; font-size:12px; letter-spacing:-.4px; line-height:1; padding:3px 7px 4px; border-radius:99px; background:#ff9500; color:#fff; } .oda-remark-top strong { font-size:14px; font-weight:750; color:#19231e; font-variant-numeric:tabular-nums; } .oda-remark small { display:block; margin-top:4px; font-size:12px; color:#6b5b4b; line-height:1.4; } .oda-remark svg { color:#c26a00; width:17px; height:17px; }
+    #oda-dialog .dialog-content { max-height:85dvh; overflow:auto; } .oda-summary { display:grid; grid-template-columns:1fr 1fr; gap:10px; padding:12px; border-radius:12px; background:#fffaf4; border:1px solid #f2dec8; margin-bottom:14px; } .oda-summary div small { display:block; font-size:11px; color:var(--muted); } .oda-summary div strong { display:block; font-size:17px; margin-top:2px; font-variant-numeric:tabular-nums; } .oda-summary .oda-total strong { color:#c26a00; } .oda-diff { grid-column:1/-1; font-size:12px; color:#5a4a3a; padding-top:8px; border-top:1px solid #f2dec8; }
+    .oda-row { padding:11px 0; border-bottom:1px solid var(--line); } .oda-row:last-of-type { border-bottom:0; } .oda-row-top { display:flex; justify-content:space-between; align-items:flex-start; gap:10px; font-size:13px; } .oda-row-top strong { flex:1; min-width:0; } .oda-row-price { text-align:right; flex-shrink:0; font-variant-numeric:tabular-nums; } .oda-row-price span { display:block; white-space:nowrap; font-weight:700; color:#19231e; } .oda-row-price small { display:block; font-size:11px; margin-top:2px; white-space:nowrap; color:#9a5200; } .oda-row-price small.is-cheaper { color:var(--green); } .oda-row-price small.is-same { color:var(--muted); } .oda-sub { font-size:12px; color:var(--muted); margin-top:3px; line-height:1.45; } .oda-badge { display:inline-block; font-size:10px; font-weight:650; padding:1px 6px; border-radius:99px; background:#fff0dd; color:#9a5200; margin-left:4px; vertical-align:1px; } .oda-row .source-link { display:inline-block; margin-top:5px; font-size:11px; } .oda-unmatched { margin-top:12px; padding-top:12px; border-top:1px solid var(--line); font-size:12px; color:var(--muted); line-height:1.5; } .oda-note { margin-top:12px; font-size:11px; color:var(--muted); line-height:1.5; }
+    #area-dialog .dialog-content { max-height:85dvh; overflow:auto; } .postcode-form { display:flex; gap:8px; margin-bottom:14px; } .postcode-form input { flex:1; min-width:0; height:44px; padding:0 12px; border:1px solid #d5dcd6; border-radius:10px; font-size:16px; font-variant-numeric:tabular-nums; } .postcode-form input:focus { border-color:var(--green); outline:0; } .postcode-form button { padding:0 16px; height:44px; border-radius:10px; background:var(--green); color:#fff; font-size:14px; font-weight:600; white-space:nowrap; } .postcode-error { margin:-8px 0 12px; font-size:12px; color:#b3261e; } .region-list { display:grid; gap:8px; } .region-option { width:100%; text-align:left; padding:11px 13px; border:1px solid var(--line); border-radius:12px; display:flex; align-items:center; justify-content:space-between; gap:10px; transition:border-color .12s,background .12s; } .region-option:hover { background:#f7faf7; } .region-option[aria-pressed="true"] { border-color:#4c9666; background:var(--soft); box-shadow:inset 0 0 0 1px #4c9666; } .region-option strong { display:block; font-size:14px; color:#19231e; } .region-option small { display:block; font-size:11px; color:var(--muted); margin-top:2px; line-height:1.35; } .region-option svg { color:var(--green); width:18px; height:18px; flex-shrink:0; }
+    .get-app { display:flex; align-items:center; gap:12px; margin-top:12px; padding:12px 14px; border:1px solid var(--line); border-radius:12px; color:#19231e; text-decoration:none; } .get-app[hidden] { display:none; } .get-app svg { color:var(--green); flex-shrink:0; } .get-app strong { display:block; font-size:14px; } .get-app small { color:var(--muted); font-size:12px; } .list-group h2 { font-size:14px; color:var(--green); margin-bottom:5px; } .list-row { display:flex; align-items:center; justify-content:space-between; gap:10px; padding:12px 0; } .list-row img { width:52px; height:60px; object-fit:contain; border-radius:7px; background:#f3f5f2; flex-shrink:0; } .list-info { flex:1; min-width:0; font-size:13px; } .list-info p { margin-top:3px; } .list-price { text-align:right; flex-shrink:0; font-variant-numeric:tabular-nums; line-height:1.2; } .list-price strong { display:block; font-size:14px; font-weight:750; color:#19231e; white-space:nowrap; } .list-price strong.is-label { font-size:12px; color:var(--green); } .list-price small { display:block; font-size:10px; color:var(--muted); margin-top:2px; white-space:nowrap; } .remove { padding:8px; color:var(--muted); flex-shrink:0; } .remove svg { width:17px; height:17px; }
     dialog { border:0; border-radius:18px; padding:0; width:calc(100% - 28px); max-width:440px; color:#19231e; background:#fff; box-shadow:0 15px 60px #0003; } dialog::backdrop { background:#15251c80; } .dialog-content { padding:22px; } .dialog-head { display:flex; gap:12px; align-items:center; justify-content:space-between; margin-bottom:16px; } .icon-button { display:grid; place-items:center; width:40px; height:40px; border-radius:50%; flex-shrink:0; } .icon-button:hover { background:#f0f3ef; } .dialog-copy { font-size:13px; line-height:1.65; color:var(--muted); } .dialog-copy a { color:var(--green); } .pref { display:flex; align-items:center; justify-content:space-between; gap:12px; padding:13px 0; border-bottom:1px solid var(--line); font-size:14px; } .pref input { width:20px; height:20px; accent-color:var(--green); } .primary { width:100%; padding:13px; border-radius:10px; background:var(--green); color:#fff; font-size:14px; font-weight:600; margin-top:18px; }
     .reader { max-width:780px; width:100%; height:100dvh; max-height:100dvh; border-radius:0; margin:0 auto; } .reader-shell { display:flex; flex-direction:column; height:100%; } .reader-top { display:flex; align-items:center; justify-content:space-between; gap:8px; padding:10px 12px; border-bottom:1px solid var(--line); flex-shrink:0; } .reader-title { min-width:0; flex:1; } .reader-title strong { font-size:14px; display:block; } .reader-title small { color:var(--muted); font-size:10px; } .reader-top a { font-size:12px; color:var(--green); text-decoration:none; padding:9px; white-space:nowrap; }
     .reader-viewport { flex:1; min-height:0; overflow:auto; background:#e7eae6; overscroll-behavior:contain; touch-action:pan-x pan-y; overflow-anchor:none; } .reader-pages { position:relative; width:100%; } .reader-sheet { margin:0; background:#fff; } .reader-sheet + .reader-sheet { margin-top:8px; } .reader-page { width:100%; height:auto; display:block; max-width:none; user-select:none; -webkit-user-select:none; } .reader-bottom { padding:10px 15px calc(10px + env(safe-area-inset-bottom)); display:flex; align-items:center; justify-content:space-between; gap:12px; border-top:1px solid var(--line); flex-shrink:0; font-size:11px; color:var(--muted); } .reader-bottom output { white-space:nowrap; font-variant-numeric:tabular-nums; } .reader-bottom { padding:6px 8px calc(6px + env(safe-area-inset-bottom)); } .reader-bottom .reader-title { display:flex; flex-direction:column; align-items:center; text-align:center; line-height:1.3; } .reader-bottom .reader-title strong { font-size:14px; color:#19231e; } .reader-bottom .reader-title output { font-size:12px; } .reader-bottom .reader-back { width:44px; height:44px; color:#19231e; } .reader-bottom a { min-width:44px; padding:12px 8px; font-size:13px; color:var(--green); text-decoration:none; white-space:nowrap; text-align:right; }
@@ -135,7 +141,7 @@ a.source-link { display:inline; }
 </head>
 <body>
 <div class="app">
-  <header class="topbar"><div class="brand"><span class="brand-symbol" aria-hidden="true"><b></b><b></b><b></b><b></b></span>matjakta</div><button type="button" class="location" data-action="area"><span>Oslo</span><i data-lucide="map-pin" aria-hidden="true"></i></button></header>
+  <header class="topbar"><div class="brand"><span class="brand-symbol" aria-hidden="true"><b></b><b></b><b></b><b></b></span>matjakta</div><button type="button" class="location" data-action="area"><span id="location-label">Østlandet</span><i data-lucide="map-pin" aria-hidden="true"></i></button></header>
   <main class="main">
     <section id="deals-panel" aria-label="Utvalgte tilbud">
       <div class="search" role="search"><i data-lucide="search" aria-hidden="true"></i><label class="sr" for="search">Søk på tvers av butikkene</label><input id="search" type="search" placeholder="Søk etter matvarer …" autocomplete="off" maxlength="100"><button type="button" class="clear" data-action="clear" hidden>Tøm</button></div>
@@ -150,26 +156,36 @@ a.source-link { display:inline; }
       <div class="section-top"><h1>Tilbudsaviser</h1><span class="subtle">Uke 50</span></div>
       <div class="toolbar"><span class="subtle" id="publication-count"></span><button type="button" class="text-button" data-action="preferences"><i data-lucide="sliders-horizontal" aria-hidden="true"></i>Mine butikker</button></div>
       <div class="publications" id="publications"></div>
-      <p class="notice">Originale aviser hentet 7. desember 2026.<br>Dataprøve for Oslo / Østlandet. Region og gyldighet vises per avis.</p>
+      <p class="notice" id="flyers-notice">Originale aviser hentet 7. desember 2026.<br>Viser kundeaviser for Oslo / Østlandet. Region og gyldighet vises per avis.</p>
     </section>
-    <section id="list-panel" aria-label="Handleliste" hidden><div class="section-top"><h1>Handlelisten din</h1><div class="list-tools"><span class="subtle" id="list-count"></span><button type="button" class="share-button" data-action="share" aria-label="Del handlelisten" title="Del handlelisten"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.5 5H7.5A3 3 0 0 0 4.5 8v8.5a3 3 0 0 0 3 3H16a3 3 0 0 0 3-3v-3"/><path d="M15 4.5h4.5V9"/><path d="M19.5 4.5c-5 .4-8.6 3.4-9.5 9"/></svg></button></div></div><div class="list-actions"><button type="button" class="text-button" data-action="note" id="note-toggle"><i data-lucide="sticky-note" aria-hidden="true"></i>Legg til notat</button><button type="button" class="text-button danger" data-action="clear-list" id="clear-list"><i data-lucide="trash-2" aria-hidden="true"></i>Tøm listen</button></div><div class="list-note" id="list-note" hidden><label class="sr" for="note-text">Notat til handlelisten</label><textarea id="note-text" rows="2" maxlength="200" placeholder="F.eks. «Husk handlenett» eller «Kjøp det som er billigst»"></textarea><button type="button" class="remove" data-action="clear-note" aria-label="Fjern notatet"><i data-lucide="x" aria-hidden="true"></i></button></div><div id="shopping-list"></div></section>
+    <section id="list-panel" aria-label="Handleliste" hidden><div class="section-top"><h1>Handlelisten din</h1><div class="list-tools"><span class="subtle" id="list-count"></span><button type="button" class="share-button" data-action="share" aria-label="Del handlelisten" title="Del handlelisten"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.5 5H7.5A3 3 0 0 0 4.5 8v8.5a3 3 0 0 0 3 3H16a3 3 0 0 0 3-3v-3"/><path d="M15 4.5h4.5V9"/><path d="M19.5 4.5c-5 .4-8.6 3.4-9.5 9"/></svg></button></div></div><div class="list-actions"><button type="button" class="text-button" data-action="note" id="note-toggle"><i data-lucide="sticky-note" aria-hidden="true"></i>Legg til notat</button><button type="button" class="text-button danger" data-action="clear-list" id="clear-list"><i data-lucide="trash-2" aria-hidden="true"></i>Tøm listen</button></div><div class="list-note" id="list-note" hidden><label class="sr" for="note-text">Notat til handlelisten</label><textarea id="note-text" rows="2" maxlength="200" placeholder="F.eks. «Husk handlenett» eller «Kjøp det som er billigst»"></textarea><button type="button" class="remove" data-action="clear-note" aria-label="Fjern notatet"><i data-lucide="x" aria-hidden="true"></i></button></div><div id="list-summary"></div><div id="shopping-list"></div></section>
   </main>
   <nav class="bottom-nav" aria-label="Hovedmeny"><button type="button" class="nav-item" data-view="deals" aria-current="page"><i data-lucide="tag" aria-hidden="true"></i>Utvalgte tilbud</button><button type="button" class="nav-item" data-view="flyers"><i data-lucide="book-open" aria-hidden="true"></i>Tilbudsaviser</button><button type="button" class="nav-item" data-view="list"><i data-lucide="shopping-basket" aria-hidden="true"></i>Handleliste<span class="nav-count" id="nav-count" hidden>0</span></button></nav>
 </div>
 <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
-<dialog id="shared-list" aria-labelledby="shared-title"><div class="dialog-content"><div class="dialog-head"><h2 id="shared-title">Delt handleliste</h2><button type="button" class="icon-button" data-close="shared-list" aria-label="Lukk"><i data-lucide="x"></i></button></div><div id="shared-body"></div><button type="button" class="primary" data-action="save-shared" id="save-shared">Lagre i min liste</button><a class="get-app" id="get-app" target="_blank" rel="noopener" hidden><i data-lucide="smartphone" aria-hidden="true"></i><span><strong>Hent Matjakta-appen</strong><small>Gratis på Google Play</small></span></a></div></dialog><dialog id="area-dialog" aria-labelledby="area-title"><div class="dialog-content"><div class="dialog-head"><h2 id="area-title">Oslo / Østlandet</h2><button type="button" class="icon-button" data-close="area-dialog" aria-label="Lukk"><i data-lucide="x"></i></button></div><p class="dialog-copy">Denne versjonen bruker ekte kundeaviser hentet 7. desember 2026. KIWI og SPAR er hentet med postnummer <strong>0150</strong>, Extra viser <strong>Øst-utgaven</strong>, REMA viser den nasjonale avisen, og MENY sin publiserte standardutgave.</p><p class="dialog-copy" style="margin-top:12px">Andre steder er ikke koblet til i denne dataprøven. Se region og dato i hver avis.</p><button type="button" class="primary" data-close="area-dialog">Vis tilbudene</button></div></dialog>
+<dialog id="oda-dialog" aria-labelledby="oda-title"><div class="dialog-content"><div class="dialog-head"><h2 id="oda-title">Sammenlign med Oda.no</h2><button type="button" class="icon-button" data-close="oda-dialog" aria-label="Lukk"><i data-lucide="x"></i></button></div><div id="oda-body"></div><button type="button" class="primary" data-close="oda-dialog">Lukk</button></div></dialog>
+<dialog id="shared-list" aria-labelledby="shared-title"><div class="dialog-content"><div class="dialog-head"><h2 id="shared-title">Delt handleliste</h2><button type="button" class="icon-button" data-close="shared-list" aria-label="Lukk"><i data-lucide="x"></i></button></div><div id="shared-body"></div><button type="button" class="primary" data-action="save-shared" id="save-shared">Lagre i min liste</button><a class="get-app" id="get-app" target="_blank" rel="noopener" hidden><i data-lucide="smartphone" aria-hidden="true"></i><span><strong>Hent Matjakta-appen</strong><small>Gratis på Google Play</small></span></a></div></dialog><dialog id="area-dialog" aria-labelledby="area-title"><div class="dialog-content"><div class="dialog-head"><h2 id="area-title">Velg sted</h2><button type="button" class="icon-button" data-close="area-dialog" aria-label="Lukk"><i data-lucide="x"></i></button></div><p class="dialog-copy" style="margin-bottom:12px">Skriv inn postnummeret ditt eller velg landsdel for å få riktige lokale tilbudsaviser.</p><form class="postcode-form" id="postcode-form"><label class="sr" for="postcode-input">Postnummer</label><input id="postcode-input" type="text" inputmode="numeric" pattern="[0-9]*" maxlength="4" placeholder="Postnummer (f.eks. 5003)" autocomplete="postal-code"><button type="submit">Bruk</button></form><p class="postcode-error" id="postcode-error" hidden></p><div class="region-list" id="region-list"></div><p class="dialog-copy" id="area-summary" style="margin-top:14px"></p></div></dialog>
 <dialog id="preferences-dialog" aria-labelledby="preferences-title"><div class="dialog-content"><div class="dialog-head"><h2 id="preferences-title">Mine butikker</h2><button type="button" class="icon-button" data-close="preferences-dialog" aria-label="Lukk"><i data-lucide="x"></i></button></div><div id="preferences"></div><button type="button" class="primary" data-close="preferences-dialog">Ferdig</button></div></dialog>
 <dialog class="reader" id="reader" aria-label="Les original tilbudsavis"><div class="reader-shell"><div class="reader-viewport" id="reader-viewport" tabindex="0" role="region" aria-label="Hele tilbudsavisen. Rull for å lese, knip eller bruk pluss og minus for å zoome."><div class="reader-pages" id="reader-pages"></div></div><footer class="reader-bottom"><div class="reader-pill"><strong id="reader-title"></strong><span aria-hidden="true">·</span><output id="reader-position" aria-live="polite"></output><a id="pdf-link" target="_blank" rel="noopener">PDF ↗</a></div><nav class="reader-nav" aria-label="Hovedmeny"><button type="button" class="nav-item" data-reader-view="deals"><i data-lucide="tag" aria-hidden="true"></i>Utvalgte tilbud</button><button type="button" class="nav-item" data-reader-view="flyers" aria-current="page"><i data-lucide="book-open" aria-hidden="true"></i>Tilbudsaviser</button><button type="button" class="nav-item" data-reader-view="list"><i data-lucide="shopping-basket" aria-hidden="true"></i>Handleliste<span class="nav-count" id="reader-nav-count" hidden>0</span></button></nav></footer></div></dialog>
 <script src="assets/lucide.min.js"></script>
 <dialog class="quick-product" id="product-actions" aria-labelledby="quick-title"><div class="quick-card"><header class="quick-header"><img class="quick-photo" id="quick-photo" alt=""><div class="quick-context"><h2 id="quick-title"></h2><p id="quick-price"></p></div><button type="button" class="icon-button" data-close="product-actions" aria-label="Lukk produktvalg"><i data-lucide="x" aria-hidden="true"></i></button></header><div class="quick-options"><button type="button" class="quick-option quick-info" id="quick-info" data-product-info="" autofocus><span class="quick-symbol" aria-hidden="true">i</span><strong>Mer info</strong><small>Pris og detaljer</small></button><button type="button" class="quick-option quick-add" id="quick-add" data-quick-save="" aria-pressed="false"></button></div></div></dialog>
 <dialog class="product-sheet" id="product-sheet" aria-labelledby="product-title"><div class="product-sheet-shell"><div class="sheet-grip" aria-hidden="true"></div><header class="product-sheet-header"><div><p id="product-chain"></p><h2 id="product-title"></h2></div><button type="button" class="icon-button" data-close="product-sheet" aria-label="Lukk produktinformasjon" autofocus><i data-lucide="x" aria-hidden="true"></i></button></header><div class="product-sheet-body" id="product-body"></div><footer class="product-sheet-footer"><button type="button" class="primary" id="product-save" data-product-save="" aria-pressed="false"></button></footer></div></dialog>
 <script src="data.js"></script>
+<script src="extra-chains.js"></script>
 <script src="online.js"></script>
 <script src="catalogs.js"></script>
+<script src="oda.js"></script>
+<script src="regions.js"></script>
+<script src="postcodes.js"></script>
 <script>
 (()=>{
   const data=window.MATKUPP_DATA;
   const baseSources=data.sources.map(s=>s.id);
+  const extraChains=window.MATJAKTA_EXTRA_CHAINS;
+  if(extraChains?.sources?.length){
+    for(const s of extraChains.sources)data.sources.push(s);
+    for(const o of (extraChains.offers||[]))data.offers.push(o);
+  }
   /* "På nett": online-shop offers (from Datohylla's catalog, scripts/export-online.mts) shown as
      one more store next to the chains. Their links open the shop; affiliate links are labelled. */
   const online=window.MATJAKTA_ONLINE;
@@ -195,7 +211,64 @@ a.source-link { display:inline; }
   const byId=id=>data.offers.find(o=>o.id===id);
   const source=id=>data.sources.find(s=>s.id===id);
   let stored={};try{stored=JSON.parse(localStorage.getItem('matkupp-app-v2')||'{}')||{};}catch{}
-  const state={note:typeof stored.note==='string'?stored.note.slice(0,200):'',view:['deals','flyers','list'].includes(stored.view)?stored.view:'deals',category:'dinner',chain:'all',query:'',saved:Array.isArray(stored.saved)?stored.saved.filter(id=>byId(id)):[],preferred:Array.isArray(stored.preferred)?[...stored.preferred.filter(id=>source(id)),...data.sources.map(s=>s.id).filter(id=>!(Array.isArray(stored.known)?stored.known:baseSources).includes(id)&&!stored.preferred.includes(id))]:data.sources.map(s=>s.id),reader:null,page:1,zoom:false};
+  const regionsData=window.MATJAKTA_REGIONS||{regions:[{id:'ost',label:'Østlandet',shortLabel:'Østlandet',sample:'Oslo, Drammen, Jessheim, Fredrikstad, Hamar',oda:true,editions:{}}],editions:{}};
+  const postcodes=window.MATJAKTA_POSTCODES||null;
+  const placeName=code=>code&&postcodes?postcodes[code]||'':'';
+  const validRegion=id=>regionsData.regions.some(r=>r.id===id)?id:'ost';
+  const state={region:validRegion(stored.region),postCode:typeof stored.postCode==='string'&&/^\d{4}$/.test(stored.postCode)?stored.postCode:'',note:typeof stored.note==='string'?stored.note.slice(0,200):'',view:['deals','flyers','list'].includes(stored.view)?stored.view:'deals',category:'dinner',chain:'all',query:'',saved:Array.isArray(stored.saved)?stored.saved.filter(id=>byId(id)):[],preferred:Array.isArray(stored.preferred)?[...stored.preferred.filter(id=>source(id)),...data.sources.map(s=>s.id).filter(id=>!(Array.isArray(stored.known)?stored.known:baseSources).includes(id)&&!stored.preferred.includes(id))]:data.sources.map(s=>s.id),reader:null,page:1,zoom:false};
+  const activeRegion=()=>regionsData.regions.find(r=>r.id===state.region)||regionsData.regions[0];
+  const odaAvailable=()=>activeRegion().oda!==false;
+  function editionFor(sourceOrId){
+    const base=typeof sourceOrId==='string'?source(sourceOrId):sourceOrId;
+    if(!base)return null;
+    const edId=activeRegion().editions?.[base.id];
+    const ed=edId&&regionsData.editions?.[edId];
+    return ed?{...base,...ed,id:base.id}:base;
+  }
+  function regionalPageFor(s,basePage){
+    const num=Number(basePage)||1;
+    if(!s?.pageMap)return num;
+    const hit=Object.entries(s.pageMap).find(([,bp])=>bp===num);
+    return hit?Number(hit[0]):1;
+  }
+  function regionForPostcode(code){
+    const n=Number(code);
+    if(!Number.isInteger(n)||n<1||n>9999)return null;
+    if(n>=8000)return 'nord';
+    if(n>=6300)return 'midt';
+    if((n>=4000&&n<=4399)||(n>=5000&&n<=6299))return 'vest';
+    if(n>=4400&&n<=4999)return 'sor';
+    return 'ost';
+  }
+  function renderLocation(){
+    const r=activeRegion();
+    const place=placeName(state.postCode);
+    $('#location-label').textContent=place||(state.postCode?`${state.postCode} · ${r.shortLabel}`:r.shortLabel);
+    const where=place?`${place} (${state.postCode} · ${r.label})`:r.label;
+    $('#flyers-notice').innerHTML=`Originale aviser hentet for uke 50, 2026.<br>Viser kundeaviser for ${esc(where)}. Region og gyldighet vises per avis.`;
+  }
+  function regionEditionsNote(r){
+    const eds=Object.values(r.editions||{}).map(id=>regionsData.editions?.[id]).filter(Boolean);
+    return eds.length?eds.map(e=>e.region.replace(/^Regional utgave:\s*/i,'Extra ')).join(' · '):'Standard / Øst-utgaver';
+  }
+  function showAreaDialog(){
+    const cur=activeRegion();
+    const place=placeName(state.postCode);
+    $('#postcode-input').value=state.postCode;
+    $('#postcode-error').hidden=true;
+    $('#region-list').innerHTML=regionsData.regions.map(r=>`<button type="button" class="region-option" data-region="${r.id}" aria-pressed="${r.id===state.region}"><div><strong>${esc(r.label)}</strong><small>${esc(r.sample)}</small></div>${r.id===state.region?'<i data-lucide="check" aria-hidden="true"></i>':''}</button>`).join('');
+    const activeLabel=place?`${place} (${state.postCode} · ${cur.label})`:cur.label;
+    $('#area-summary').textContent=`Aktivt valg: ${activeLabel} (${regionEditionsNote(cur)}).${cur.oda?' Oda.no-sammenligning er tilgjengelig i handlelisten.':' Oda.no leverer ikke i denne regionen, så Oda-sammenligningen skjules.'}`;
+    icons();$('#area-dialog').showModal();
+  }
+  function setLocation(regionId,postCode=''){
+    state.region=validRegion(regionId);state.postCode=postCode;
+    persist();window.MatjaktaAndroid?.setRegion?.(state.region);renderView();
+    if($('#area-dialog').open)$('#area-dialog').close();
+    const r=activeRegion();
+    const place=placeName(postCode);
+    notify(`Viser tilbudsaviser for ${place?`${place} (${r.label})`:postCode?`${postCode} (${r.label})`:r.label}`);
+  }
   const titles={dinner:'Middag på tilbud',basics:'Fyll opp kjøleskapet',produce:'Frukt & grønt',all:'Utvalgte tilbud'};
   const money=value=>value.toLocaleString('nb-NO',{minimumFractionDigits:2,maximumFractionDigits:2});
   const priceHTML=value=>{const [whole,decimal]=money(value).split(',');return `${whole}<sup>${decimal}</sup>`;};
@@ -205,7 +278,7 @@ a.source-link { display:inline; }
   const fold=value=>value.toLocaleLowerCase('nb-NO').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replaceAll('ø','o').replaceAll('æ','ae');
   const wordmark=s=>`<span class="wordmark" data-brand="${s.id}">${s.id==='rema'?'REMA<small>1000</small>':s.online?'<i data-lucide="truck" aria-hidden="true"></i>På nett':esc(s.label)}</span>`;
   const icons=()=>window.lucide?.createIcons();
-  function persist(){try{localStorage.setItem('matkupp-app-v2',JSON.stringify({view:state.view,saved:state.saved,preferred:state.preferred,known:data.sources.map(s=>s.id),note:state.note}));}catch{}}
+  function persist(){try{localStorage.setItem('matkupp-app-v2',JSON.stringify({view:state.view,saved:state.saved,preferred:state.preferred,known:data.sources.map(s=>s.id),note:state.note,region:state.region,postCode:state.postCode}));}catch{}}
   /* Sharing. The list travels inside the link (after #, which browsers never send to a server):
      no backend needed, private, but a snapshot. Set SHARE_ORIGIN once the site is hosted, and
      PLAY_URL once the app is on Google Play. */
@@ -282,7 +355,7 @@ a.source-link { display:inline; }
     icons();
   }
   function renderFlyers(){
-    const publications=data.sources.filter(s=>state.preferred.includes(s.id));const papers=publications.filter(s=>!s.online).length;$('#publication-count').textContent=`${papers} originale ${papers===1?'avis':'aviser'}${publications.some(s=>s.online&&s.pages)?' + Nettavisa':''}`;
+    const publications=data.sources.filter(s=>state.preferred.includes(s.id)).map(editionFor);const papers=publications.filter(s=>!s.online).length;$('#publication-count').textContent=`${papers} originale ${papers===1?'avis':'aviser'}${publications.some(s=>s.online&&s.pages)?' + Nettavisa':''}`;
     $('#publications').innerHTML=publications.map(s=>s.online&&!s.pages?onlineShelf(s):`<button type="button" class="publication" data-open="${s.id}" data-page="1" aria-label="Les ${esc(s.name)} sin kundeavis, ${s.pages} sider"><div class="pub-cover"><img src="${s.cover}" alt="${s.online?'Forsiden til Nettavisa med tilbud fra nettbutikker':s.catalog?`Forsiden til ${esc(s.shopName)} sin ${esc(s.name)}`:`Forsiden til ${esc(s.name)} sin ekte kundeavis, uke 50`}" loading="lazy"></div><div class="pub-label"><span>${esc(s.name)}</span><i data-lucide="chevron-right" aria-hidden="true"></i></div><p class="pub-dates">${esc(s.dates)} · ${s.pages} sider</p><p class="pub-region">${esc(s.region)}</p></button>`).join('')||'<p class="empty">Ingen butikker valgt. Bruk Mine butikker for å vise avisene.</p>';icons();
   }
   function onlineShelf(s){
@@ -290,11 +363,55 @@ a.source-link { display:inline; }
     return `<button type="button" class="publication" data-action="online-shelf" aria-label="Se ${items.length} tilbud fra nettbutikker"><div class="pub-cover online-cover">${[...new Map(items.map(o=>[o.shop,o])).values()].slice(0,4).map(o=>`<img src="${o.image}" alt="" loading="lazy">`).join('')}</div><div class="pub-label"><span>På nett</span><i data-lucide="chevron-right" aria-hidden="true"></i></div><p class="pub-dates">${items.length} tilbud · ${shops} nettbutikker</p><p class="pub-region">Levering hjem eller til hentested</p></button>`;
   }
   let noteOpen=false;
+  const oda=window.MATJAKTA_ODA;
+  function odaComparison(){
+    if(!oda?.matches||!odaAvailable())return null;
+    const storeItems=state.saved.map(byId).filter(o=>o&&!isOnline(o));
+    if(!storeItems.length)return null;
+    const matched=[],unmatched=[];
+    let flyerSum=0,odaSum=0;
+    for(const o of storeItems){
+      const m=oda.matches[o.id];
+      if(m&&hasPrice(o)){matched.push({offer:o,oda:m});flyerSum+=o.price;odaSum+=m.price;}
+      else unmatched.push(o);
+    }
+    if(!matched.length)return null;
+    return {matched,unmatched,total:storeItems.length,flyerSum,odaSum,diff:odaSum-flyerSum};
+  }
+  function odaDiffText(diff,baseline){
+    const abs=Math.abs(diff);
+    const ref=typeof baseline==='number'?`${money(baseline)} kr i butikk`:'tilbudene';
+    if(abs<0.5)return `omtrent samme pris som ${ref}`;
+    return diff>0?`+${money(abs)} kr mot ${ref}`:`${money(abs)} kr billigere enn ${ref}`;
+  }
+  function odaItemDiffHTML(diff){
+    const abs=Math.abs(diff);
+    if(abs<0.5)return '<small class="is-same">samme pris</small>';
+    return diff>0?`<small>+${money(abs)} kr</small>`:`<small class="is-cheaper">−${money(abs)} kr</small>`;
+  }
+  function showOdaDialog(){
+    const c=odaComparison();if(!c)return;
+    const hasWeight=c.matched.some(x=>x.oda.amount==='kr/kg'||x.oda.amount==='kr/hg');
+    const checkedDate=oda.retrieved?shortDate(oda.retrieved).replace(/\.$/,''):'';
+    $('#oda-body').innerHTML=`<div class="oda-summary"><div><small>Tilbudene (${c.matched.length} ${c.matched.length===1?'vare':'varer'})</small><strong>${money(c.flyerSum)} kr</strong></div><div class="oda-total"><small>På Oda.no</small><strong>ca. ${money(c.odaSum)} kr</strong></div><p class="oda-diff">${odaDiffText(c.diff)} · eks. levering</p></div>`
+      +c.matched.map(({offer:o,oda:m})=>`<div class="oda-row"><div class="oda-row-top"><strong>${esc(m.name)}${m.match==='similar'?'<span class="oda-badge">Tilsvarende</span>':''}</strong><div class="oda-row-price"><span>${money(m.price)} ${esc(m.amount)}</span>${odaItemDiffHTML(m.price-o.price)}</div></div><p class="oda-sub">${esc([m.pack,m.unitPrice].filter(Boolean).join(' · '))}</p><p class="oda-sub">På lista: ${esc([o.name,o.pack,source(o.chain).name,offerPriceText(o)].filter(Boolean).join(' · '))}</p><a class="source-link" href="${esc(m.url)}" target="_blank" rel="noopener">Se på Oda.no ↗</a></div>`).join('')
+      +(c.unmatched.length?`<p class="oda-unmatched"><strong>Ikke funnet på Oda.no (${c.unmatched.length}):</strong> ${c.unmatched.map(o=>esc(o.name)).join(', ')}.</p>`:'')
+      +`<p class="oda-note">Priser sjekket på oda.com${checkedDate?` ${checkedDate}`:''}.${hasWeight?' Vektvarer er regnet som 1 kg/hg.':''} Levering kommer i tillegg, og priser eller utvalg kan ha endret seg.</p>`;
+    icons();$('#oda-dialog').showModal();
+  }
   function renderList(){
     for(const el of [$('#nav-count'),$('#reader-nav-count')]){el.hidden=!state.saved.length;el.textContent=state.saved.length;}$('#list-count').textContent=`${state.saved.length} varer`;$('[data-action="share"]').disabled=!state.saved.length&&!state.note.trim();$('#clear-list').disabled=!state.saved.length;if(state.note||noteOpen){$('#list-note').hidden=false;$('#note-toggle').hidden=true;if(document.activeElement!==$('#note-text'))$('#note-text').value=state.note;}else{$('#list-note').hidden=true;$('#note-toggle').hidden=false;}
-    $('#shopping-list').innerHTML=data.sources.map(s=>{const offers=state.saved.map(byId).filter(o=>o.chain===s.id);if(!offers.length)return '';return `<section class="list-group"><h2>${esc(s.name)}</h2>${offers.map(o=>`<div class="list-row"><img src="${o.image}" alt=""><div class="list-info"><strong>${esc(o.name)}</strong><p class="subtle">${esc([isOnline(o)?o.shopName:'',o.pack,offerPriceText(o)].filter(Boolean).join(' · '))}${o.member?' · Medlemspris':''}</p>${isOnline(o)?buyLink(o,'source-link'):`<button type="button" class="source-link" data-open="${s.id}" data-page="${o.page}">Se tilbud og vilkår i avisen</button>`}</div><button type="button" class="remove" data-save="${o.id}" aria-label="Fjern ${esc(o.name)}"><i data-lucide="x" aria-hidden="true"></i></button></div>`).join('')}</section>`;}).join('')||'<p class="empty">Fant du noe som frister?<br>Trykk + på et tilbud for å lagre det her.</p>';icons();
+    const savedOffers=state.saved.map(byId).filter(Boolean);
+    let listSum=0,pricedCount=0,unpricedCount=0;
+    for(const o of savedOffers){if(hasPrice(o)){listSum+=o.price;pricedCount++;}else unpricedCount++;}
+    const cmp=odaComparison();
+    const sumHTML=pricedCount?`<div class="list-sum" id="list-sum"><div class="list-sum-row"><span>Sum handleliste</span><strong>ca. ${money(listSum)} kr</strong></div>${unpricedCount?`<small>${unpricedCount} ${unpricedCount===1?'vare':'varer'} uten fast pris ikke medregnet</small>`:''}</div>`:'';
+    const partial=cmp&&cmp.matched.length<cmp.total;
+    const odaHTML=cmp?`<button type="button" class="oda-remark" id="oda-remark" data-action="oda-compare"><div class="oda-remark-main"><div class="oda-remark-top"><span class="oda-mark">oda</span><strong>ca. ${money(cmp.odaSum)} kr</strong></div><small>${partial?`${cmp.matched.length} av ${cmp.total} varer · ${odaDiffText(cmp.diff,cmp.flyerSum)}`:odaDiffText(cmp.diff)} · eks. levering</small></div><i data-lucide="chevron-right" aria-hidden="true"></i></button>`:'';
+    $('#list-summary').innerHTML=(sumHTML||odaHTML)?`<div class="list-summary-card">${sumHTML}${odaHTML}</div>`:'';
+    $('#shopping-list').innerHTML=data.sources.map(s=>{const offers=state.saved.map(byId).filter(o=>o.chain===s.id);if(!offers.length)return '';return `<section class="list-group"><h2>${esc(s.name)}</h2>${offers.map(o=>`<div class="list-row"><img src="${o.image}" alt=""><div class="list-info"><strong>${esc(o.name)}</strong><p class="subtle">${esc([isOnline(o)?o.shopName:'',o.pack].filter(Boolean).join(' · '))}${o.member?' · Medlemspris':''}</p>${isOnline(o)?buyLink(o,'source-link'):`<button type="button" class="source-link" data-open="${s.id}" data-page="${o.page}">Se tilbud og vilkår i avisen</button>`}</div><div class="list-price">${hasPrice(o)?`<strong>${money(o.price)}</strong><small>${esc(o.amount||'kr')}</small>`:`<strong class="is-label">${esc(o.offerLabel)}</strong>`}</div><button type="button" class="remove" data-save="${o.id}" aria-label="Fjern ${esc(o.name)}"><i data-lucide="x" aria-hidden="true"></i></button></div>`).join('')}</section>`;}).join('')||'<p class="empty">Fant du noe som frister?<br>Trykk + på et tilbud for å lagre det her.</p>';icons();
   }
-  function renderView(){for(const name of ['deals','flyers','list']){$('#'+name+'-panel').hidden=state.view!==name;const button=$(`[data-view="${name}"]`);if(state.view===name)button.setAttribute('aria-current','page');else button.removeAttribute('aria-current');}renderOffers();renderFlyers();renderList();}
+  function renderView(){renderLocation();for(const name of ['deals','flyers','list']){$('#'+name+'-panel').hidden=state.view!==name;const button=$(`[data-view="${name}"]`);if(state.view===name)button.setAttribute('aria-current','page');else button.removeAttribute('aria-current');}renderOffers();renderFlyers();renderList();}
   function flyerProduct(offer){
     const [left,top,right,bottom]=offer.bounds;
     return `<button type="button" class="flyer-product" data-product="${offer.id}" data-saved="${state.saved.includes(offer.id)}" aria-label="Vis valg for ${esc(offer.name)}${state.saved.includes(offer.id)?' (i handlelisten)':''}" aria-haspopup="dialog" aria-controls="product-actions" aria-expanded="false" style="left:${left*100}%;top:${top*100}%;width:${(right-left)*100}%;height:${(bottom-top)*100}%"></button>`;
@@ -354,12 +471,12 @@ a.source-link { display:inline; }
   }
   $('#product-sheet').addEventListener('click',event=>{if(event.target===$('#product-sheet'))$('#product-sheet').close();});
   $('#reader').addEventListener('close',()=>{closeQuickActions();if($('#product-sheet').open)$('#product-sheet').close();});
-  function openReader(id,page=1){
-    const s=source(id);if(!s)return;state.reader=id;state.page=Math.max(1,Math.min(Number(page)||1,s.pages));state.zoom=1;pinch=null;tap=null;lastTap=null;
+  function openReader(id,page=1,fromOffer=false){
+    const s=editionFor(id);if(!s)return;state.reader=id;const targetPage=fromOffer?regionalPageFor(s,page):(Number(page)||1);state.page=Math.max(1,Math.min(targetPage,s.pages));state.zoom=1;pinch=null;tap=null;lastTap=null;
     closeQuickActions();
-    $('#reader-title').textContent=s.name;$('#pdf-link').href=s.pdf;$('#pdf-link').hidden=!!window.MatjaktaAndroid||!!s.online||!!s.catalog;/* the Android app doesn't bundle PDFs */$('#pdf-link').setAttribute('aria-label',`Åpne PDF for ${s.name}`);
+    $('#reader-title').textContent=s.name;$('#pdf-link').href=s.pdf||'';$('#pdf-link').hidden=!!window.MatjaktaAndroid||!!s.online||!!s.catalog||!!s.noPdf;/* the Android app doesn't bundle PDFs */$('#pdf-link').setAttribute('aria-label',`Åpne PDF for ${s.name}`);
     $('#reader-pages').style.width='100%';
-    $('#reader-pages').innerHTML=Array.from({length:s.pages},(_,i)=>{const [width,height]=s.pageDimensions[i];const area=offer=>(offer.bounds[2]-offer.bounds[0])*(offer.bounds[3]-offer.bounds[1]);const offers=data.offers.filter(offer=>paperOf(offer)===id&&offer.page===i+1&&offer.bounds).sort((a,b)=>area(b)-area(a));return `<figure class="reader-sheet" data-reader-page="${i+1}"><img class="reader-page" src="${s.pagePath||`assets/${s.id}/`}${String(i+1).padStart(2,'0')}.jpg" width="${width}" height="${height}" loading="lazy" decoding="async" draggable="false" alt="${esc(s.online?s.paperName:s.name)}, ${s.online?'laget av Matjakta':s.catalog?'original katalog fra nettbutikken':'original kundeavis uke 50'}, side ${i+1} av ${s.pages}">${offers.map(flyerProduct).join('')}</figure>`;}).join('');
+    $('#reader-pages').innerHTML=Array.from({length:s.pages},(_,i)=>{const [width,height]=s.pageDimensions[i];const area=offer=>(offer.bounds[2]-offer.bounds[0])*(offer.bounds[3]-offer.bounds[1]);const mappedBasePage=s.pageMap?s.pageMap[String(i+1)]:(i+1);const offers=mappedBasePage?data.offers.filter(offer=>paperOf(offer)===id&&offer.page===mappedBasePage&&offer.bounds).sort((a,b)=>area(b)-area(a)):[];return `<figure class="reader-sheet" data-reader-page="${i+1}"><img class="reader-page" src="${s.pagePath||`assets/${s.id}/`}${String(i+1).padStart(2,'0')}.jpg" width="${width}" height="${height}" loading="lazy" decoding="async" draggable="false" alt="${esc(s.online?s.paperName:s.name)}, ${s.online?'laget av Matjakta':s.catalog?'original katalog fra nettbutikken':'original kundeavis uke 50'}, side ${i+1} av ${s.pages}">${offers.map(flyerProduct).join('')}</figure>`;}).join('');
     syncProductActions();
     updateZoomControls();
     if(!$('#reader').open)$('#reader').showModal();
@@ -371,7 +488,7 @@ a.source-link { display:inline; }
     const sheets=$('#reader-pages').children;let low=0,high=sheets.length-1;
     if(viewport.scrollTop+viewport.clientHeight>=viewport.scrollHeight-2)low=high;
     while(low<high){const mid=Math.ceil((low+high)/2);if(sheets[mid].offsetTop<=marker)low=mid;else high=mid-1;}
-    state.page=low+1;const label=`Side ${state.page} av ${source(state.reader).pages}`;if($('#reader-position').textContent!==label)$('#reader-position').textContent=label;
+    state.page=low+1;const label=`Side ${state.page} av ${editionFor(state.reader).pages}`;if($('#reader-position').textContent!==label)$('#reader-position').textContent=label;
   }
   function updateZoomControls(){}
   function readerAnchor(x,y){
@@ -407,10 +524,32 @@ a.source-link { display:inline; }
   readerViewport.addEventListener('dblclick',event=>{if(event.target.closest('button'))return;event.preventDefault();const r=readerViewport.getBoundingClientRect();setReaderZoom(state.zoom>1?1:2,readerAnchor(event.clientX-r.left,event.clientY-r.top));});
   readerViewport.addEventListener('wheel',event=>{if(!event.ctrlKey)return;event.preventDefault();const r=readerViewport.getBoundingClientRect();setReaderZoom(state.zoom*Math.exp(-event.deltaY*.005),readerAnchor(event.clientX-r.left,event.clientY-r.top));},{passive:false});
   readerViewport.addEventListener('keydown',event=>{if(event.target.closest('button'))return;if(['+','=','-','0'].includes(event.key)){event.preventDefault();if(event.key==='0')zoomBy(1-state.zoom);else zoomBy(event.key==='-'?-.25:.25);}});
-  function showPreferences(){$('#preferences').innerHTML=data.sources.map(s=>`<label class="pref"><span>${esc(s.name)}</span><input type="checkbox" data-preferred="${s.id}" ${state.preferred.includes(s.id)?'checked':''}></label>`).join('');$('#preferences-dialog').showModal();}
+  function showPreferences(){
+    const hasNotif=typeof window.MatjaktaAndroid?.setNotifications==='function';
+    const notifRow=hasNotif?`<label class="pref" style="margin-bottom:6px"><span><strong>Varsler om nye tilbudsaviser</strong><br><small class="subtle">Få beskjed når ukens tilbud er klare</small></span><input type="checkbox" data-notifications="true" ${window.MatjaktaAndroid.notificationsEnabled()?'checked':''}></label>`:'';
+    $('#preferences').innerHTML=notifRow+data.sources.map(s=>`<label class="pref"><span>${esc(s.name)}</span><input type="checkbox" data-preferred="${s.id}" ${state.preferred.includes(s.id)?'checked':''}></label>`).join('');
+    $('#preferences-dialog').showModal();
+  }
+  window.MatjaktaNotificationsChanged=enabled=>{
+    const cb=$('[data-notifications]');if(cb)cb.checked=Boolean(enabled);
+    notify(enabled?'Varsler om nye tilbudsaviser er på':'Varsler er slått av');
+  };
+  window.MatjaktaAndroid?.setRegion?.(state.region);
+  $('#postcode-form').addEventListener('submit',event=>{
+    event.preventDefault();
+    const code=$('#postcode-input').value.trim();
+    const reg=regionForPostcode(code);
+    if(!/^\d{4}$/.test(code)||!reg){$('#postcode-error').textContent='Skriv inn et gyldig 4-sifret norsk postnummer.';$('#postcode-error').hidden=false;return;}
+    if(postcodes&&!postcodes[code]){$('#postcode-error').textContent=`Fant ikke postnummer ${code}. Sjekk at det er et gyldig norsk postnummer.`;$('#postcode-error').hidden=false;return;}
+    $('#postcode-error').hidden=true;
+    setLocation(reg,code);
+  });
   $('#search').addEventListener('input',event=>{state.query=event.target.value;renderOffers();});
   let scrollFrame=null;$('#reader-viewport').addEventListener('scroll',()=>{if(scrollFrame!==null)return;scrollFrame=requestAnimationFrame(()=>{scrollFrame=null;updateReaderPosition();});},{passive:true});
-  document.addEventListener('change',event=>{const id=event.target.dataset.preferred;if(!id)return;state.preferred=event.target.checked?[...new Set([...state.preferred,id])]:state.preferred.filter(x=>x!==id);if(!state.preferred.includes(state.chain))state.chain='all';persist();renderView();});
+  document.addEventListener('change',event=>{
+    if(event.target.dataset.notifications){window.MatjaktaAndroid?.setNotifications?.(event.target.checked);return;}
+    const id=event.target.dataset.preferred;if(!id)return;state.preferred=event.target.checked?[...new Set([...state.preferred,id])]:state.preferred.filter(x=>x!==id);if(!state.preferred.includes(state.chain))state.chain='all';persist();renderView();
+  });
   document.addEventListener('click',event=>{
     const b=event.target.closest('button');if(!b)return;
     if(b.dataset.close){if(b.dataset.close==='product-actions')closeQuickActions();else $('#'+b.dataset.close).close();return;}
@@ -421,10 +560,11 @@ a.source-link { display:inline; }
     if(b.dataset.category){state.category=b.dataset.category;state.query='';$('#search').value='';renderOffers();return;}
     const saveId=b.dataset.save||b.dataset.quickSave||b.dataset.productSave;
     if(saveId&&byId(saveId)){const existed=state.saved.includes(saveId);state.saved=existed?state.saved.filter(x=>x!==saveId):[...state.saved,saveId];persist();renderView();syncProductActions();if(b.dataset.quickSave)closeQuickActions();notify(`${byId(saveId).name} ${existed?'fjernet':'lagt til'}`);return;}
+    if(b.dataset.region){setLocation(b.dataset.region,'');return;}
     if(b.dataset.productInfo){showProduct(b.dataset.productInfo);return;}
-    if(b.dataset.productSource){const offer=byId(b.dataset.productSource);if(offer){$('#product-sheet').close();openReader(paperOf(offer),offer.page);}return;}
-    if(b.dataset.open){openReader(b.dataset.open,b.dataset.page);return;}
-    switch(b.dataset.action){case 'online-shelf':state.chain='online';state.category='all';state.query='';$('#search').value='';setView('deals');window.scrollTo({top:0,behavior:'instant'});break;case 'share':shareList();break;case 'save-shared':saveShared();break;case 'note':noteOpen=true;renderList();$('#note-text').focus();break;case 'clear-note':state.note='';noteOpen=false;$('#note-text').value='';persist();renderList();break;case 'clear-list':if(state.saved.length&&confirm(`Tømme handlelisten? ${state.saved.length} varer fjernes.`)){state.saved=[];persist();renderView();syncProductActions();notify('Handlelisten er tømt');}break;case 'area':$('#area-dialog').showModal();break;case 'preferences':showPreferences();break;case 'clear':state.query='';$('#search').value='';renderOffers();$('#search').focus();break;case 'zoom-in':zoomBy(.25);break;case 'zoom-out':zoomBy(-.25);break;case 'zoom-reset':zoomBy(1-state.zoom);break;}
+    if(b.dataset.productSource){const offer=byId(b.dataset.productSource);if(offer){$('#product-sheet').close();openReader(paperOf(offer),offer.page,true);}return;}
+    if(b.dataset.open){openReader(b.dataset.open,b.dataset.page,!b.classList.contains('publication'));return;}
+    switch(b.dataset.action){case 'oda-compare':showOdaDialog();break;case 'online-shelf':state.chain='online';state.category='all';state.query='';$('#search').value='';setView('deals');window.scrollTo({top:0,behavior:'instant'});break;case 'share':shareList();break;case 'save-shared':saveShared();break;case 'note':noteOpen=true;renderList();$('#note-text').focus();break;case 'clear-note':state.note='';noteOpen=false;$('#note-text').value='';persist();renderList();break;case 'clear-list':if(state.saved.length&&confirm(`Tømme handlelisten? ${state.saved.length} varer fjernes.`)){state.saved=[];persist();renderView();syncProductActions();notify('Handlelisten er tømt');}break;case 'area':showAreaDialog();break;case 'preferences':showPreferences();break;case 'clear':state.query='';$('#search').value='';renderOffers();$('#search').focus();break;case 'zoom-in':zoomBy(.25);break;case 'zoom-out':zoomBy(-.25);break;case 'zoom-reset':zoomBy(1-state.zoom);break;}
   });
   /* Android/browser back button: every open dialog and every non-home tab gets one history
      entry, so Back closes the top overlay, then returns to Utvalgte tilbud, and only then leaves. */
