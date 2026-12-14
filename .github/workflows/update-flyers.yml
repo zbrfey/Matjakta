@@ -15,6 +15,11 @@ on:
         required: false
         default: false
         type: boolean
+      send_notification:
+        description: "Force sending an FCM push notification to weekly_flyers"
+        required: false
+        default: false
+        type: boolean
   push:
     branches: [main]
 
@@ -30,6 +35,10 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    outputs:
+      changed: ${{ steps.diff.outputs.changed }}
+      changed_chains: ${{ steps.diff.outputs.changed_chains }}
+      week: ${{ steps.diff.outputs.week }}
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -60,6 +69,10 @@ jobs:
             python scripts/refresh-all.py
           fi
 
+      - name: Check if any flyers changed since last deploy
+        id: diff
+        run: python scripts/notify-fcm.py --check-changes https://zbrfey.github.io/Matjakta/sources.json
+
       - name: Verify app with browser tests
         run: npm test
 
@@ -84,3 +97,28 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+
+  notify:
+    needs: [build, deploy]
+    if: ${{ needs.build.outputs.changed == 'true' || inputs.send_notification == true }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install notification dependencies
+        run: pip install requests google-auth
+
+      - name: Send Firebase push notification to weekly_flyers
+        env:
+          FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+        run: |
+          python scripts/notify-fcm.py --send \
+            --chains "${{ needs.build.outputs.changed_chains }}" \
+            --week "${{ needs.build.outputs.week }}"

@@ -12,6 +12,7 @@ import android.webkit.JavascriptInterface
 import android.webkit.WebChromeClient
 import android.webkit.WebResourceRequest
 import android.webkit.WebResourceResponse
+import android.webkit.WebSettings
 import android.webkit.WebView
 import android.view.ViewGroup.LayoutParams.MATCH_PARENT
 import android.widget.FrameLayout
@@ -24,6 +25,7 @@ import androidx.core.content.ContextCompat
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
 import androidx.core.view.updatePadding
+import androidx.webkit.WebResourceErrorCompat
 import androidx.webkit.WebViewAssetLoader
 import androidx.webkit.WebViewClientCompat
 import com.google.firebase.messaging.FirebaseMessaging
@@ -65,6 +67,7 @@ class MainActivity : ComponentActivity() {
             setBackgroundColor(Color.WHITE)
             settings.javaScriptEnabled = true
             settings.domStorageEnabled = true
+            settings.cacheMode = WebSettings.LOAD_DEFAULT
             // The flyer reader does its own pinch-zoom in JavaScript.
             settings.setSupportZoom(false)
             settings.builtInZoomControls = false
@@ -106,7 +109,16 @@ class MainActivity : ComponentActivity() {
         if (savedInstanceState != null) {
             webView.restoreState(savedInstanceState)
         } else {
-            webView.loadUrl(APP_URL)
+            webView.loadUrl(HOSTED_URL)
+        }
+    }
+
+    override fun onNewIntent(intent: Intent) {
+        super.onNewIntent(intent)
+        setIntent(intent)
+        // Reload hosted flyers when opened from a push notification.
+        if (::webView.isInitialized) {
+            webView.loadUrl(HOSTED_URL)
         }
     }
 
@@ -124,13 +136,37 @@ class MainActivity : ComponentActivity() {
         private val assetLoader: WebViewAssetLoader,
     ) : WebViewClientCompat() {
         override fun shouldInterceptRequest(view: WebView, request: WebResourceRequest): WebResourceResponse? =
-            assetLoader.shouldInterceptRequest(request.url)
+            if (request.url.host == WebViewAssetLoader.DEFAULT_DOMAIN) {
+                assetLoader.shouldInterceptRequest(request.url)
+            } else {
+                null
+            }
 
-        // Links to other sites (e.g. a chain's source page) open in the browser.
+        // Keep hosted Matjakta pages and offline bundled pages in the WebView; open external links in browser.
         override fun shouldOverrideUrlLoading(view: WebView, request: WebResourceRequest): Boolean {
-            if (request.url.host == WebViewAssetLoader.DEFAULT_DOMAIN) return false
+            val host = request.url.host
+            val path = request.url.path ?: ""
+            if (host == WebViewAssetLoader.DEFAULT_DOMAIN) return false
+            if (host == HOSTED_HOST && path.startsWith(HOSTED_PATH_PREFIX)) return false
             runCatching { startActivity(Intent(Intent.ACTION_VIEW, request.url)) }
             return true
+        }
+
+        // Fall back to the APK-bundled offline copy if the hosted site is unreachable.
+        override fun onReceivedError(view: WebView, request: WebResourceRequest, error: WebResourceErrorCompat) {
+            if (request.isForMainFrame && request.url.host == HOSTED_HOST) {
+                view.loadUrl(OFFLINE_URL)
+            }
+        }
+
+        override fun onReceivedHttpError(
+            view: WebView,
+            request: WebResourceRequest,
+            errorResponse: WebResourceResponse,
+        ) {
+            if (request.isForMainFrame && request.url.host == HOSTED_HOST && errorResponse.statusCode >= 500) {
+                view.loadUrl(OFFLINE_URL)
+            }
         }
     }
 
@@ -201,7 +237,10 @@ class MainActivity : ComponentActivity() {
     }
 
     private companion object {
-        const val APP_URL = "https://" + WebViewAssetLoader.DEFAULT_DOMAIN + "/assets/www/index.html"
+        const val HOSTED_HOST = "zbrfey.github.io"
+        const val HOSTED_PATH_PREFIX = "/Matjakta"
+        const val HOSTED_URL = "https://$HOSTED_HOST$HOSTED_PATH_PREFIX/"
+        const val OFFLINE_URL = "https://" + WebViewAssetLoader.DEFAULT_DOMAIN + "/assets/www/index.html"
         const val PREF_NOTIF_ENABLED = "notif_enabled"
         const val PREF_REGION = "region"
         const val TOPIC_WEEKLY = "weekly_flyers"

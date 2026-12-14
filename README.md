@@ -33,6 +33,14 @@ The tests open `app/index.html` directly and auto-detect Google Chrome on Window
 
 To enable it on GitHub: push this repository, then go to **Settings → Pages → Build and deployment → Source** and select **GitHub Actions**.
 
+### Push notifications (Firebase Cloud Messaging)
+
+After each deploy, the workflow checks whether any chain published a new weekly flyer compared to the previous live `sources.json`. When new flyers are detected (or when triggered manually with `send_notification`), `scripts/notify-fcm.py` sends an FCM HTTP v1 push to the `weekly_flyers` topic subscribed by the Android app.
+
+To activate push notifications:
+1. In Firebase Console (**Project Settings → Service accounts**), click **Generate new private key** to download the service account JSON.
+2. In GitHub (**Settings → Secrets and variables → Actions**), add a repository secret named `FIREBASE_SERVICE_ACCOUNT` containing that JSON.
+
 ## Android app
 
 `android/` is a small native wrapper: a WebView that serves the built web app from
