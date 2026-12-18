@@ -4,3 +4,6 @@ __pycache__/
 # Screenshots written by the test scripts
 app/app-*.png
 app/coverage-catalog/*-controls-mobile.png
+# Local Google Cloud / Firebase service account keys (never commit)
+dashboard-progress-*.json
+*firebase-adminsdk*.json

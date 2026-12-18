@@ -14,7 +14,7 @@ android {
         applicationId = "no.matjakta.app"
         minSdk = 26
         targetSdk = 36
-        versionCode = 1
+        versionCode = (project.findProperty("versionCode") as String?)?.toIntOrNull() ?: 1
         versionName = "0.1.0"
     }
 
