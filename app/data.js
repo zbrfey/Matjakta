@@ -1,5 +1,5 @@
 window.MATKUPP_DATA = {
-  "retrieved": "2026-12-14",
+  "retrieved": "2026-12-18",
   "area": "Oslo / Østlandet",
   "sources": [
     {
@@ -503,10 +503,10 @@ window.MATKUPP_DATA = {
       "name": "SPAR / EUROSPAR",
       "label": "SPAR",
       "region": "Riksutgave · Uke 51",
-      "dates": "13.–20. des.",
+      "dates": "16.–20. des.",
       "ends": "2026-12-20",
       "color": "#d30d20",
-      "pages": 31,
+      "pages": 32,
       "cover": "assets/spar/cover.jpg",
       "pageDimensions": [
         [
@@ -632,13 +632,17 @@ window.MATKUPP_DATA = {
         [
           1049,
           1500
+        ],
+        [
+          1049,
+          1500
         ]
       ],
-      "catalogId": "I93MFNEc",
+      "catalogId": "Usp84N1S",
       "source": "https://spar.no/kundeavis/",
-      "publication": "https://api.etilbudsavis.dk/v2/catalogs/I93MFNEc",
+      "publication": "https://api.etilbudsavis.dk/v2/catalogs/Usp84N1S",
       "pdf": "pdfs/spar.pdf",
-      "format": "PDF satt sammen av 31 avissider fra ukens kundeavis."
+      "format": "PDF satt sammen av 32 avissider fra ukens kundeavis."
     }
   ],
   "offers": [
@@ -677,10 +681,10 @@ window.MATKUPP_DATA = {
       "note": "Pris fra ukens kundeavis.",
       "amount": "kr/pk",
       "bounds": [
-        0.655,
-        0.595,
+        0.65,
+        0.59,
         0.978,
-        0.935
+        0.93
       ],
       "image": "assets/offers/kiwi-KR2PsAkrMQUG6fxo.jpg"
     },
@@ -698,9 +702,9 @@ window.MATKUPP_DATA = {
       "note": "Pris fra ukens kundeavis.",
       "amount": "kr/kg",
       "bounds": [
-        0.536,
-        0.589,
-        0.945,
+        0.52,
+        0.581,
+        0.953,
         0.938
       ],
       "image": "assets/offers/extra-PWXqYGe4Q61UgyeX.jpg"
@@ -727,7 +731,7 @@ window.MATKUPP_DATA = {
       "image": "assets/offers/meny-nwFicOwv82IjrnIf.jpg"
     },
     {
-      "id": "spar-uFgzpJ1ZPZz4swgJ",
+      "id": "spar-G2JFtJYI2Lxn2gri",
       "chain": "spar",
       "name": "Tynnribbe",
       "brand": "",
@@ -735,17 +739,17 @@ window.MATKUPP_DATA = {
       "price": 109.0,
       "unitPrice": "109,00 kr/kg",
       "category": "dinner",
-      "page": 1,
+      "page": 2,
       "ends": "20. des.",
       "note": "Pris fra ukens kundeavis.",
       "amount": "kr/kg",
       "bounds": [
-        0.06,
-        0.33,
-        0.52,
+        0.05,
+        0.34,
+        0.51,
         0.63
       ],
-      "image": "assets/offers/spar-uFgzpJ1ZPZz4swgJ.jpg"
+      "image": "assets/offers/spar-G2JFtJYI2Lxn2gri.jpg"
     },
     {
       "id": "rema-xNLconxsD4tjhQRc",
@@ -783,9 +787,9 @@ window.MATKUPP_DATA = {
       "amount": "kr/kg",
       "bounds": [
         0.02,
-        0.245,
-        0.35,
-        0.678
+        0.242,
+        0.366,
+        0.688
       ],
       "image": "assets/offers/kiwi-vr3uEGnwga7x0YRy.jpg"
     },
@@ -803,10 +807,10 @@ window.MATKUPP_DATA = {
       "note": "Pris fra ukens kundeavis.",
       "amount": "kr/kg",
       "bounds": [
-        0.052,
-        0.185,
-        0.505,
-        0.589
+        0.036,
+        0.177,
+        0.521,
+        0.597
       ],
       "image": "assets/offers/extra-SKLVK2KTMBFSjEFY.jpg"
     },
@@ -832,46 +836,46 @@ window.MATKUPP_DATA = {
       "image": "assets/offers/meny-B1nv5WdbEK1iOhpx.jpg"
     },
     {
-      "id": "spar-8qfXia4AWmGtRK47",
+      "id": "spar-pmISBJStv5jWZMPE",
       "chain": "spar",
-      "name": "Røkt ørret, 100 g",
+      "name": "Røkt ørret",
       "brand": "",
       "pack": "Pr. hg",
       "price": 53.13,
       "unitPrice": "531,30 kr/kg",
       "category": "dinner",
-      "page": 3,
+      "page": 4,
       "ends": "20. des.",
       "note": "Pris fra ukens kundeavis.",
       "amount": "kr/hg",
       "bounds": [
         0.64,
         0.49,
-        0.94,
-        0.74
+        0.95,
+        0.73
       ],
-      "image": "assets/offers/spar-8qfXia4AWmGtRK47.jpg"
+      "image": "assets/offers/spar-pmISBJStv5jWZMPE.jpg"
     },
     {
-      "id": "rema-urLGoU7fE_WFhyw6",
+      "id": "rema-U1iDYfu_Db-weJq4",
       "chain": "rema",
-      "name": "Risgrøt",
+      "name": "Meierismør",
       "brand": "",
-      "pack": "970 g",
-      "price": 29.9,
-      "unitPrice": "30,82 kr/kg",
+      "pack": "500 g",
+      "price": 44.9,
+      "unitPrice": "89,80 kr/kg",
       "category": "dinner",
       "page": 4,
       "ends": "19. des.",
       "note": "Pris fra ukens kundeavis.",
       "amount": "kr/pk",
       "bounds": [
-        0.645,
-        0.23,
-        0.945,
+        0.165,
+        0.485,
+        0.63,
         0.655
       ],
-      "image": "assets/offers/rema-urLGoU7fE_WFhyw6.jpg"
+      "image": "assets/offers/rema-U1iDYfu_Db-weJq4.jpg"
     },
     {
       "id": "kiwi-ISXlhuIQXoPSSXrL",
@@ -888,9 +892,9 @@ window.MATKUPP_DATA = {
       "amount": "kr/kg",
       "bounds": [
         0.02,
-        0.693,
-        0.35,
-        0.935
+        0.68,
+        0.366,
+        0.93
       ],
       "image": "assets/offers/kiwi-ISXlhuIQXoPSSXrL.jpg"
     },
@@ -908,9 +912,9 @@ window.MATKUPP_DATA = {
       "note": "Pris fra ukens kundeavis.",
       "amount": "kr/kg",
       "bounds": [
-        0.076,
-        0.563,
-        0.509,
+        0.068,
+        0.555,
+        0.525,
         0.938
       ],
       "image": "assets/offers/extra-To09oK5h_1TOi5uS.jpg"
@@ -937,7 +941,7 @@ window.MATKUPP_DATA = {
       "image": "assets/offers/meny-n7KXSFpjBG-0yid5.jpg"
     },
     {
-      "id": "spar-k8scv1RZhS85YFfI",
+      "id": "spar-_BAeGXC4sjyxrHFA",
       "chain": "spar",
       "name": "Lutefisk",
       "brand": "",
@@ -945,59 +949,59 @@ window.MATKUPP_DATA = {
       "price": 189.0,
       "unitPrice": "189,00 kr/kg",
       "category": "dinner",
-      "page": 7,
+      "page": 8,
       "ends": "20. des.",
       "note": "Pris fra ukens kundeavis.",
       "amount": "kr/kg",
       "bounds": [
-        0.06,
-        0.43,
-        0.49,
-        0.91
+        0.063,
+        0.435,
+        0.485,
+        0.906
       ],
-      "image": "assets/offers/spar-k8scv1RZhS85YFfI.jpg"
+      "image": "assets/offers/spar-_BAeGXC4sjyxrHFA.jpg"
     },
     {
-      "id": "rema-U1iDYfu_Db-weJq4",
+      "id": "rema-urLGoU7fE_WFhyw6",
       "chain": "rema",
-      "name": "Meierismør",
+      "name": "Risgrøt",
       "brand": "",
-      "pack": "500 g",
-      "price": 44.9,
-      "unitPrice": "89,80 kr/kg",
+      "pack": "970 g",
+      "price": 29.9,
+      "unitPrice": "30,82 kr/kg",
       "category": "dinner",
       "page": 4,
       "ends": "19. des.",
       "note": "Pris fra ukens kundeavis.",
       "amount": "kr/pk",
       "bounds": [
-        0.165,
-        0.485,
-        0.63,
+        0.645,
+        0.23,
+        0.945,
         0.655
       ],
-      "image": "assets/offers/rema-U1iDYfu_Db-weJq4.jpg"
+      "image": "assets/offers/rema-urLGoU7fE_WFhyw6.jpg"
     },
     {
-      "id": "kiwi-wApgL2BDcIndc4zC",
+      "id": "kiwi-f8N8Wf-TeMGIit-w",
       "chain": "kiwi",
       "name": "Tynnribbe Svin",
       "brand": "",
       "pack": "Pr. kg",
-      "price": 199.0,
-      "unitPrice": "199,00 kr/kg",
+      "price": 89.0,
+      "unitPrice": "89,00 kr/kg",
       "category": "dinner",
       "page": 2,
       "ends": "20. des.",
       "note": "Pris fra ukens kundeavis.",
       "amount": "kr/kg",
       "bounds": [
-        0.02,
-        0.28,
-        0.35,
-        0.6
+        0.66,
+        0.61,
+        0.98,
+        0.94
       ],
-      "image": "assets/offers/kiwi-wApgL2BDcIndc4zC.jpg"
+      "image": "assets/offers/kiwi-f8N8Wf-TeMGIit-w.jpg"
     },
     {
       "id": "extra-MRslufaXWGberkQ1",
@@ -1013,7 +1017,7 @@ window.MATKUPP_DATA = {
       "note": "Pris fra ukens kundeavis.",
       "amount": "kr/kg",
       "bounds": [
-        0.538,
+        0.522,
         0.196,
         0.952,
         0.589
@@ -1042,7 +1046,7 @@ window.MATKUPP_DATA = {
       "image": "assets/offers/meny-Se_XJg8_4WappZ3A.jpg"
     },
     {
-      "id": "spar-g5dmWAZjLskt6Pwa",
+      "id": "spar-h5sP1oVf470DDQJH",
       "chain": "spar",
       "name": "Medisterdeig",
       "brand": "",
@@ -1050,17 +1054,122 @@ window.MATKUPP_DATA = {
       "price": 39.9,
       "unitPrice": "99,75 kr/kg",
       "category": "dinner",
-      "page": 7,
+      "page": 8,
+      "ends": "20. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/pk",
+      "bounds": [
+        0.064,
+        0.044,
+        0.555,
+        0.422
+      ],
+      "image": "assets/offers/spar-h5sP1oVf470DDQJH.jpg"
+    },
+    {
+      "id": "rema-ts7dvZ0LXWmDlVUE",
+      "chain": "rema",
+      "name": "Urtemarinert Ytrefilet av Svin",
+      "brand": "",
+      "pack": "400 g",
+      "price": 69.9,
+      "unitPrice": "174,75 kr/kg",
+      "category": "dinner",
+      "page": 6,
+      "ends": "19. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/pk",
+      "bounds": [
+        0.06,
+        0.3,
+        0.36,
+        0.57
+      ],
+      "image": "assets/offers/rema-ts7dvZ0LXWmDlVUE.jpg"
+    },
+    {
+      "id": "kiwi-fVT4XD3jw3Tsy0n5",
+      "chain": "kiwi",
+      "name": "Tynnribbe Svin",
+      "brand": "",
+      "pack": "Pr. kg",
+      "price": 119.0,
+      "unitPrice": "119,00 kr/kg",
+      "category": "dinner",
+      "page": 2,
+      "ends": "20. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/kg",
+      "bounds": [
+        0.33,
+        0.62,
+        0.66,
+        0.94
+      ],
+      "image": "assets/offers/kiwi-fVT4XD3jw3Tsy0n5.jpg"
+    },
+    {
+      "id": "extra-tsdODfe1FoOZ0Oja",
+      "chain": "extra",
+      "name": "Toro Geisha grøtris",
+      "brand": "",
+      "pack": "800 g",
+      "price": 14.9,
+      "unitPrice": "18,62 kr/kg",
+      "category": "dinner",
+      "page": 3,
       "ends": "20. des.",
       "note": "Pris fra ukens kundeavis.",
       "amount": "kr/pk",
       "bounds": [
         0.06,
-        0.04,
-        0.56,
-        0.43
+        0.2,
+        0.51,
+        0.465
       ],
-      "image": "assets/offers/spar-g5dmWAZjLskt6Pwa.jpg"
+      "image": "assets/offers/extra-tsdODfe1FoOZ0Oja.jpg"
+    },
+    {
+      "id": "meny-oqKY3CTEomgSgomE",
+      "chain": "meny",
+      "name": "Røkt Laks/ørret",
+      "brand": "",
+      "pack": "2 x 100 g",
+      "price": 99.0,
+      "unitPrice": "495,00 kr/kg",
+      "category": "dinner",
+      "page": 3,
+      "ends": "19. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/pk",
+      "bounds": [
+        0.033,
+        0.134,
+        0.339,
+        0.34
+      ],
+      "image": "assets/offers/meny-oqKY3CTEomgSgomE.jpg"
+    },
+    {
+      "id": "spar-L0NtLsno8vYxuKM9",
+      "chain": "spar",
+      "name": "Lutefisk",
+      "brand": "",
+      "pack": "Pr. kg",
+      "price": 229.0,
+      "unitPrice": "229,00 kr/kg",
+      "category": "dinner",
+      "page": 8,
+      "ends": "20. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/kg",
+      "bounds": [
+        0.518,
+        0.435,
+        0.932,
+        0.906
+      ],
+      "image": "assets/offers/spar-L0NtLsno8vYxuKM9.jpg"
     },
     {
       "id": "rema-ckpRd76efVomFu6O",
@@ -1099,115 +1208,10 @@ window.MATKUPP_DATA = {
       "bounds": [
         0.02,
         0.61,
-        0.34,
-        0.95
+        0.33,
+        0.94
       ],
       "image": "assets/offers/kiwi-RQwcoYlBtTc-cxnC.jpg"
-    },
-    {
-      "id": "extra-tsdODfe1FoOZ0Oja",
-      "chain": "extra",
-      "name": "Toro Geisha grøtris",
-      "brand": "",
-      "pack": "800 g",
-      "price": 14.9,
-      "unitPrice": "18,62 kr/kg",
-      "category": "dinner",
-      "page": 3,
-      "ends": "20. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/pk",
-      "bounds": [
-        0.06,
-        0.2,
-        0.51,
-        0.465
-      ],
-      "image": "assets/offers/extra-tsdODfe1FoOZ0Oja.jpg"
-    },
-    {
-      "id": "meny-BgEokKyye73n7E0B",
-      "chain": "meny",
-      "name": "Kjøttpålegg",
-      "brand": "",
-      "pack": "250 g",
-      "price": 54.9,
-      "unitPrice": "219,60 kr/kg",
-      "category": "dinner",
-      "page": 3,
-      "ends": "19. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/pk",
-      "bounds": [
-        0.66,
-        0.575,
-        0.967,
-        0.78
-      ],
-      "image": "assets/offers/meny-BgEokKyye73n7E0B.jpg"
-    },
-    {
-      "id": "spar-1DGpJZS9IAjZsBw6",
-      "chain": "spar",
-      "name": "Lutefisk",
-      "brand": "",
-      "pack": "Pr. kg",
-      "price": 229.0,
-      "unitPrice": "229,00 kr/kg",
-      "category": "dinner",
-      "page": 7,
-      "ends": "20. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/kg",
-      "bounds": [
-        0.51,
-        0.43,
-        0.94,
-        0.91
-      ],
-      "image": "assets/offers/spar-1DGpJZS9IAjZsBw6.jpg"
-    },
-    {
-      "id": "rema-ts7dvZ0LXWmDlVUE",
-      "chain": "rema",
-      "name": "Urtemarinert Ytrefilet av Svin",
-      "brand": "",
-      "pack": "400 g",
-      "price": 69.9,
-      "unitPrice": "174,75 kr/kg",
-      "category": "dinner",
-      "page": 6,
-      "ends": "19. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/pk",
-      "bounds": [
-        0.06,
-        0.3,
-        0.36,
-        0.57
-      ],
-      "image": "assets/offers/rema-ts7dvZ0LXWmDlVUE.jpg"
-    },
-    {
-      "id": "kiwi-Fzd8TtMzqMgUjM29",
-      "chain": "kiwi",
-      "name": "Tynnribbe Svin",
-      "brand": "",
-      "pack": "Pr. kg",
-      "price": 57.0,
-      "unitPrice": "57,00 kr/kg",
-      "category": "dinner",
-      "page": 2,
-      "ends": "20. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/kg",
-      "bounds": [
-        0.66,
-        0.26,
-        0.98,
-        0.6
-      ],
-      "image": "assets/offers/kiwi-Fzd8TtMzqMgUjM29.jpg"
     },
     {
       "id": "extra-9cu4tmgJlawzfg6W",
@@ -1231,46 +1235,46 @@ window.MATKUPP_DATA = {
       "image": "assets/offers/extra-9cu4tmgJlawzfg6W.jpg"
     },
     {
-      "id": "meny-oqKY3CTEomgSgomE",
+      "id": "meny-6RCEvSR8vYlOR55F",
       "chain": "meny",
-      "name": "Røkt Laks/ørret",
+      "name": "Garnviks Laks",
       "brand": "",
-      "pack": "2 x 100 g",
-      "price": 99.0,
-      "unitPrice": "495,00 kr/kg",
+      "pack": "200 g",
+      "price": 129.0,
+      "unitPrice": "645,00 kr/kg",
       "category": "dinner",
       "page": 3,
       "ends": "19. des.",
       "note": "Pris fra ukens kundeavis.",
       "amount": "kr/pk",
       "bounds": [
-        0.033,
+        0.346,
         0.134,
-        0.339,
-        0.34
+        0.655,
+        0.339
       ],
-      "image": "assets/offers/meny-oqKY3CTEomgSgomE.jpg"
+      "image": "assets/offers/meny-6RCEvSR8vYlOR55F.jpg"
     },
     {
-      "id": "spar-_EWA6-mabkHkUPtr",
+      "id": "spar-jmNAQkr2Ig7bkW9u",
       "chain": "spar",
-      "name": "Biffburger/kyllingburger",
+      "name": "Nygrillet ribbe",
       "brand": "",
-      "pack": "100–120 g",
-      "price": 64.9,
-      "unitPrice": "649,00 kr/kg",
+      "pack": "Pr. hg",
+      "price": 34.9,
+      "unitPrice": "349,00 kr/kg",
       "category": "dinner",
-      "page": 10,
+      "page": 11,
       "ends": "20. des.",
       "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/pk",
+      "amount": "kr/hg",
       "bounds": [
-        0.048,
-        0.51,
-        0.752,
-        0.922
+        0.03,
+        0.03,
+        0.97,
+        0.49
       ],
-      "image": "assets/offers/spar-_EWA6-mabkHkUPtr.jpg"
+      "image": "assets/offers/spar-jmNAQkr2Ig7bkW9u.jpg"
     },
     {
       "id": "rema-LrJ7aXDcEvvK6fWX",
@@ -1294,25 +1298,25 @@ window.MATKUPP_DATA = {
       "image": "assets/offers/rema-LrJ7aXDcEvvK6fWX.jpg"
     },
     {
-      "id": "kiwi-fVT4XD3jw3Tsy0n5",
+      "id": "kiwi-wApgL2BDcIndc4zC",
       "chain": "kiwi",
       "name": "Tynnribbe Svin",
       "brand": "",
       "pack": "Pr. kg",
-      "price": 119.0,
-      "unitPrice": "119,00 kr/kg",
+      "price": 199.0,
+      "unitPrice": "199,00 kr/kg",
       "category": "dinner",
       "page": 2,
       "ends": "20. des.",
       "note": "Pris fra ukens kundeavis.",
       "amount": "kr/kg",
       "bounds": [
+        0.02,
+        0.28,
         0.33,
-        0.62,
-        0.67,
-        0.95
+        0.6
       ],
-      "image": "assets/offers/kiwi-fVT4XD3jw3Tsy0n5.jpg"
+      "image": "assets/offers/kiwi-wApgL2BDcIndc4zC.jpg"
     },
     {
       "id": "extra-HYzp_E3S757sRf-A",
@@ -1336,46 +1340,46 @@ window.MATKUPP_DATA = {
       "image": "assets/offers/extra-HYzp_E3S757sRf-A.jpg"
     },
     {
-      "id": "meny-6RCEvSR8vYlOR55F",
+      "id": "meny-6Wn6rWJiPcgHSro4",
       "chain": "meny",
-      "name": "Garnviks Laks",
+      "name": "Nystekt Grovt Fransk Solsikkebrød",
       "brand": "",
-      "pack": "200 g",
-      "price": 129.0,
-      "unitPrice": "645,00 kr/kg",
+      "pack": "700 g",
+      "price": 35.0,
+      "unitPrice": "50,00 kr/kg",
       "category": "dinner",
       "page": 3,
       "ends": "19. des.",
       "note": "Pris fra ukens kundeavis.",
       "amount": "kr/pk",
       "bounds": [
-        0.346,
-        0.134,
+        0.033,
+        0.356,
         0.655,
-        0.339
+        0.555
       ],
-      "image": "assets/offers/meny-6RCEvSR8vYlOR55F.jpg"
+      "image": "assets/offers/meny-6Wn6rWJiPcgHSro4.jpg"
     },
     {
-      "id": "spar-9cSIX5m6i6J9e_mZ",
+      "id": "spar-FDMsY-vjEozV9EDo",
       "chain": "spar",
-      "name": "Nygrillet ribbe",
+      "name": "Biffburger/kyllingburger",
       "brand": "",
-      "pack": "Pr. hg",
-      "price": 34.9,
-      "unitPrice": "349,00 kr/kg",
+      "pack": "100–120 g",
+      "price": 64.9,
+      "unitPrice": "649,00 kr/kg",
       "category": "dinner",
-      "page": 10,
+      "page": 11,
       "ends": "20. des.",
       "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/hg",
+      "amount": "kr/pk",
       "bounds": [
-        0.034,
-        0.037,
-        0.965,
-        0.49
+        0.03,
+        0.51,
+        0.72,
+        0.93
       ],
-      "image": "assets/offers/spar-9cSIX5m6i6J9e_mZ.jpg"
+      "image": "assets/offers/spar-FDMsY-vjEozV9EDo.jpg"
     },
     {
       "id": "rema-d7SGC5OZ8tnNWrmM",
@@ -1414,7 +1418,7 @@ window.MATKUPP_DATA = {
       "bounds": [
         0.34,
         0.26,
-        0.67,
+        0.66,
         0.6
       ],
       "image": "assets/offers/kiwi-AfCHBhPhV_Ae7rJ-.jpg"
@@ -1441,256 +1445,46 @@ window.MATKUPP_DATA = {
       "image": "assets/offers/extra-5YlMUq0LCPvasbIz.jpg"
     },
     {
-      "id": "meny-6Wn6rWJiPcgHSro4",
+      "id": "meny-BgEokKyye73n7E0B",
       "chain": "meny",
-      "name": "Nystekt Grovt Fransk Solsikkebrød",
+      "name": "Kjøttpålegg",
       "brand": "",
-      "pack": "700 g",
-      "price": 35.0,
-      "unitPrice": "50,00 kr/kg",
+      "pack": "250 g",
+      "price": 54.9,
+      "unitPrice": "219,60 kr/kg",
       "category": "dinner",
       "page": 3,
       "ends": "19. des.",
       "note": "Pris fra ukens kundeavis.",
       "amount": "kr/pk",
       "bounds": [
-        0.033,
-        0.356,
-        0.655,
-        0.555
+        0.66,
+        0.575,
+        0.967,
+        0.78
       ],
-      "image": "assets/offers/meny-6Wn6rWJiPcgHSro4.jpg"
+      "image": "assets/offers/meny-BgEokKyye73n7E0B.jpg"
     },
     {
-      "id": "spar-WtL3tpUE4FyEsNTB",
+      "id": "spar-_SaPGspwVTjZ-UGB",
       "chain": "spar",
-      "name": "Brus fra Coca-Cola/Farris/Frus/Bris/Imsdal, et utvalg",
+      "name": "Drikke til burgeren",
       "brand": "",
       "pack": "0,5 l",
       "price": 19.9,
       "unitPrice": "39,80 kr/l",
       "category": "dinner",
-      "page": 10,
+      "page": 11,
       "ends": "20. des.",
       "note": "Pris fra ukens kundeavis.",
       "amount": "kr/pk",
       "bounds": [
-        0.615,
-        0.538,
-        0.935,
-        0.915
-      ],
-      "image": "assets/offers/spar-WtL3tpUE4FyEsNTB.jpg"
-    },
-    {
-      "id": "rema-pJz-R5q4DbSuvnn2",
-      "chain": "rema",
-      "name": "Tynnribbe",
-      "brand": "",
-      "pack": "Pr. kg",
-      "price": 129.0,
-      "unitPrice": "129,00 kr/kg",
-      "category": "dinner",
-      "page": 9,
-      "ends": "19. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/kg",
-      "bounds": [
-        0.58,
-        0.13,
-        0.98,
-        0.39
-      ],
-      "image": "assets/offers/rema-pJz-R5q4DbSuvnn2.jpg"
-    },
-    {
-      "id": "kiwi-f8N8Wf-TeMGIit-w",
-      "chain": "kiwi",
-      "name": "Tynnribbe Svin",
-      "brand": "",
-      "pack": "Pr. kg",
-      "price": 99.0,
-      "unitPrice": "99,00 kr/kg",
-      "category": "dinner",
-      "page": 2,
-      "ends": "20. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/kg",
-      "bounds": [
-        0.66,
         0.61,
-        0.98,
-        0.95
+        0.52,
+        0.96,
+        0.92
       ],
-      "image": "assets/offers/kiwi-f8N8Wf-TeMGIit-w.jpg"
-    },
-    {
-      "id": "extra-kmUy-kcENlfp9h1w",
-      "chain": "extra",
-      "name": "Gilde kokt julepølse",
-      "brand": "",
-      "pack": "400 g",
-      "price": 28.9,
-      "unitPrice": "72,25 kr/kg",
-      "category": "dinner",
-      "page": 7,
-      "ends": "20. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/pk",
-      "bounds": [
-        0.08,
-        0.22,
-        0.48,
-        0.58
-      ],
-      "image": "assets/offers/extra-kmUy-kcENlfp9h1w.jpg"
-    },
-    {
-      "id": "meny-nj_XhpV3EE84U7Kg",
-      "chain": "meny",
-      "name": "Gilde Julepølse",
-      "brand": "",
-      "pack": "400 g",
-      "price": 34.9,
-      "unitPrice": "87,25 kr/kg",
-      "category": "dinner",
-      "page": 4,
-      "ends": "19. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/pk",
-      "bounds": [
-        0.03,
-        0.375,
-        0.26,
-        0.655
-      ],
-      "image": "assets/offers/meny-nj_XhpV3EE84U7Kg.jpg"
-    },
-    {
-      "id": "spar-2M6M26nozFUmq1F2",
-      "chain": "spar",
-      "name": "Helpølser 3-pk.",
-      "brand": "",
-      "pack": "240 g",
-      "price": 199.0,
-      "unitPrice": "829,17 kr/kg",
-      "category": "dinner",
-      "page": 12,
-      "ends": "20. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/pk",
-      "bounds": [
-        0.492,
-        0.601,
-        0.939,
-        0.916
-      ],
-      "image": "assets/offers/spar-2M6M26nozFUmq1F2.jpg"
-    },
-    {
-      "id": "rema-Hn8LkrYZz2jC56FR",
-      "chain": "rema",
-      "name": "Urøkt Pinnekjøtt",
-      "brand": "",
-      "pack": "Pr. kg",
-      "price": 299.0,
-      "unitPrice": "299,00 kr/kg",
-      "category": "dinner",
-      "page": 9,
-      "ends": "19. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/kg",
-      "bounds": [
-        0.57,
-        0.4,
-        0.98,
-        0.66
-      ],
-      "image": "assets/offers/rema-Hn8LkrYZz2jC56FR.jpg"
-    },
-    {
-      "id": "kiwi-Ey-zQ8EXFDQSYMvI",
-      "chain": "kiwi",
-      "name": "Julepølse",
-      "brand": "",
-      "pack": "400 g",
-      "price": 28.9,
-      "unitPrice": "72,25 kr/kg",
-      "category": "dinner",
-      "page": 3,
-      "ends": "20. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/pk",
-      "bounds": [
-        0.66,
-        0.6,
-        0.98,
-        0.93
-      ],
-      "image": "assets/offers/kiwi-Ey-zQ8EXFDQSYMvI.jpg"
-    },
-    {
-      "id": "extra-e0SblxGV3NgBMPSv",
-      "chain": "extra",
-      "name": "Henriettes pinnekjøtt",
-      "brand": "",
-      "pack": "Pr. kg",
-      "price": 269.0,
-      "unitPrice": "269,00 kr/kg",
-      "category": "dinner",
-      "page": 10,
-      "ends": "20. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/kg",
-      "bounds": [
-        0.06,
-        0.6,
-        0.95,
-        0.94
-      ],
-      "image": "assets/offers/extra-e0SblxGV3NgBMPSv.jpg"
-    },
-    {
-      "id": "meny-JIKQqZ5kki0glhd_",
-      "chain": "meny",
-      "name": "Nystekt Ribbe",
-      "brand": "",
-      "pack": "Pr. hg",
-      "price": 29.9,
-      "unitPrice": "299,00 kr/kg",
-      "category": "dinner",
-      "page": 4,
-      "ends": "19. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/hg",
-      "bounds": [
-        0.27,
-        0.13,
-        0.97,
-        0.745
-      ],
-      "image": "assets/offers/meny-JIKQqZ5kki0glhd_.jpg"
-    },
-    {
-      "id": "spar-j8P9KBHvxy1wJDLb",
-      "chain": "spar",
-      "name": "Laks",
-      "brand": "",
-      "pack": "110 g",
-      "price": 94.5,
-      "unitPrice": "859,09 kr/kg",
-      "category": "dinner",
-      "page": 12,
-      "ends": "20. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/pk",
-      "bounds": [
-        0.058,
-        0.058,
-        0.487,
-        0.455
-      ],
-      "image": "assets/offers/spar-j8P9KBHvxy1wJDLb.jpg"
+      "image": "assets/offers/spar-_SaPGspwVTjZ-UGB.jpg"
     },
     {
       "id": "rema-MLlaATN6wk86PdVR",
@@ -1714,151 +1508,46 @@ window.MATKUPP_DATA = {
       "image": "assets/offers/rema-MLlaATN6wk86PdVR.jpg"
     },
     {
-      "id": "kiwi-paj2lD05r4EyUKkN",
+      "id": "kiwi-Fzd8TtMzqMgUjM29",
       "chain": "kiwi",
-      "name": "Medisterkaker",
+      "name": "Tynnribbe Svin",
       "brand": "",
-      "pack": "800 g",
-      "price": 39.9,
-      "unitPrice": "49,87 kr/kg",
+      "pack": "Pr. kg",
+      "price": 57.0,
+      "unitPrice": "57,00 kr/kg",
       "category": "dinner",
-      "page": 3,
+      "page": 2,
       "ends": "20. des.",
       "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/pk",
+      "amount": "kr/kg",
       "bounds": [
         0.66,
-        0.24,
+        0.28,
         0.98,
         0.6
       ],
-      "image": "assets/offers/kiwi-paj2lD05r4EyUKkN.jpg"
+      "image": "assets/offers/kiwi-Fzd8TtMzqMgUjM29.jpg"
     },
     {
-      "id": "extra-MHNGvh7hB3dy9m2r",
+      "id": "extra-kmUy-kcENlfp9h1w",
       "chain": "extra",
-      "name": "Xtra urøkt/røkt pinnekjøtt",
+      "name": "Gilde kokt julepølse",
       "brand": "",
-      "pack": "Pr. kg",
-      "price": 109.0,
-      "unitPrice": "109,00 kr/kg",
+      "pack": "400 g",
+      "price": 28.9,
+      "unitPrice": "72,25 kr/kg",
       "category": "dinner",
-      "page": 10,
-      "ends": "20. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/kg",
-      "bounds": [
-        0.08,
-        0.2,
-        0.93,
-        0.61
-      ],
-      "image": "assets/offers/extra-MHNGvh7hB3dy9m2r.jpg"
-    },
-    {
-      "id": "meny-GROZNsh7MTVWCy1r",
-      "chain": "meny",
-      "name": "Tynnribbe Jæren Smak",
-      "brand": "",
-      "pack": "Pr. kg",
-      "price": 229.0,
-      "unitPrice": "229,00 kr/kg",
-      "category": "dinner",
-      "page": 4,
-      "ends": "19. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/kg",
-      "bounds": [
-        0.505,
-        0.755,
-        0.965,
-        0.975
-      ],
-      "image": "assets/offers/meny-GROZNsh7MTVWCy1r.jpg"
-    },
-    {
-      "id": "spar-De4ok1BKSgoeDVNZ",
-      "chain": "spar",
-      "name": "Farris Bris/Frus",
-      "brand": "",
-      "pack": "0,33 l",
-      "price": 8.9,
-      "unitPrice": "26,97 kr/l",
-      "category": "dinner",
-      "page": 13,
+      "page": 7,
       "ends": "20. des.",
       "note": "Pris fra ukens kundeavis.",
       "amount": "kr/pk",
       "bounds": [
-        0.05,
-        0.65,
-        0.95,
-        0.92
+        0.08,
+        0.22,
+        0.48,
+        0.58
       ],
-      "image": "assets/offers/spar-De4ok1BKSgoeDVNZ.jpg"
-    },
-    {
-      "id": "rema--BYz8O5om0P6enSA",
-      "chain": "rema",
-      "name": "Hel Kalkun Fryst",
-      "brand": "",
-      "pack": "Pr. kg",
-      "price": 79.0,
-      "unitPrice": "79,00 kr/kg",
-      "category": "dinner",
-      "page": 10,
-      "ends": "19. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/kg",
-      "bounds": [
-        0.49,
-        0.05,
-        0.95,
-        0.39
-      ],
-      "image": "assets/offers/rema--BYz8O5om0P6enSA.jpg"
-    },
-    {
-      "id": "kiwi-RebUfhwSvfys7uK2",
-      "chain": "kiwi",
-      "name": "Ribbenstek Svin",
-      "brand": "",
-      "pack": "Pr. kg",
-      "price": 149.0,
-      "unitPrice": "149,00 kr/kg",
-      "category": "dinner",
-      "page": 3,
-      "ends": "20. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/kg",
-      "bounds": [
-        0.02,
-        0.23,
-        0.34,
-        0.6
-      ],
-      "image": "assets/offers/kiwi-RebUfhwSvfys7uK2.jpg"
-    },
-    {
-      "id": "extra-diAsgFpbAJo0SVL1",
-      "chain": "extra",
-      "name": "Coop fersk tynnribbe",
-      "brand": "",
-      "pack": "Pr. kg",
-      "price": 119.0,
-      "unitPrice": "119,00 kr/kg",
-      "category": "dinner",
-      "page": 11,
-      "ends": "20. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/kg",
-      "bounds": [
-        0.61,
-        0.59,
-        0.97,
-        0.96
-      ],
-      "image": "assets/offers/extra-diAsgFpbAJo0SVL1.jpg"
+      "image": "assets/offers/extra-kmUy-kcENlfp9h1w.jpg"
     },
     {
       "id": "meny-YC5I3GKjnC5Jq0Q0",
@@ -1880,6 +1569,237 @@ window.MATKUPP_DATA = {
         0.975
       ],
       "image": "assets/offers/meny-YC5I3GKjnC5Jq0Q0.jpg"
+    },
+    {
+      "id": "spar-JAGwe-gFb4i7u9FX",
+      "chain": "spar",
+      "name": "Laks",
+      "brand": "",
+      "pack": "110 g",
+      "price": 94.5,
+      "unitPrice": "859,09 kr/kg",
+      "category": "dinner",
+      "page": 13,
+      "ends": "20. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/pk",
+      "bounds": [
+        0.05,
+        0.06,
+        0.49,
+        0.46
+      ],
+      "image": "assets/offers/spar-JAGwe-gFb4i7u9FX.jpg"
+    },
+    {
+      "id": "rema-pJz-R5q4DbSuvnn2",
+      "chain": "rema",
+      "name": "Tynnribbe",
+      "brand": "",
+      "pack": "Pr. kg",
+      "price": 129.0,
+      "unitPrice": "129,00 kr/kg",
+      "category": "dinner",
+      "page": 9,
+      "ends": "19. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/kg",
+      "bounds": [
+        0.58,
+        0.13,
+        0.98,
+        0.39
+      ],
+      "image": "assets/offers/rema-pJz-R5q4DbSuvnn2.jpg"
+    },
+    {
+      "id": "kiwi-paj2lD05r4EyUKkN",
+      "chain": "kiwi",
+      "name": "Medisterkaker",
+      "brand": "",
+      "pack": "800 g",
+      "price": 38.9,
+      "unitPrice": "48,62 kr/kg",
+      "category": "dinner",
+      "page": 3,
+      "ends": "20. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/pk",
+      "bounds": [
+        0.65,
+        0.24,
+        0.98,
+        0.6
+      ],
+      "image": "assets/offers/kiwi-paj2lD05r4EyUKkN.jpg"
+    },
+    {
+      "id": "extra-MHNGvh7hB3dy9m2r",
+      "chain": "extra",
+      "name": "Xtra urøkt/røkt pinnekjøtt",
+      "brand": "",
+      "pack": "Pr. kg",
+      "price": 99.0,
+      "unitPrice": "99,00 kr/kg",
+      "category": "dinner",
+      "page": 10,
+      "ends": "20. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/kg",
+      "bounds": [
+        0.08,
+        0.2,
+        0.95,
+        0.61
+      ],
+      "image": "assets/offers/extra-MHNGvh7hB3dy9m2r.jpg"
+    },
+    {
+      "id": "meny-JIKQqZ5kki0glhd_",
+      "chain": "meny",
+      "name": "Nystekt Ribbe",
+      "brand": "",
+      "pack": "Pr. hg",
+      "price": 29.9,
+      "unitPrice": "299,00 kr/kg",
+      "category": "dinner",
+      "page": 4,
+      "ends": "19. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/hg",
+      "bounds": [
+        0.27,
+        0.13,
+        0.97,
+        0.745
+      ],
+      "image": "assets/offers/meny-JIKQqZ5kki0glhd_.jpg"
+    },
+    {
+      "id": "spar-B6m1O0d5oia319M0",
+      "chain": "spar",
+      "name": "Helpølser 3-pk.",
+      "brand": "",
+      "pack": "240 g",
+      "price": 199.0,
+      "unitPrice": "829,17 kr/kg",
+      "category": "dinner",
+      "page": 13,
+      "ends": "20. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/pk",
+      "bounds": [
+        0.48,
+        0.6,
+        0.94,
+        0.92
+      ],
+      "image": "assets/offers/spar-B6m1O0d5oia319M0.jpg"
+    },
+    {
+      "id": "rema-Hn8LkrYZz2jC56FR",
+      "chain": "rema",
+      "name": "Urøkt Pinnekjøtt",
+      "brand": "",
+      "pack": "Pr. kg",
+      "price": 299.0,
+      "unitPrice": "299,00 kr/kg",
+      "category": "dinner",
+      "page": 9,
+      "ends": "19. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/kg",
+      "bounds": [
+        0.57,
+        0.4,
+        0.98,
+        0.66
+      ],
+      "image": "assets/offers/rema-Hn8LkrYZz2jC56FR.jpg"
+    },
+    {
+      "id": "kiwi-wI_5sgsNBGEMDJFK",
+      "chain": "kiwi",
+      "name": "Medisterdeig",
+      "brand": "",
+      "pack": "400 g",
+      "price": 36.9,
+      "unitPrice": "92,25 kr/kg",
+      "category": "dinner",
+      "page": 3,
+      "ends": "20. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/pk",
+      "bounds": [
+        0.02,
+        0.62,
+        0.35,
+        0.93
+      ],
+      "image": "assets/offers/kiwi-wI_5sgsNBGEMDJFK.jpg"
+    },
+    {
+      "id": "extra-e0SblxGV3NgBMPSv",
+      "chain": "extra",
+      "name": "Henriettes pinnekjøtt",
+      "brand": "",
+      "pack": "Pr. kg",
+      "price": 269.0,
+      "unitPrice": "269,00 kr/kg",
+      "category": "dinner",
+      "page": 10,
+      "ends": "20. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/kg",
+      "bounds": [
+        0.06,
+        0.6,
+        0.95,
+        0.94
+      ],
+      "image": "assets/offers/extra-e0SblxGV3NgBMPSv.jpg"
+    },
+    {
+      "id": "meny-bm9j4XB_b5RboqSk",
+      "chain": "meny",
+      "name": "Nykvernet Medisterdeig",
+      "brand": "",
+      "pack": "Pr. kg",
+      "price": 89.0,
+      "unitPrice": "89,00 kr/kg",
+      "category": "dinner",
+      "page": 4,
+      "ends": "19. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/kg",
+      "bounds": [
+        0.265,
+        0.76,
+        0.495,
+        0.975
+      ],
+      "image": "assets/offers/meny-bm9j4XB_b5RboqSk.jpg"
+    },
+    {
+      "id": "spar-gV-tr1aCkbjHuD2Q",
+      "chain": "spar",
+      "name": "Farris Bris/Frus",
+      "brand": "",
+      "pack": "0,33 l",
+      "price": 8.9,
+      "unitPrice": "26,97 kr/l",
+      "category": "dinner",
+      "page": 14,
+      "ends": "20. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/pk",
+      "bounds": [
+        0.06,
+        0.65,
+        0.94,
+        0.915
+      ],
+      "image": "assets/offers/spar-gV-tr1aCkbjHuD2Q.jpg"
     },
     {
       "id": "rema-YTF1Jhnm7ubTX0a4",
@@ -1908,62 +1828,62 @@ window.MATKUPP_DATA = {
       "name": "Medisterkaker",
       "brand": "",
       "pack": "800 g",
-      "price": 69.9,
-      "unitPrice": "87,38 kr/kg",
+      "price": 48.9,
+      "unitPrice": "61,12 kr/kg",
       "category": "dinner",
       "page": 3,
       "ends": "20. des.",
       "note": "Pris fra ukens kundeavis.",
       "amount": "kr/pk",
       "bounds": [
-        0.35,
+        0.34,
         0.24,
-        0.67,
+        0.66,
         0.6
       ],
       "image": "assets/offers/kiwi-eafywPi6QjenBwRT.jpg"
     },
     {
-      "id": "extra-yfotSdrFDuPgLRoQ",
+      "id": "extra-diAsgFpbAJo0SVL1",
       "chain": "extra",
-      "name": "Xtra fryst tynnribbe",
+      "name": "Coop fersk tynnribbe",
       "brand": "",
       "pack": "Pr. kg",
-      "price": 57.0,
-      "unitPrice": "57,00 kr/kg",
+      "price": 119.0,
+      "unitPrice": "119,00 kr/kg",
       "category": "dinner",
       "page": 11,
       "ends": "20. des.",
       "note": "Pris fra ukens kundeavis.",
       "amount": "kr/kg",
       "bounds": [
-        0.03,
-        0.22,
-        0.5,
-        0.6
+        0.62,
+        0.58,
+        0.96,
+        0.95
       ],
-      "image": "assets/offers/extra-yfotSdrFDuPgLRoQ.jpg"
+      "image": "assets/offers/extra-diAsgFpbAJo0SVL1.jpg"
     },
     {
-      "id": "meny-bm9j4XB_b5RboqSk",
+      "id": "meny-GROZNsh7MTVWCy1r",
       "chain": "meny",
-      "name": "Nykvernet Medisterdeig",
+      "name": "Tynnribbe Jæren Smak",
       "brand": "",
       "pack": "Pr. kg",
-      "price": 89.0,
-      "unitPrice": "89,00 kr/kg",
+      "price": 229.0,
+      "unitPrice": "229,00 kr/kg",
       "category": "dinner",
       "page": 4,
       "ends": "19. des.",
       "note": "Pris fra ukens kundeavis.",
       "amount": "kr/kg",
       "bounds": [
-        0.265,
-        0.76,
-        0.495,
+        0.505,
+        0.755,
+        0.965,
         0.975
       ],
-      "image": "assets/offers/meny-bm9j4XB_b5RboqSk.jpg"
+      "image": "assets/offers/meny-GROZNsh7MTVWCy1r.jpg"
     },
     {
       "id": "rema-t6XeDswokfVbcpVT",
@@ -1987,25 +1907,109 @@ window.MATKUPP_DATA = {
       "image": "assets/offers/rema-t6XeDswokfVbcpVT.jpg"
     },
     {
-      "id": "kiwi-wI_5sgsNBGEMDJFK",
+      "id": "kiwi-RebUfhwSvfys7uK2",
       "chain": "kiwi",
-      "name": "Medisterdeig",
+      "name": "Ribbenstek Svin",
+      "brand": "",
+      "pack": "Pr. kg",
+      "price": 149.0,
+      "unitPrice": "149,00 kr/kg",
+      "category": "dinner",
+      "page": 3,
+      "ends": "20. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/kg",
+      "bounds": [
+        0.02,
+        0.24,
+        0.34,
+        0.6
+      ],
+      "image": "assets/offers/kiwi-RebUfhwSvfys7uK2.jpg"
+    },
+    {
+      "id": "extra-yfotSdrFDuPgLRoQ",
+      "chain": "extra",
+      "name": "Xtra fryst tynnribbe",
+      "brand": "",
+      "pack": "Pr. kg",
+      "price": 57.0,
+      "unitPrice": "57,00 kr/kg",
+      "category": "dinner",
+      "page": 11,
+      "ends": "20. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/kg",
+      "bounds": [
+        0.04,
+        0.23,
+        0.49,
+        0.59
+      ],
+      "image": "assets/offers/extra-yfotSdrFDuPgLRoQ.jpg"
+    },
+    {
+      "id": "meny-nj_XhpV3EE84U7Kg",
+      "chain": "meny",
+      "name": "Gilde Julepølse",
       "brand": "",
       "pack": "400 g",
-      "price": 37.9,
-      "unitPrice": "94,75 kr/kg",
+      "price": 34.9,
+      "unitPrice": "87,25 kr/kg",
+      "category": "dinner",
+      "page": 4,
+      "ends": "19. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/pk",
+      "bounds": [
+        0.03,
+        0.375,
+        0.26,
+        0.655
+      ],
+      "image": "assets/offers/meny-nj_XhpV3EE84U7Kg.jpg"
+    },
+    {
+      "id": "rema-7kzxlqp6CtqJnzTB",
+      "chain": "rema",
+      "name": "Julepølse Grov",
+      "brand": "",
+      "pack": "400 g",
+      "price": 52.9,
+      "unitPrice": "132,25 kr/kg",
+      "category": "dinner",
+      "page": 10,
+      "ends": "19. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/pk",
+      "bounds": [
+        0.1,
+        0.41,
+        0.48,
+        0.66
+      ],
+      "image": "assets/offers/rema-7kzxlqp6CtqJnzTB.jpg"
+    },
+    {
+      "id": "kiwi-Ey-zQ8EXFDQSYMvI",
+      "chain": "kiwi",
+      "name": "Julepølse",
+      "brand": "",
+      "pack": "400 g",
+      "price": 28.9,
+      "unitPrice": "72,25 kr/kg",
       "category": "dinner",
       "page": 3,
       "ends": "20. des.",
       "note": "Pris fra ukens kundeavis.",
       "amount": "kr/pk",
       "bounds": [
-        0.02,
-        0.61,
-        0.36,
+        0.65,
+        0.6,
+        0.98,
         0.93
       ],
-      "image": "assets/offers/kiwi-wI_5sgsNBGEMDJFK.jpg"
+      "image": "assets/offers/kiwi-Ey-zQ8EXFDQSYMvI.jpg"
     },
     {
       "id": "extra-F5F6vgPI0H3aBb1e",
@@ -2021,10 +2025,10 @@ window.MATKUPP_DATA = {
       "note": "Pris fra ukens kundeavis.",
       "amount": "kr/kg",
       "bounds": [
-        0.31,
+        0.32,
         0.58,
-        0.65,
-        0.96
+        0.64,
+        0.95
       ],
       "image": "assets/offers/extra-F5F6vgPI0H3aBb1e.jpg"
     },
@@ -2050,25 +2054,25 @@ window.MATKUPP_DATA = {
       "image": "assets/offers/meny-p1iNVWybgwY7viU-.jpg"
     },
     {
-      "id": "rema-7kzxlqp6CtqJnzTB",
+      "id": "rema--BYz8O5om0P6enSA",
       "chain": "rema",
-      "name": "Julepølse Grov",
+      "name": "Hel Kalkun Fryst",
       "brand": "",
-      "pack": "400 g",
-      "price": 52.9,
-      "unitPrice": "132,25 kr/kg",
+      "pack": "Pr. kg",
+      "price": 79.0,
+      "unitPrice": "79,00 kr/kg",
       "category": "dinner",
       "page": 10,
       "ends": "19. des.",
       "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/pk",
+      "amount": "kr/kg",
       "bounds": [
-        0.1,
-        0.41,
-        0.48,
-        0.66
+        0.49,
+        0.05,
+        0.95,
+        0.39
       ],
-      "image": "assets/offers/rema-7kzxlqp6CtqJnzTB.jpg"
+      "image": "assets/offers/rema--BYz8O5om0P6enSA.jpg"
     },
     {
       "id": "kiwi-BzXki6k8ZU1brYtG",
@@ -2086,7 +2090,7 @@ window.MATKUPP_DATA = {
       "bounds": [
         0.48,
         0.24,
-        0.94,
+        0.95,
         0.58
       ],
       "image": "assets/offers/kiwi-BzXki6k8ZU1brYtG.jpg"
@@ -2097,41 +2101,41 @@ window.MATKUPP_DATA = {
       "name": "Coop fryst tynnribbe",
       "brand": "",
       "pack": "Pr. kg",
-      "price": 69.0,
-      "unitPrice": "69,00 kr/kg",
+      "price": 57.0,
+      "unitPrice": "57,00 kr/kg",
       "category": "dinner",
       "page": 11,
       "ends": "20. des.",
       "note": "Pris fra ukens kundeavis.",
       "amount": "kr/kg",
       "bounds": [
-        0.47,
-        0.22,
-        0.96,
-        0.6
+        0.48,
+        0.23,
+        0.95,
+        0.59
       ],
       "image": "assets/offers/extra-TWJoFYM0S12tJCh7.jpg"
     },
     {
-      "id": "meny-gTfsjUE5dYWywcTV",
+      "id": "meny-rJ_8sAnsnmkYZKJz",
       "chain": "meny",
-      "name": "Lutefisk av Skrei",
+      "name": "Medisterkaker",
       "brand": "",
-      "pack": "Pr. kg",
-      "price": 269.0,
-      "unitPrice": "269,00 kr/kg",
+      "pack": "800 g",
+      "price": 74.9,
+      "unitPrice": "93,62 kr/kg",
       "category": "dinner",
       "page": 5,
       "ends": "19. des.",
       "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/kg",
+      "amount": "kr/pk",
       "bounds": [
-        0.03,
-        0.13,
-        0.72,
-        0.75
+        0.02,
+        0.75,
+        0.34,
+        0.98
       ],
-      "image": "assets/offers/meny-gTfsjUE5dYWywcTV.jpg"
+      "image": "assets/offers/meny-rJ_8sAnsnmkYZKJz.jpg"
     },
     {
       "id": "rema-1I1CGvU5ob0U1Bu3",
@@ -2160,8 +2164,8 @@ window.MATKUPP_DATA = {
       "name": "Pinnekjøtt",
       "brand": "",
       "pack": "Pr. kg",
-      "price": 109.0,
-      "unitPrice": "109,00 kr/kg",
+      "price": 99.0,
+      "unitPrice": "99,00 kr/kg",
       "category": "dinner",
       "page": 5,
       "ends": "20. des.",
@@ -2181,8 +2185,8 @@ window.MATKUPP_DATA = {
       "name": "Xtra fersk tynnribbe",
       "brand": "",
       "pack": "Pr. kg",
-      "price": 99.0,
-      "unitPrice": "99,00 kr/kg",
+      "price": 89.0,
+      "unitPrice": "89,00 kr/kg",
       "category": "dinner",
       "page": 11,
       "ends": "20. des.",
@@ -2192,30 +2196,30 @@ window.MATKUPP_DATA = {
         0.03,
         0.59,
         0.35,
-        0.96
+        0.95
       ],
       "image": "assets/offers/extra-pocVkmT9UgMXpSWw.jpg"
     },
     {
-      "id": "meny-iVqoMrgP0P2bqERa",
+      "id": "meny-gTfsjUE5dYWywcTV",
       "chain": "meny",
-      "name": "Lutefisk Midtstykke",
+      "name": "Lutefisk av Skrei",
       "brand": "",
       "pack": "Pr. kg",
-      "price": 239.0,
-      "unitPrice": "239,00 kr/kg",
+      "price": 269.0,
+      "unitPrice": "269,00 kr/kg",
       "category": "dinner",
       "page": 5,
       "ends": "19. des.",
       "note": "Pris fra ukens kundeavis.",
       "amount": "kr/kg",
       "bounds": [
+        0.03,
+        0.13,
         0.72,
-        0.44,
-        0.98,
-        0.71
+        0.75
       ],
-      "image": "assets/offers/meny-iVqoMrgP0P2bqERa.jpg"
+      "image": "assets/offers/meny-gTfsjUE5dYWywcTV.jpg"
     },
     {
       "id": "rema-fGYfgFOwEtH0tDwS",
@@ -2252,10 +2256,10 @@ window.MATKUPP_DATA = {
       "note": "Pris fra ukens kundeavis.",
       "amount": "kr/kg",
       "bounds": [
-        0.05,
-        0.57,
-        0.95,
-        0.93
+        0.04,
+        0.58,
+        0.96,
+        0.935
       ],
       "image": "assets/offers/kiwi-4nX_bcKPb_PytuCE.jpg"
     },
@@ -2281,25 +2285,25 @@ window.MATKUPP_DATA = {
       "image": "assets/offers/extra--5TyEmH5dqxPp35W.jpg"
     },
     {
-      "id": "meny-rJ_8sAnsnmkYZKJz",
+      "id": "meny-iVqoMrgP0P2bqERa",
       "chain": "meny",
-      "name": "Medisterkaker",
+      "name": "Lutefisk Midtstykke",
       "brand": "",
-      "pack": "800 g",
-      "price": 74.9,
-      "unitPrice": "93,62 kr/kg",
+      "pack": "Pr. kg",
+      "price": 239.0,
+      "unitPrice": "239,00 kr/kg",
       "category": "dinner",
       "page": 5,
       "ends": "19. des.",
       "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/pk",
+      "amount": "kr/kg",
       "bounds": [
-        0.02,
-        0.75,
-        0.34,
-        0.98
+        0.72,
+        0.44,
+        0.98,
+        0.71
       ],
-      "image": "assets/offers/meny-rJ_8sAnsnmkYZKJz.jpg"
+      "image": "assets/offers/meny-iVqoMrgP0P2bqERa.jpg"
     },
     {
       "id": "rema-PiY7b0PSYYreHgtD",
@@ -2342,90 +2346,6 @@ window.MATKUPP_DATA = {
         0.95
       ],
       "image": "assets/offers/kiwi-_ecEIWhRAGXFdIXp.jpg"
-    },
-    {
-      "id": "extra-TMjcv6t80w9a8mgv",
-      "chain": "extra",
-      "name": "Mills julepostei bacon",
-      "brand": "",
-      "pack": "185 g",
-      "price": 29.9,
-      "unitPrice": "161,62 kr/kg",
-      "category": "dinner",
-      "page": 14,
-      "ends": "20. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/pk",
-      "bounds": [
-        0.07,
-        0.75,
-        0.51,
-        0.95
-      ],
-      "image": "assets/offers/extra-TMjcv6t80w9a8mgv.jpg"
-    },
-    {
-      "id": "meny-kTShDmkTUMRrYP9f",
-      "chain": "meny",
-      "name": "Røyland Gård & Inderøy Slakteri",
-      "brand": "",
-      "pack": "570 g",
-      "price": 319.0,
-      "unitPrice": "559,65 kr/kg",
-      "category": "dinner",
-      "page": 6,
-      "ends": "19. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/pk",
-      "bounds": [
-        0.66,
-        0.765,
-        0.965,
-        0.97
-      ],
-      "image": "assets/offers/meny-kTShDmkTUMRrYP9f.jpg"
-    },
-    {
-      "id": "rema-DkMtijXDnkxXdDvJ",
-      "chain": "rema",
-      "name": "Ribbe med Svor",
-      "brand": "",
-      "pack": "Pr. kg",
-      "price": 59.0,
-      "unitPrice": "59,00 kr/kg",
-      "category": "dinner",
-      "page": 18,
-      "ends": "19. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/kg",
-      "bounds": [
-        0.06,
-        0.57,
-        0.49,
-        0.93
-      ],
-      "image": "assets/offers/rema-DkMtijXDnkxXdDvJ.jpg"
-    },
-    {
-      "id": "kiwi-NNjxyKx4mWbEmTED",
-      "chain": "kiwi",
-      "name": "Pinnekjøtt/-Bog",
-      "brand": "",
-      "pack": "Pr. kg",
-      "price": 399.0,
-      "unitPrice": "399,00 kr/kg",
-      "category": "dinner",
-      "page": 6,
-      "ends": "20. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/kg",
-      "bounds": [
-        0.65,
-        0.24,
-        0.98,
-        0.95
-      ],
-      "image": "assets/offers/kiwi-NNjxyKx4mWbEmTED.jpg"
     },
     {
       "id": "extra-E7RYdqF6E7uzO-0O",
@@ -2491,25 +2411,25 @@ window.MATKUPP_DATA = {
       "image": "assets/offers/rema-cob1tqCNPci2Hadn.jpg"
     },
     {
-      "id": "kiwi-57RGot4FEvXYHL7k",
+      "id": "kiwi-NNjxyKx4mWbEmTED",
       "chain": "kiwi",
-      "name": "Pinnekjøtt/-Steik",
+      "name": "Pinnekjøtt/-Bog",
       "brand": "",
       "pack": "Pr. kg",
-      "price": 389.0,
-      "unitPrice": "389,00 kr/kg",
+      "price": 399.0,
+      "unitPrice": "399,00 kr/kg",
       "category": "dinner",
       "page": 6,
       "ends": "20. des.",
       "note": "Pris fra ukens kundeavis.",
       "amount": "kr/kg",
       "bounds": [
-        0.32,
-        0.28,
-        0.66,
+        0.65,
+        0.24,
+        0.98,
         0.95
       ],
-      "image": "assets/offers/kiwi-57RGot4FEvXYHL7k.jpg"
+      "image": "assets/offers/kiwi-NNjxyKx4mWbEmTED.jpg"
     },
     {
       "id": "extra-N7gm7b6gewihhHz5",
@@ -2533,25 +2453,109 @@ window.MATKUPP_DATA = {
       "image": "assets/offers/extra-N7gm7b6gewihhHz5.jpg"
     },
     {
-      "id": "meny-Q1O_JLA6giaXLWJh",
+      "id": "meny-kTShDmkTUMRrYP9f",
       "chain": "meny",
-      "name": "Ferske Fiskekaker",
+      "name": "Røyland Gård & Inderøy Slakteri",
       "brand": "",
-      "pack": "95 g",
-      "price": 17.9,
-      "unitPrice": "188,42 kr/kg",
+      "pack": "570 g",
+      "price": 319.0,
+      "unitPrice": "559,65 kr/kg",
       "category": "dinner",
-      "page": 8,
+      "page": 6,
       "ends": "19. des.",
       "note": "Pris fra ukens kundeavis.",
       "amount": "kr/pk",
       "bounds": [
-        0.026,
+        0.66,
+        0.765,
+        0.965,
+        0.97
+      ],
+      "image": "assets/offers/meny-kTShDmkTUMRrYP9f.jpg"
+    },
+    {
+      "id": "rema-DkMtijXDnkxXdDvJ",
+      "chain": "rema",
+      "name": "Ribbe med Svor",
+      "brand": "",
+      "pack": "Pr. kg",
+      "price": 59.0,
+      "unitPrice": "59,00 kr/kg",
+      "category": "dinner",
+      "page": 18,
+      "ends": "19. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/kg",
+      "bounds": [
+        0.06,
+        0.57,
+        0.49,
+        0.93
+      ],
+      "image": "assets/offers/rema-DkMtijXDnkxXdDvJ.jpg"
+    },
+    {
+      "id": "kiwi-57RGot4FEvXYHL7k",
+      "chain": "kiwi",
+      "name": "Pinnekjøtt/-Steik",
+      "brand": "",
+      "pack": "Pr. kg",
+      "price": 389.0,
+      "unitPrice": "389,00 kr/kg",
+      "category": "dinner",
+      "page": 6,
+      "ends": "20. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/kg",
+      "bounds": [
+        0.32,
+        0.28,
+        0.66,
+        0.95
+      ],
+      "image": "assets/offers/kiwi-57RGot4FEvXYHL7k.jpg"
+    },
+    {
+      "id": "extra-TMjcv6t80w9a8mgv",
+      "chain": "extra",
+      "name": "Mills julepostei bacon",
+      "brand": "",
+      "pack": "185 g",
+      "price": 29.9,
+      "unitPrice": "161,62 kr/kg",
+      "category": "dinner",
+      "page": 14,
+      "ends": "20. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/pk",
+      "bounds": [
+        0.07,
+        0.75,
+        0.51,
+        0.95
+      ],
+      "image": "assets/offers/extra-TMjcv6t80w9a8mgv.jpg"
+    },
+    {
+      "id": "meny-z9e17gRjLNiVf1LG",
+      "chain": "meny",
+      "name": "Biff Stroganoff",
+      "brand": "",
+      "pack": "Pr. hg",
+      "price": 22.9,
+      "unitPrice": "229,00 kr/kg",
+      "category": "dinner",
+      "page": 8,
+      "ends": "19. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/hg",
+      "bounds": [
+        0.342,
         0.525,
-        0.339,
+        0.655,
         0.742
       ],
-      "image": "assets/offers/meny-Q1O_JLA6giaXLWJh.jpg"
+      "image": "assets/offers/meny-z9e17gRjLNiVf1LG.jpg"
     },
     {
       "id": "rema-1DvTnSLrA6R64KKo",
@@ -2575,25 +2579,25 @@ window.MATKUPP_DATA = {
       "image": "assets/offers/rema-1DvTnSLrA6R64KKo.jpg"
     },
     {
-      "id": "kiwi-QsFVsOg6SLFtGgnk",
+      "id": "kiwi-AdLHR40h9nkciX-c",
       "chain": "kiwi",
-      "name": "Bacon Ternet",
+      "name": "Lutefisk",
       "brand": "",
-      "pack": "2 x 125 g",
-      "price": 49.9,
-      "unitPrice": "199,60 kr/kg",
+      "pack": "Pr. kg",
+      "price": 229.0,
+      "unitPrice": "229,00 kr/kg",
       "category": "dinner",
       "page": 7,
       "ends": "20. des.",
       "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/pk",
+      "amount": "kr/kg",
       "bounds": [
-        0.05,
-        0.62,
-        0.525,
-        0.93
+        0.015,
+        0.19,
+        0.34,
+        0.585
       ],
-      "image": "assets/offers/kiwi-QsFVsOg6SLFtGgnk.jpg"
+      "image": "assets/offers/kiwi-AdLHR40h9nkciX-c.jpg"
     },
     {
       "id": "extra-GJX6iYiw17rYmDoh",
@@ -2617,67 +2621,67 @@ window.MATKUPP_DATA = {
       "image": "assets/offers/extra-GJX6iYiw17rYmDoh.jpg"
     },
     {
-      "id": "meny-4mC_HmByc3-tLJ3S",
+      "id": "meny-yl1wA1A3tanWjD4E",
       "chain": "meny",
-      "name": "Kremet Fiskesuppe",
+      "name": "Lasagne",
       "brand": "",
-      "pack": "4 dl",
-      "price": 84.0,
-      "unitPrice": "210,00 kr/l",
+      "pack": "Pr. hg",
+      "price": 24.9,
+      "unitPrice": "249,00 kr/kg",
       "category": "dinner",
       "page": 8,
       "ends": "19. des.",
       "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/pk",
+      "amount": "kr/hg",
       "bounds": [
-        0.338,
+        0.026,
         0.751,
-        0.655,
+        0.339,
         0.969
       ],
-      "image": "assets/offers/meny-4mC_HmByc3-tLJ3S.jpg"
+      "image": "assets/offers/meny-yl1wA1A3tanWjD4E.jpg"
     },
     {
-      "id": "rema-rPewE6_6EfWE-v_Y",
+      "id": "rema-QTM-PVxde9ldfS8B",
       "chain": "rema",
-      "name": "Prima Pinnekjøtt",
+      "name": "Urøkt Pinnekjøtt",
       "brand": "",
       "pack": "Pr. kg",
-      "price": 199.0,
-      "unitPrice": "199,00 kr/kg",
+      "price": 299.0,
+      "unitPrice": "299,00 kr/kg",
       "category": "dinner",
       "page": 19,
       "ends": "19. des.",
       "note": "Pris fra ukens kundeavis.",
       "amount": "kr/kg",
       "bounds": [
-        0.66,
-        0.66,
+        0.5,
+        0.2,
         0.95,
-        0.93
+        0.66
       ],
-      "image": "assets/offers/rema-rPewE6_6EfWE-v_Y.jpg"
+      "image": "assets/offers/rema-QTM-PVxde9ldfS8B.jpg"
     },
     {
-      "id": "kiwi-AdLHR40h9nkciX-c",
+      "id": "kiwi-nd1A40kZBhhY2jOc",
       "chain": "kiwi",
-      "name": "Lutefisk",
+      "name": "Lutefisk Helside",
       "brand": "",
       "pack": "Pr. kg",
-      "price": 229.0,
-      "unitPrice": "229,00 kr/kg",
+      "price": 159.0,
+      "unitPrice": "159,00 kr/kg",
       "category": "dinner",
       "page": 7,
       "ends": "20. des.",
       "note": "Pris fra ukens kundeavis.",
       "amount": "kr/kg",
       "bounds": [
-        0.015,
-        0.19,
-        0.335,
+        0.34,
+        0.21,
+        0.65,
         0.585
       ],
-      "image": "assets/offers/kiwi-AdLHR40h9nkciX-c.jpg"
+      "image": "assets/offers/kiwi-nd1A40kZBhhY2jOc.jpg"
     },
     {
       "id": "extra-GcEaSO7LgewhE8sp",
@@ -2701,25 +2705,25 @@ window.MATKUPP_DATA = {
       "image": "assets/offers/extra-GcEaSO7LgewhE8sp.jpg"
     },
     {
-      "id": "meny-yl1wA1A3tanWjD4E",
+      "id": "meny-zHkgKusHkOSnDwOM",
       "chain": "meny",
-      "name": "Lasagne",
+      "name": "Thai Kyllingsuppe",
       "brand": "",
-      "pack": "Pr. hg",
-      "price": 24.9,
-      "unitPrice": "249,00 kr/kg",
+      "pack": "4 dl",
+      "price": 84.0,
+      "unitPrice": "210,00 kr/l",
       "category": "dinner",
       "page": 8,
       "ends": "19. des.",
       "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/hg",
+      "amount": "kr/pk",
       "bounds": [
-        0.026,
+        0.657,
         0.751,
-        0.339,
+        0.973,
         0.969
       ],
-      "image": "assets/offers/meny-yl1wA1A3tanWjD4E.jpg"
+      "image": "assets/offers/meny-zHkgKusHkOSnDwOM.jpg"
     },
     {
       "id": "rema-dWUbgMXj7hcB42u2",
@@ -2758,94 +2762,10 @@ window.MATKUPP_DATA = {
       "bounds": [
         0.65,
         0.27,
-        0.985,
+        0.99,
         0.585
       ],
       "image": "assets/offers/kiwi-TRxJQAs7ybFyzPk0.jpg"
-    },
-    {
-      "id": "extra-qPdQ43KZ-eZkb00_",
-      "chain": "extra",
-      "name": "Tine meierismør",
-      "brand": "",
-      "pack": "500 g",
-      "price": 44.9,
-      "unitPrice": "89,80 kr/kg",
-      "category": "dinner",
-      "page": 18,
-      "ends": "20. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/pk",
-      "bounds": [
-        0.53,
-        0.4,
-        0.9,
-        0.65
-      ],
-      "image": "assets/offers/extra-qPdQ43KZ-eZkb00_.jpg"
-    },
-    {
-      "id": "meny-X9ESLZkOBflmSUTq",
-      "chain": "meny",
-      "name": "Varm Angusburger",
-      "brand": "",
-      "pack": "195 g",
-      "price": 64.9,
-      "unitPrice": "332,82 kr/kg",
-      "category": "dinner",
-      "page": 8,
-      "ends": "19. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/pk",
-      "bounds": [
-        0.252,
-        0.118,
-        0.963,
-        0.518
-      ],
-      "image": "assets/offers/meny-X9ESLZkOBflmSUTq.jpg"
-    },
-    {
-      "id": "rema-qLJblf0AHSNjlxHI",
-      "chain": "rema",
-      "name": "Ribbe",
-      "brand": "",
-      "pack": "Pr. kg",
-      "price": 99.0,
-      "unitPrice": "99,00 kr/kg",
-      "category": "dinner",
-      "page": 19,
-      "ends": "19. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/kg",
-      "bounds": [
-        0.05,
-        0.66,
-        0.35,
-        0.93
-      ],
-      "image": "assets/offers/rema-qLJblf0AHSNjlxHI.jpg"
-    },
-    {
-      "id": "kiwi-nd1A40kZBhhY2jOc",
-      "chain": "kiwi",
-      "name": "Lutefisk Helside",
-      "brand": "",
-      "pack": "Pr. kg",
-      "price": 169.0,
-      "unitPrice": "169,00 kr/kg",
-      "category": "dinner",
-      "page": 7,
-      "ends": "20. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/kg",
-      "bounds": [
-        0.34,
-        0.2,
-        0.65,
-        0.585
-      ],
-      "image": "assets/offers/kiwi-nd1A40kZBhhY2jOc.jpg"
     },
     {
       "id": "extra-01Ym2yJJ4Z4xE-1e",
@@ -2869,13 +2789,13 @@ window.MATKUPP_DATA = {
       "image": "assets/offers/extra-01Ym2yJJ4Z4xE-1e.jpg"
     },
     {
-      "id": "meny-zHkgKusHkOSnDwOM",
+      "id": "meny-40di6aSysRXMqtVe",
       "chain": "meny",
-      "name": "Thai Kyllingsuppe",
+      "name": "Fersk Angusburger",
       "brand": "",
-      "pack": "4 dl",
-      "price": 84.0,
-      "unitPrice": "210,00 kr/l",
+      "pack": "130 g",
+      "price": 29.9,
+      "unitPrice": "230,00 kr/kg",
       "category": "dinner",
       "page": 8,
       "ends": "19. des.",
@@ -2883,77 +2803,140 @@ window.MATKUPP_DATA = {
       "amount": "kr/pk",
       "bounds": [
         0.657,
-        0.751,
-        0.973,
-        0.969
+        0.525,
+        0.985,
+        0.742
       ],
-      "image": "assets/offers/meny-zHkgKusHkOSnDwOM.jpg"
+      "image": "assets/offers/meny-40di6aSysRXMqtVe.jpg"
     },
     {
-      "id": "spar-fCHvLINLDjZJoCGW",
+      "id": "rema-rPewE6_6EfWE-v_Y",
+      "chain": "rema",
+      "name": "Prima Pinnekjøtt",
+      "brand": "",
+      "pack": "Pr. kg",
+      "price": 199.0,
+      "unitPrice": "199,00 kr/kg",
+      "category": "dinner",
+      "page": 19,
+      "ends": "19. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/kg",
+      "bounds": [
+        0.66,
+        0.66,
+        0.95,
+        0.93
+      ],
+      "image": "assets/offers/rema-rPewE6_6EfWE-v_Y.jpg"
+    },
+    {
+      "id": "kiwi-QsFVsOg6SLFtGgnk",
+      "chain": "kiwi",
+      "name": "Bacon Ternet",
+      "brand": "",
+      "pack": "2 x 125 g",
+      "price": 49.9,
+      "unitPrice": "199,60 kr/kg",
+      "category": "dinner",
+      "page": 7,
+      "ends": "20. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/pk",
+      "bounds": [
+        0.04,
+        0.61,
+        0.53,
+        0.93
+      ],
+      "image": "assets/offers/kiwi-QsFVsOg6SLFtGgnk.jpg"
+    },
+    {
+      "id": "extra-qPdQ43KZ-eZkb00_",
+      "chain": "extra",
+      "name": "Tine meierismør",
+      "brand": "",
+      "pack": "500 g",
+      "price": 44.9,
+      "unitPrice": "89,80 kr/kg",
+      "category": "dinner",
+      "page": 18,
+      "ends": "20. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/pk",
+      "bounds": [
+        0.53,
+        0.4,
+        0.9,
+        0.65
+      ],
+      "image": "assets/offers/extra-qPdQ43KZ-eZkb00_.jpg"
+    },
+    {
+      "id": "meny-Q1O_JLA6giaXLWJh",
+      "chain": "meny",
+      "name": "Ferske Fiskekaker",
+      "brand": "",
+      "pack": "95 g",
+      "price": 17.9,
+      "unitPrice": "188,42 kr/kg",
+      "category": "dinner",
+      "page": 8,
+      "ends": "19. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/pk",
+      "bounds": [
+        0.026,
+        0.525,
+        0.339,
+        0.742
+      ],
+      "image": "assets/offers/meny-Q1O_JLA6giaXLWJh.jpg"
+    },
+    {
+      "id": "spar-6LFJuPQWPtpS_F8S",
       "chain": "spar",
-      "name": "Mandelpotet",
+      "name": "Mandel-potet",
       "brand": "",
       "pack": "4 kg",
       "price": 39.9,
       "unitPrice": "9,97 kr/kg",
       "category": "produce",
-      "page": 1,
+      "page": 2,
       "ends": "20. des.",
       "note": "Pris fra ukens kundeavis.",
       "amount": "kr/pk",
       "bounds": [
         0.53,
         0.67,
-        0.95,
+        0.94,
         0.95
       ],
-      "image": "assets/offers/spar-fCHvLINLDjZJoCGW.jpg"
+      "image": "assets/offers/spar-6LFJuPQWPtpS_F8S.jpg"
     },
     {
-      "id": "spar-yj7esbeys2Q0-ZJE",
+      "id": "spar-vnc8wpKZGyq5rY_m",
       "chain": "spar",
-      "name": "Druer",
-      "brand": "",
-      "pack": "500 g",
-      "price": 29.9,
-      "unitPrice": "59,80 kr/kg",
-      "category": "produce",
-      "page": 4,
-      "ends": "20. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/pk",
-      "bounds": [
-        0.06,
-        0.38,
-        0.94,
-        0.68
-      ],
-      "image": "assets/offers/spar-yj7esbeys2Q0-ZJE.jpg"
-    },
-    {
-      "id": "spar-_Brjhvu6E72rgQmF",
-      "chain": "spar",
-      "name": "Avokado 6-pk.",
+      "name": "Avokado 6-pk",
       "brand": "",
       "pack": "6 stk",
       "price": 49.9,
       "unitPrice": "",
       "category": "produce",
-      "page": 4,
+      "page": 5,
       "ends": "20. des.",
       "note": "Pris fra ukens kundeavis.",
       "amount": "kr/pk",
       "bounds": [
-        0.06,
+        0.05,
         0.69,
-        0.93,
-        0.91
+        0.94,
+        0.92
       ],
-      "image": "assets/offers/spar-_Brjhvu6E72rgQmF.jpg"
+      "image": "assets/offers/spar-vnc8wpKZGyq5rY_m.jpg"
     },
     {
-      "id": "spar-T1Bu0hx3_Nv-e8DE",
+      "id": "spar-FRtvGl-T09Wtiq0Z",
       "chain": "spar",
       "name": "Klementiner",
       "brand": "",
@@ -2961,26 +2944,26 @@ window.MATKUPP_DATA = {
       "price": 16.9,
       "unitPrice": "16,90 kr/kg",
       "category": "produce",
-      "page": 4,
+      "page": 5,
       "ends": "20. des.",
       "note": "Pris fra ukens kundeavis.",
       "amount": "kr/kg",
       "bounds": [
-        0.06,
         0.05,
-        0.89,
-        0.39
+        0.05,
+        0.9,
+        0.395
       ],
-      "image": "assets/offers/spar-T1Bu0hx3_Nv-e8DE.jpg"
+      "image": "assets/offers/spar-FRtvGl-T09Wtiq0Z.jpg"
     },
     {
-      "id": "spar-KwEX7Zb_HUQew7Iq",
+      "id": "spar-qLxehMExN-ovb8O3",
       "chain": "spar",
-      "name": "Blåbær",
+      "name": "Druer",
       "brand": "",
-      "pack": "400 g",
-      "price": 59.9,
-      "unitPrice": "149,75 kr/kg",
+      "pack": "500 g",
+      "price": 29.9,
+      "unitPrice": "59,80 kr/kg",
       "category": "produce",
       "page": 5,
       "ends": "20. des.",
@@ -2988,22 +2971,43 @@ window.MATKUPP_DATA = {
       "amount": "kr/pk",
       "bounds": [
         0.05,
-        0.06,
-        0.49,
-        0.44
+        0.36,
+        0.95,
+        0.69
       ],
-      "image": "assets/offers/spar-KwEX7Zb_HUQew7Iq.jpg"
+      "image": "assets/offers/spar-qLxehMExN-ovb8O3.jpg"
     },
     {
-      "id": "spar-YHTqMCRJpF-leabS",
+      "id": "spar-vn-vqOBdcgNKNVX_",
       "chain": "spar",
-      "name": "Epler 4-pk",
+      "name": "Pærer 3-pk.",
+      "brand": "",
+      "pack": "3 stk",
+      "price": 39.9,
+      "unitPrice": "",
+      "category": "produce",
+      "page": 6,
+      "ends": "20. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/pk",
+      "bounds": [
+        0.06,
+        0.67,
+        0.94,
+        0.91
+      ],
+      "image": "assets/offers/spar-vn-vqOBdcgNKNVX_.jpg"
+    },
+    {
+      "id": "spar-Utcntt1BY0wEwvJV",
+      "chain": "spar",
+      "name": "Epler 4-pk.",
       "brand": "",
       "pack": "4 stk",
       "price": 39.9,
       "unitPrice": "",
       "category": "produce",
-      "page": 5,
+      "page": 6,
       "ends": "20. des.",
       "note": "Pris fra ukens kundeavis.",
       "amount": "kr/pk",
@@ -3013,18 +3017,18 @@ window.MATKUPP_DATA = {
         0.94,
         0.44
       ],
-      "image": "assets/offers/spar-YHTqMCRJpF-leabS.jpg"
+      "image": "assets/offers/spar-Utcntt1BY0wEwvJV.jpg"
     },
     {
-      "id": "spar-rBsCi_xjNI9EinE0",
+      "id": "spar-i-AueWhfAGz6zet3",
       "chain": "spar",
-      "name": "Epler 6-pk",
+      "name": "Epler 6-pk.",
       "brand": "",
       "pack": "6 stk",
       "price": 39.9,
       "unitPrice": "",
       "category": "produce",
-      "page": 5,
+      "page": 6,
       "ends": "20. des.",
       "note": "Pris fra ukens kundeavis.",
       "amount": "kr/pk",
@@ -3034,73 +3038,31 @@ window.MATKUPP_DATA = {
         0.94,
         0.72
       ],
-      "image": "assets/offers/spar-rBsCi_xjNI9EinE0.jpg"
+      "image": "assets/offers/spar-i-AueWhfAGz6zet3.jpg"
     },
     {
-      "id": "spar-7L9zwSX-ZXRl8DVf",
+      "id": "spar-pTjs5-NyRL2veiRQ",
       "chain": "spar",
-      "name": "Pærer 3-pk",
+      "name": "Blåbær",
       "brand": "",
-      "pack": "3 stk",
-      "price": 39.9,
-      "unitPrice": "",
-      "category": "produce",
-      "page": 5,
-      "ends": "20. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/pk",
-      "bounds": [
-        0.06,
-        0.67,
-        0.95,
-        0.92
-      ],
-      "image": "assets/offers/spar-7L9zwSX-ZXRl8DVf.jpg"
-    },
-    {
-      "id": "spar-WuqIPnOfGGXbauQ-",
-      "chain": "spar",
-      "name": "Gulrot",
-      "brand": "",
-      "pack": "750 g",
-      "price": 19.9,
-      "unitPrice": "26,53 kr/kg",
+      "pack": "400 g",
+      "price": 59.9,
+      "unitPrice": "149,75 kr/kg",
       "category": "produce",
       "page": 6,
       "ends": "20. des.",
       "note": "Pris fra ukens kundeavis.",
       "amount": "kr/pk",
       "bounds": [
-        0.4,
         0.06,
-        0.94,
-        0.36
+        0.06,
+        0.49,
+        0.44
       ],
-      "image": "assets/offers/spar-WuqIPnOfGGXbauQ-.jpg"
+      "image": "assets/offers/spar-pTjs5-NyRL2veiRQ.jpg"
     },
     {
-      "id": "spar-GJPPKKpJWrrT1Ohs",
-      "chain": "spar",
-      "name": "Poteter",
-      "brand": "",
-      "pack": "400–1500 g",
-      "price": 29.9,
-      "unitPrice": "74,75 kr/kg",
-      "category": "produce",
-      "page": 6,
-      "ends": "20. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/pk",
-      "bounds": [
-        0.05,
-        0.41,
-        0.52,
-        0.92
-      ],
-      "image": "assets/offers/spar-GJPPKKpJWrrT1Ohs.jpg"
-    },
-    {
-      "id": "spar-h89XXkWMmIunu-h8",
+      "id": "spar-Kuhd1owW2bYMqtiD",
       "chain": "spar",
       "name": "Miniplommetomater",
       "brand": "",
@@ -3108,20 +3070,20 @@ window.MATKUPP_DATA = {
       "price": 59.9,
       "unitPrice": "59,90 kr/kg",
       "category": "produce",
-      "page": 6,
+      "page": 7,
       "ends": "20. des.",
       "note": "Pris fra ukens kundeavis.",
       "amount": "kr/kg",
       "bounds": [
-        0.05,
+        0.053,
         0.06,
-        0.44,
-        0.42
+        0.443,
+        0.417
       ],
-      "image": "assets/offers/spar-h89XXkWMmIunu-h8.jpg"
+      "image": "assets/offers/spar-Kuhd1owW2bYMqtiD.jpg"
     },
     {
-      "id": "spar-QjTR3N_uBnlIm9a_",
+      "id": "spar-WqWA62xFCcKBfaTp",
       "chain": "spar",
       "name": "Salat",
       "brand": "",
@@ -3129,20 +3091,62 @@ window.MATKUPP_DATA = {
       "price": 39.9,
       "unitPrice": "362,73 kr/kg",
       "category": "produce",
-      "page": 6,
+      "page": 7,
       "ends": "20. des.",
       "note": "Pris fra ukens kundeavis.",
       "amount": "kr/pk",
       "bounds": [
-        0.53,
-        0.36,
-        0.95,
-        0.92
+        0.536,
+        0.364,
+        0.947,
+        0.916
       ],
-      "image": "assets/offers/spar-QjTR3N_uBnlIm9a_.jpg"
+      "image": "assets/offers/spar-WqWA62xFCcKBfaTp.jpg"
     },
     {
-      "id": "spar-RctSPZCzT7MpNx0O",
+      "id": "spar-miTH_ILiqCNU6EJE",
+      "chain": "spar",
+      "name": "Gulrot",
+      "brand": "",
+      "pack": "750 g",
+      "price": 19.9,
+      "unitPrice": "26,53 kr/kg",
+      "category": "produce",
+      "page": 7,
+      "ends": "20. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/pk",
+      "bounds": [
+        0.407,
+        0.062,
+        0.941,
+        0.355
+      ],
+      "image": "assets/offers/spar-miTH_ILiqCNU6EJE.jpg"
+    },
+    {
+      "id": "spar-Ay3sXhWp2CpTxMmr",
+      "chain": "spar",
+      "name": "Poteter",
+      "brand": "",
+      "pack": "400–1500 g",
+      "price": 29.9,
+      "unitPrice": "74,75 kr/kg",
+      "category": "produce",
+      "page": 7,
+      "ends": "20. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/pk",
+      "bounds": [
+        0.052,
+        0.413,
+        0.521,
+        0.916
+      ],
+      "image": "assets/offers/spar-Ay3sXhWp2CpTxMmr.jpg"
+    },
+    {
+      "id": "spar-VGCMQcghNm_siGA8",
       "chain": "spar",
       "name": "Potetgull",
       "brand": "",
@@ -3150,17 +3154,17 @@ window.MATKUPP_DATA = {
       "price": 34.9,
       "unitPrice": "145,42 kr/kg",
       "category": "produce",
-      "page": 13,
+      "page": 14,
       "ends": "20. des.",
       "note": "Pris fra ukens kundeavis.",
       "amount": "kr/pk",
       "bounds": [
         0.58,
         0.05,
-        0.95,
-        0.66
+        0.94,
+        0.65
       ],
-      "image": "assets/offers/spar-RctSPZCzT7MpNx0O.jpg"
+      "image": "assets/offers/spar-VGCMQcghNm_siGA8.jpg"
     },
     {
       "id": "rema-ozvyXY5Fb9AR7x3b",
@@ -3229,28 +3233,6 @@ window.MATKUPP_DATA = {
       "flyerOnly": true
     },
     {
-      "id": "rema-1uZAlj7BtBDeMM8l",
-      "chain": "rema",
-      "name": "Toalettpapir 24pk",
-      "brand": "",
-      "pack": "1 stk",
-      "price": 79.9,
-      "unitPrice": "",
-      "category": "other",
-      "page": 2,
-      "ends": "19. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/stk",
-      "bounds": [
-        0.5,
-        0.57,
-        0.94,
-        0.88
-      ],
-      "image": "assets/offers/rema-1uZAlj7BtBDeMM8l.jpg",
-      "flyerOnly": true
-    },
-    {
       "id": "rema-1WO7TNfEpXF8qtNG",
       "chain": "rema",
       "name": "Frokostkaffe Friele",
@@ -3295,47 +3277,25 @@ window.MATKUPP_DATA = {
       "flyerOnly": true
     },
     {
-      "id": "rema-ZDrtK5ZmJNIV2Uqm",
+      "id": "rema-1uZAlj7BtBDeMM8l",
       "chain": "rema",
-      "name": "Julenisse Freia",
+      "name": "Toalettpapir 24pk",
       "brand": "",
-      "pack": "Pr. hg",
-      "price": 29.9,
-      "unitPrice": "299,00 kr/kg",
+      "pack": "1 stk",
+      "price": 79.9,
+      "unitPrice": "",
       "category": "other",
-      "page": 3,
+      "page": 2,
       "ends": "19. des.",
       "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/hg",
+      "amount": "kr/stk",
       "bounds": [
-        0.72,
-        0.22,
-        0.98,
-        0.57
+        0.5,
+        0.57,
+        0.94,
+        0.88
       ],
-      "image": "assets/offers/rema-ZDrtK5ZmJNIV2Uqm.jpg",
-      "flyerOnly": true
-    },
-    {
-      "id": "rema-dlvnWkWMLDwu9PAc",
-      "chain": "rema",
-      "name": "Potetgull",
-      "brand": "",
-      "pack": "240–250 g",
-      "price": 24.9,
-      "unitPrice": "103,75 kr/kg",
-      "category": "produce",
-      "page": 3,
-      "ends": "19. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/pk",
-      "bounds": [
-        0.09,
-        0.22,
-        0.66,
-        0.57
-      ],
-      "image": "assets/offers/rema-dlvnWkWMLDwu9PAc.jpg",
+      "image": "assets/offers/rema-1uZAlj7BtBDeMM8l.jpg",
       "flyerOnly": true
     },
     {
@@ -3361,6 +3321,50 @@ window.MATKUPP_DATA = {
       "flyerOnly": true
     },
     {
+      "id": "rema-dlvnWkWMLDwu9PAc",
+      "chain": "rema",
+      "name": "Potetgull",
+      "brand": "",
+      "pack": "240–250 g",
+      "price": 24.9,
+      "unitPrice": "103,75 kr/kg",
+      "category": "produce",
+      "page": 3,
+      "ends": "19. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/pk",
+      "bounds": [
+        0.09,
+        0.22,
+        0.66,
+        0.57
+      ],
+      "image": "assets/offers/rema-dlvnWkWMLDwu9PAc.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "rema-ZDrtK5ZmJNIV2Uqm",
+      "chain": "rema",
+      "name": "Julenisse Freia",
+      "brand": "",
+      "pack": "Pr. hg",
+      "price": 29.9,
+      "unitPrice": "299,00 kr/kg",
+      "category": "other",
+      "page": 3,
+      "ends": "19. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/hg",
+      "bounds": [
+        0.72,
+        0.22,
+        0.98,
+        0.57
+      ],
+      "image": "assets/offers/rema-ZDrtK5ZmJNIV2Uqm.jpg",
+      "flyerOnly": true
+    },
+    {
       "id": "rema-3TfmMjQvyFMHddmf",
       "chain": "rema",
       "name": "Tomtegløgg",
@@ -3380,28 +3384,6 @@ window.MATKUPP_DATA = {
         0.48
       ],
       "image": "assets/offers/rema-3TfmMjQvyFMHddmf.jpg",
-      "flyerOnly": true
-    },
-    {
-      "id": "rema-OjFGKLxsnBLIz4HA",
-      "chain": "rema",
-      "name": "Royal Iskrem",
-      "brand": "",
-      "pack": "900 ml",
-      "price": 69.9,
-      "unitPrice": "77,67 kr/l",
-      "category": "other",
-      "page": 4,
-      "ends": "19. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/pk",
-      "bounds": [
-        0.08,
-        0.675,
-        0.945,
-        0.925
-      ],
-      "image": "assets/offers/rema-OjFGKLxsnBLIz4HA.jpg",
       "flyerOnly": true
     },
     {
@@ -3427,47 +3409,25 @@ window.MATKUPP_DATA = {
       "flyerOnly": true
     },
     {
-      "id": "rema-2Ha43i5pXWyZvKi1",
+      "id": "rema-OjFGKLxsnBLIz4HA",
       "chain": "rema",
-      "name": "Sjokoflarn",
+      "name": "Royal Iskrem",
       "brand": "",
-      "pack": "360 g",
-      "price": 49.9,
-      "unitPrice": "138,61 kr/kg",
+      "pack": "900 ml",
+      "price": 69.9,
+      "unitPrice": "77,67 kr/l",
       "category": "other",
-      "page": 5,
+      "page": 4,
       "ends": "19. des.",
       "note": "Pris fra ukens kundeavis.",
       "amount": "kr/pk",
       "bounds": [
-        0.1,
-        0.13,
-        0.49,
-        0.39
+        0.08,
+        0.675,
+        0.945,
+        0.925
       ],
-      "image": "assets/offers/rema-2Ha43i5pXWyZvKi1.jpg",
-      "flyerOnly": true
-    },
-    {
-      "id": "rema-RbMgCLkFMPIvGQaU",
-      "chain": "rema",
-      "name": "Pepperkakefigurer",
-      "brand": "",
-      "pack": "375 g",
-      "price": 34.9,
-      "unitPrice": "93,07 kr/kg",
-      "category": "other",
-      "page": 5,
-      "ends": "19. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/pk",
-      "bounds": [
-        0.1,
-        0.4,
-        0.49,
-        0.66
-      ],
-      "image": "assets/offers/rema-RbMgCLkFMPIvGQaU.jpg",
+      "image": "assets/offers/rema-OjFGKLxsnBLIz4HA.jpg",
       "flyerOnly": true
     },
     {
@@ -3493,25 +3453,25 @@ window.MATKUPP_DATA = {
       "flyerOnly": true
     },
     {
-      "id": "rema-4T6sHQ9qgoyk-yLK",
+      "id": "rema-2Ha43i5pXWyZvKi1",
       "chain": "rema",
-      "name": "Krumkaker",
+      "name": "Sjokoflarn",
       "brand": "",
-      "pack": "260 g",
-      "price": 69.9,
-      "unitPrice": "268,85 kr/kg",
+      "pack": "360 g",
+      "price": 49.9,
+      "unitPrice": "138,61 kr/kg",
       "category": "other",
       "page": 5,
       "ends": "19. des.",
       "note": "Pris fra ukens kundeavis.",
       "amount": "kr/pk",
       "bounds": [
-        0.51,
+        0.1,
         0.13,
-        0.94,
+        0.49,
         0.39
       ],
-      "image": "assets/offers/rema-4T6sHQ9qgoyk-yLK.jpg",
+      "image": "assets/offers/rema-2Ha43i5pXWyZvKi1.jpg",
       "flyerOnly": true
     },
     {
@@ -3537,47 +3497,47 @@ window.MATKUPP_DATA = {
       "flyerOnly": true
     },
     {
-      "id": "rema-jmL687vLx-xW-Azn",
+      "id": "rema-4T6sHQ9qgoyk-yLK",
       "chain": "rema",
-      "name": "Couscous",
+      "name": "Krumkaker",
       "brand": "",
-      "pack": "500 g",
-      "price": 23.9,
-      "unitPrice": "47,80 kr/kg",
+      "pack": "260 g",
+      "price": 69.9,
+      "unitPrice": "268,85 kr/kg",
       "category": "other",
-      "page": 6,
+      "page": 5,
       "ends": "19. des.",
       "note": "Pris fra ukens kundeavis.",
       "amount": "kr/pk",
       "bounds": [
-        0.4,
-        0.3,
-        0.67,
-        0.48
+        0.51,
+        0.13,
+        0.94,
+        0.39
       ],
-      "image": "assets/offers/rema-jmL687vLx-xW-Azn.jpg",
+      "image": "assets/offers/rema-4T6sHQ9qgoyk-yLK.jpg",
       "flyerOnly": true
     },
     {
-      "id": "rema-kAnU_MYw8q-h_G61",
+      "id": "rema-RbMgCLkFMPIvGQaU",
       "chain": "rema",
-      "name": "Klasetomat",
+      "name": "Pepperkakefigurer",
       "brand": "",
-      "pack": "500 g",
-      "price": 39.9,
-      "unitPrice": "79,80 kr/kg",
-      "category": "produce",
-      "page": 6,
+      "pack": "375 g",
+      "price": 34.9,
+      "unitPrice": "93,07 kr/kg",
+      "category": "other",
+      "page": 5,
       "ends": "19. des.",
       "note": "Pris fra ukens kundeavis.",
       "amount": "kr/pk",
       "bounds": [
-        0.72,
-        0.48,
-        0.98,
+        0.1,
+        0.4,
+        0.49,
         0.66
       ],
-      "image": "assets/offers/rema-kAnU_MYw8q-h_G61.jpg",
+      "image": "assets/offers/rema-RbMgCLkFMPIvGQaU.jpg",
       "flyerOnly": true
     },
     {
@@ -3603,25 +3563,47 @@ window.MATKUPP_DATA = {
       "flyerOnly": true
     },
     {
-      "id": "rema-7LUZESO1k1Ihs-5C",
+      "id": "rema-kAnU_MYw8q-h_G61",
       "chain": "rema",
-      "name": "Bearnaisesaus",
+      "name": "Klasetomat",
       "brand": "",
-      "pack": "28 g",
-      "price": 12.5,
-      "unitPrice": "446,43 kr/kg",
-      "category": "other",
-      "page": 7,
+      "pack": "500 g",
+      "price": 39.9,
+      "unitPrice": "79,80 kr/kg",
+      "category": "produce",
+      "page": 6,
       "ends": "19. des.",
       "note": "Pris fra ukens kundeavis.",
       "amount": "kr/pk",
       "bounds": [
-        0.076,
-        0.485,
-        0.324,
-        0.658
+        0.72,
+        0.48,
+        0.98,
+        0.66
       ],
-      "image": "assets/offers/rema-7LUZESO1k1Ihs-5C.jpg",
+      "image": "assets/offers/rema-kAnU_MYw8q-h_G61.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "rema-jmL687vLx-xW-Azn",
+      "chain": "rema",
+      "name": "Couscous",
+      "brand": "",
+      "pack": "500 g",
+      "price": 23.9,
+      "unitPrice": "47,80 kr/kg",
+      "category": "other",
+      "page": 6,
+      "ends": "19. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/pk",
+      "bounds": [
+        0.4,
+        0.3,
+        0.67,
+        0.48
+      ],
+      "image": "assets/offers/rema-jmL687vLx-xW-Azn.jpg",
       "flyerOnly": true
     },
     {
@@ -3644,6 +3626,28 @@ window.MATKUPP_DATA = {
         0.478
       ],
       "image": "assets/offers/rema-XWVMi8v9U6bhwpSn.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "rema-7LUZESO1k1Ihs-5C",
+      "chain": "rema",
+      "name": "Bearnaisesaus",
+      "brand": "",
+      "pack": "28 g",
+      "price": 12.5,
+      "unitPrice": "446,43 kr/kg",
+      "category": "other",
+      "page": 7,
+      "ends": "19. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/pk",
+      "bounds": [
+        0.076,
+        0.485,
+        0.324,
+        0.658
+      ],
+      "image": "assets/offers/rema-7LUZESO1k1Ihs-5C.jpg",
       "flyerOnly": true
     },
     {
@@ -3713,28 +3717,6 @@ window.MATKUPP_DATA = {
       "flyerOnly": true
     },
     {
-      "id": "rema-7bZmL2sri-mdknep",
-      "chain": "rema",
-      "name": "Kålrotstappe",
-      "brand": "",
-      "pack": "Pr. kg",
-      "price": 39.9,
-      "unitPrice": "39,90 kr/kg",
-      "category": "produce",
-      "page": 9,
-      "ends": "19. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/kg",
-      "bounds": [
-        0.68,
-        0.68,
-        0.98,
-        0.93
-      ],
-      "image": "assets/offers/rema-7bZmL2sri-mdknep.jpg",
-      "flyerOnly": true
-    },
-    {
       "id": "rema-LODoOJp72ZXfAhCE",
       "chain": "rema",
       "name": "Mandelpotet",
@@ -3757,25 +3739,25 @@ window.MATKUPP_DATA = {
       "flyerOnly": true
     },
     {
-      "id": "rema-WvXVUYx43cs4EaNG",
+      "id": "rema-7bZmL2sri-mdknep",
       "chain": "rema",
-      "name": "Surkål Nora",
+      "name": "Kålrotstappe",
       "brand": "",
-      "pack": "450 g",
-      "price": 7.9,
-      "unitPrice": "17,56 kr/kg",
+      "pack": "Pr. kg",
+      "price": 39.9,
+      "unitPrice": "39,90 kr/kg",
       "category": "produce",
-      "page": 10,
+      "page": 9,
       "ends": "19. des.",
       "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/pk",
+      "amount": "kr/kg",
       "bounds": [
-        0.36,
-        0.66,
-        0.64,
+        0.68,
+        0.68,
+        0.98,
         0.93
       ],
-      "image": "assets/offers/rema-WvXVUYx43cs4EaNG.jpg",
+      "image": "assets/offers/rema-7bZmL2sri-mdknep.jpg",
       "flyerOnly": true
     },
     {
@@ -3801,6 +3783,28 @@ window.MATKUPP_DATA = {
       "flyerOnly": true
     },
     {
+      "id": "rema-WvXVUYx43cs4EaNG",
+      "chain": "rema",
+      "name": "Surkål Nora",
+      "brand": "",
+      "pack": "450 g",
+      "price": 7.9,
+      "unitPrice": "17,56 kr/kg",
+      "category": "produce",
+      "page": 10,
+      "ends": "19. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/pk",
+      "bounds": [
+        0.36,
+        0.66,
+        0.64,
+        0.93
+      ],
+      "image": "assets/offers/rema-WvXVUYx43cs4EaNG.jpg",
+      "flyerOnly": true
+    },
+    {
       "id": "rema-pTmnawO-WDbs6kq1",
       "chain": "rema",
       "name": "Vossakorv",
@@ -3820,28 +3824,6 @@ window.MATKUPP_DATA = {
         0.93
       ],
       "image": "assets/offers/rema-pTmnawO-WDbs6kq1.jpg",
-      "flyerOnly": true
-    },
-    {
-      "id": "rema-F_WraYB9A3zRAh6k",
-      "chain": "rema",
-      "name": "Ertestuing",
-      "brand": "",
-      "pack": "600 g",
-      "price": 34.9,
-      "unitPrice": "58,17 kr/kg",
-      "category": "basics",
-      "page": 11,
-      "ends": "19. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/pk",
-      "bounds": [
-        0.57,
-        0.4,
-        0.98,
-        0.66
-      ],
-      "image": "assets/offers/rema-F_WraYB9A3zRAh6k.jpg",
       "flyerOnly": true
     },
     {
@@ -3867,6 +3849,28 @@ window.MATKUPP_DATA = {
       "flyerOnly": true
     },
     {
+      "id": "rema-F_WraYB9A3zRAh6k",
+      "chain": "rema",
+      "name": "Ertestuing",
+      "brand": "",
+      "pack": "600 g",
+      "price": 34.9,
+      "unitPrice": "58,17 kr/kg",
+      "category": "basics",
+      "page": 11,
+      "ends": "19. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/pk",
+      "bounds": [
+        0.57,
+        0.4,
+        0.98,
+        0.66
+      ],
+      "image": "assets/offers/rema-F_WraYB9A3zRAh6k.jpg",
+      "flyerOnly": true
+    },
+    {
       "id": "rema-tpBYFBkXzLDyzDOB",
       "chain": "rema",
       "name": "Avocado Moden 2pk",
@@ -3886,28 +3890,6 @@ window.MATKUPP_DATA = {
         0.84
       ],
       "image": "assets/offers/rema-tpBYFBkXzLDyzDOB.jpg",
-      "flyerOnly": true
-    },
-    {
-      "id": "rema-xLAkX-2WO9OpEHLq",
-      "chain": "rema",
-      "name": "Rosenkål",
-      "brand": "",
-      "pack": "400 g",
-      "price": 19.9,
-      "unitPrice": "49,75 kr/kg",
-      "category": "produce",
-      "page": 12,
-      "ends": "19. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/pk",
-      "bounds": [
-        0.54,
-        0.5,
-        0.98,
-        0.84
-      ],
-      "image": "assets/offers/rema-xLAkX-2WO9OpEHLq.jpg",
       "flyerOnly": true
     },
     {
@@ -3955,6 +3937,50 @@ window.MATKUPP_DATA = {
       "flyerOnly": true
     },
     {
+      "id": "rema-xLAkX-2WO9OpEHLq",
+      "chain": "rema",
+      "name": "Rosenkål",
+      "brand": "",
+      "pack": "400 g",
+      "price": 19.9,
+      "unitPrice": "49,75 kr/kg",
+      "category": "produce",
+      "page": 12,
+      "ends": "19. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/pk",
+      "bounds": [
+        0.54,
+        0.5,
+        0.98,
+        0.84
+      ],
+      "image": "assets/offers/rema-xLAkX-2WO9OpEHLq.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "rema-g6yZwZTb_hXObuPC",
+      "chain": "rema",
+      "name": "Potet Mandel",
+      "brand": "",
+      "pack": "4 kg",
+      "price": 39.8,
+      "unitPrice": "9,95 kr/kg",
+      "category": "produce",
+      "page": 13,
+      "ends": "19. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/pk",
+      "bounds": [
+        0.55,
+        0.505,
+        0.945,
+        0.84
+      ],
+      "image": "assets/offers/rema-g6yZwZTb_hXObuPC.jpg",
+      "flyerOnly": true
+    },
+    {
       "id": "rema-HXoskrlhbvLORycK",
       "chain": "rema",
       "name": "Røde Druer",
@@ -3999,25 +4025,25 @@ window.MATKUPP_DATA = {
       "flyerOnly": true
     },
     {
-      "id": "rema-g6yZwZTb_hXObuPC",
+      "id": "rema-jdfn5Fd0pVk4fvCy",
       "chain": "rema",
-      "name": "Potet Mandel",
+      "name": "Hodekål",
       "brand": "",
-      "pack": "4 kg",
-      "price": 39.8,
-      "unitPrice": "9,95 kr/kg",
+      "pack": "Pr. kg",
+      "price": 9.9,
+      "unitPrice": "9,90 kr/kg",
       "category": "produce",
-      "page": 13,
+      "page": 14,
       "ends": "19. des.",
       "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/pk",
+      "amount": "kr/kg",
       "bounds": [
-        0.55,
-        0.505,
-        0.945,
+        0.05,
+        0.5,
+        0.5,
         0.84
       ],
-      "image": "assets/offers/rema-g6yZwZTb_hXObuPC.jpg",
+      "image": "assets/offers/rema-jdfn5Fd0pVk4fvCy.jpg",
       "flyerOnly": true
     },
     {
@@ -4043,28 +4069,6 @@ window.MATKUPP_DATA = {
       "flyerOnly": true
     },
     {
-      "id": "rema-jdfn5Fd0pVk4fvCy",
-      "chain": "rema",
-      "name": "Hodekål",
-      "brand": "",
-      "pack": "Pr. kg",
-      "price": 9.9,
-      "unitPrice": "9,90 kr/kg",
-      "category": "produce",
-      "page": 14,
-      "ends": "19. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/kg",
-      "bounds": [
-        0.05,
-        0.5,
-        0.5,
-        0.84
-      ],
-      "image": "assets/offers/rema-jdfn5Fd0pVk4fvCy.jpg",
-      "flyerOnly": true
-    },
-    {
       "id": "rema-LuQL5NQZ3aJjUMLn",
       "chain": "rema",
       "name": "Rødkål",
@@ -4084,28 +4088,6 @@ window.MATKUPP_DATA = {
         0.84
       ],
       "image": "assets/offers/rema-LuQL5NQZ3aJjUMLn.jpg",
-      "flyerOnly": true
-    },
-    {
-      "id": "rema-YTdG_Ox7rXe7bvfy",
-      "chain": "rema",
-      "name": "Flergrenet Julestjerne",
-      "brand": "",
-      "pack": "1 stk",
-      "price": 49.9,
-      "unitPrice": "",
-      "category": "other",
-      "page": 15,
-      "ends": "19. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/stk",
-      "bounds": [
-        0.17,
-        0.13,
-        0.94,
-        0.57
-      ],
-      "image": "assets/offers/rema-YTdG_Ox7rXe7bvfy.jpg",
       "flyerOnly": true
     },
     {
@@ -4131,6 +4113,28 @@ window.MATKUPP_DATA = {
       "flyerOnly": true
     },
     {
+      "id": "rema-YTdG_Ox7rXe7bvfy",
+      "chain": "rema",
+      "name": "Flergrenet Julestjerne",
+      "brand": "",
+      "pack": "1 stk",
+      "price": 49.9,
+      "unitPrice": "",
+      "category": "other",
+      "page": 15,
+      "ends": "19. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/stk",
+      "bounds": [
+        0.17,
+        0.13,
+        0.94,
+        0.57
+      ],
+      "image": "assets/offers/rema-YTdG_Ox7rXe7bvfy.jpg",
+      "flyerOnly": true
+    },
+    {
       "id": "rema-vXCVR-WtWJ2P1g20",
       "chain": "rema",
       "name": "Sesongens Bukett",
@@ -4150,6 +4154,50 @@ window.MATKUPP_DATA = {
         0.92
       ],
       "image": "assets/offers/rema-vXCVR-WtWJ2P1g20.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "rema-VLQlYlcajtxW8u4Y",
+      "chain": "rema",
+      "name": "Rå Appelsinjuice",
+      "brand": "",
+      "pack": "1 l",
+      "price": 49.9,
+      "unitPrice": "49,90 kr/l",
+      "category": "produce",
+      "page": 16,
+      "ends": "19. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/pk",
+      "bounds": [
+        0.085,
+        0.495,
+        0.355,
+        0.745
+      ],
+      "image": "assets/offers/rema-VLQlYlcajtxW8u4Y.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "rema-Wqrj4db-X--No7Rz",
+      "chain": "rema",
+      "name": "Synnøve Lettost",
+      "brand": "",
+      "pack": "Pr. kg",
+      "price": 109.9,
+      "unitPrice": "109,90 kr/kg",
+      "category": "basics",
+      "page": 16,
+      "ends": "19. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/kg",
+      "bounds": [
+        0.575,
+        0.665,
+        0.93,
+        0.925
+      ],
+      "image": "assets/offers/rema-Wqrj4db-X--No7Rz.jpg",
       "flyerOnly": true
     },
     {
@@ -4188,34 +4236,12 @@ window.MATKUPP_DATA = {
       "note": "Pris fra ukens kundeavis.",
       "amount": "kr/pk",
       "bounds": [
-        0.165,
+        0.189,
         0.125,
-        0.975,
+        0.999,
         0.478
       ],
       "image": "assets/offers/rema-P3fia9tf63WW_S4V.jpg",
-      "flyerOnly": true
-    },
-    {
-      "id": "rema-VLQlYlcajtxW8u4Y",
-      "chain": "rema",
-      "name": "Rå Appelsinjuice",
-      "brand": "",
-      "pack": "1 l",
-      "price": 49.9,
-      "unitPrice": "49,90 kr/l",
-      "category": "produce",
-      "page": 16,
-      "ends": "19. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/pk",
-      "bounds": [
-        0.085,
-        0.495,
-        0.355,
-        0.745
-      ],
-      "image": "assets/offers/rema-VLQlYlcajtxW8u4Y.jpg",
       "flyerOnly": true
     },
     {
@@ -4241,47 +4267,69 @@ window.MATKUPP_DATA = {
       "flyerOnly": true
     },
     {
-      "id": "rema-Wqrj4db-X--No7Rz",
+      "id": "rema-jD0aBho-uvAYJWgX",
       "chain": "rema",
-      "name": "Synnøve Lettost",
+      "name": "Edamer",
       "brand": "",
-      "pack": "Pr. kg",
-      "price": 109.9,
-      "unitPrice": "109,90 kr/kg",
-      "category": "basics",
-      "page": 16,
+      "pack": "850 g",
+      "price": 130.0,
+      "unitPrice": "152,94 kr/kg",
+      "category": "other",
+      "page": 17,
       "ends": "19. des.",
       "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/kg",
+      "amount": "kr/pk",
       "bounds": [
-        0.575,
-        0.665,
-        0.93,
-        0.925
+        0.35,
+        0.67,
+        0.64,
+        0.93
       ],
-      "image": "assets/offers/rema-Wqrj4db-X--No7Rz.jpg",
+      "image": "assets/offers/rema-jD0aBho-uvAYJWgX.jpg",
       "flyerOnly": true
     },
     {
-      "id": "rema-Yyd5WcRZ2W20V6aL",
+      "id": "rema-MffLrO1WhooZQn_B",
       "chain": "rema",
-      "name": "Rødbetsalat",
+      "name": "Waldorfsalat",
       "brand": "",
       "pack": "400 g",
-      "price": 32.9,
-      "unitPrice": "82,25 kr/kg",
+      "price": 36.9,
+      "unitPrice": "92,25 kr/kg",
       "category": "produce",
       "page": 17,
       "ends": "19. des.",
       "note": "Pris fra ukens kundeavis.",
       "amount": "kr/pk",
       "bounds": [
-        0.34,
+        0.65,
         0.48,
-        0.64,
+        0.95,
         0.66
       ],
-      "image": "assets/offers/rema-Yyd5WcRZ2W20V6aL.jpg",
+      "image": "assets/offers/rema-MffLrO1WhooZQn_B.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "rema-J3XuQBI593Ux-2n9",
+      "chain": "rema",
+      "name": "Edamer Vellagret",
+      "brand": "",
+      "pack": "850 g",
+      "price": 140.0,
+      "unitPrice": "164,71 kr/kg",
+      "category": "other",
+      "page": 17,
+      "ends": "19. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/pk",
+      "bounds": [
+        0.65,
+        0.67,
+        0.95,
+        0.93
+      ],
+      "image": "assets/offers/rema-J3XuQBI593Ux-2n9.jpg",
       "flyerOnly": true
     },
     {
@@ -4329,91 +4377,25 @@ window.MATKUPP_DATA = {
       "flyerOnly": true
     },
     {
-      "id": "rema-jD0aBho-uvAYJWgX",
+      "id": "rema-Yyd5WcRZ2W20V6aL",
       "chain": "rema",
-      "name": "Edamer",
-      "brand": "",
-      "pack": "850 g",
-      "price": 130.0,
-      "unitPrice": "152,94 kr/kg",
-      "category": "other",
-      "page": 17,
-      "ends": "19. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/pk",
-      "bounds": [
-        0.35,
-        0.67,
-        0.64,
-        0.93
-      ],
-      "image": "assets/offers/rema-jD0aBho-uvAYJWgX.jpg",
-      "flyerOnly": true
-    },
-    {
-      "id": "rema-J3XuQBI593Ux-2n9",
-      "chain": "rema",
-      "name": "Edamer Vellagret",
-      "brand": "",
-      "pack": "850 g",
-      "price": 140.0,
-      "unitPrice": "164,71 kr/kg",
-      "category": "other",
-      "page": 17,
-      "ends": "19. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/pk",
-      "bounds": [
-        0.65,
-        0.67,
-        0.95,
-        0.93
-      ],
-      "image": "assets/offers/rema-J3XuQBI593Ux-2n9.jpg",
-      "flyerOnly": true
-    },
-    {
-      "id": "rema-MffLrO1WhooZQn_B",
-      "chain": "rema",
-      "name": "Waldorfsalat",
+      "name": "Rødbetsalat",
       "brand": "",
       "pack": "400 g",
-      "price": 36.9,
-      "unitPrice": "92,25 kr/kg",
+      "price": 32.9,
+      "unitPrice": "82,25 kr/kg",
       "category": "produce",
       "page": 17,
       "ends": "19. des.",
       "note": "Pris fra ukens kundeavis.",
       "amount": "kr/pk",
       "bounds": [
-        0.65,
+        0.34,
         0.48,
-        0.95,
+        0.64,
         0.66
       ],
-      "image": "assets/offers/rema-MffLrO1WhooZQn_B.jpg",
-      "flyerOnly": true
-    },
-    {
-      "id": "rema-QTM-PVxde9ldfS8B",
-      "chain": "rema",
-      "name": "Urøkt Pinnekjøtt",
-      "brand": "",
-      "pack": "Pr. kg",
-      "price": 299.0,
-      "unitPrice": "299,00 kr/kg",
-      "category": "dinner",
-      "page": 19,
-      "ends": "19. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/kg",
-      "bounds": [
-        0.5,
-        0.2,
-        0.95,
-        0.66
-      ],
-      "image": "assets/offers/rema-QTM-PVxde9ldfS8B.jpg",
+      "image": "assets/offers/rema-Yyd5WcRZ2W20V6aL.jpg",
       "flyerOnly": true
     },
     {
@@ -4439,69 +4421,25 @@ window.MATKUPP_DATA = {
       "flyerOnly": true
     },
     {
-      "id": "rema-IwlArIhzaZjika_G",
+      "id": "rema-qLJblf0AHSNjlxHI",
       "chain": "rema",
-      "name": "Kyllingfilet",
+      "name": "Ribbe",
       "brand": "",
-      "pack": "750 g",
-      "price": 109.9,
-      "unitPrice": "146,53 kr/kg",
+      "pack": "Pr. kg",
+      "price": 99.0,
+      "unitPrice": "99,00 kr/kg",
       "category": "dinner",
-      "page": 20,
+      "page": 19,
       "ends": "19. des.",
       "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/pk",
+      "amount": "kr/kg",
       "bounds": [
-        0.07,
-        0.14,
-        0.51,
-        0.4
-      ],
-      "image": "assets/offers/rema-IwlArIhzaZjika_G.jpg",
-      "flyerOnly": true
-    },
-    {
-      "id": "rema-ALUImmsrpPAkrcB5",
-      "chain": "rema",
-      "name": "Kylling Lårfilet",
-      "brand": "",
-      "pack": "600 g",
-      "price": 109.9,
-      "unitPrice": "183,17 kr/kg",
-      "category": "dinner",
-      "page": 20,
-      "ends": "19. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/pk",
-      "bounds": [
-        0.52,
-        0.14,
-        0.98,
-        0.4
-      ],
-      "image": "assets/offers/rema-ALUImmsrpPAkrcB5.jpg",
-      "flyerOnly": true
-    },
-    {
-      "id": "rema-nTZdJSarMw8hHrlw",
-      "chain": "rema",
-      "name": "Laksefilet Fersk",
-      "brand": "",
-      "pack": "650 g",
-      "price": 149.9,
-      "unitPrice": "230,62 kr/kg",
-      "category": "dinner",
-      "page": 20,
-      "ends": "19. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/pk",
-      "bounds": [
-        0.6,
+        0.05,
         0.66,
-        0.98,
+        0.35,
         0.93
       ],
-      "image": "assets/offers/rema-nTZdJSarMw8hHrlw.jpg",
+      "image": "assets/offers/rema-qLJblf0AHSNjlxHI.jpg",
       "flyerOnly": true
     },
     {
@@ -4527,28 +4465,6 @@ window.MATKUPP_DATA = {
       "flyerOnly": true
     },
     {
-      "id": "rema-xWL-ikP7DAdXgApr",
-      "chain": "rema",
-      "name": "Utvalgte Kjøttprodukter",
-      "brand": "",
-      "pack": "550–600 g",
-      "price": 59.9,
-      "unitPrice": "108,91 kr/kg",
-      "category": "dinner",
-      "page": 20,
-      "ends": "19. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/pk",
-      "bounds": [
-        0.04,
-        0.35,
-        0.51,
-        0.66
-      ],
-      "image": "assets/offers/rema-xWL-ikP7DAdXgApr.jpg",
-      "flyerOnly": true
-    },
-    {
       "id": "rema-ryQktDywkZAtyeGa",
       "chain": "rema",
       "name": "Hjertefiskekaker",
@@ -4571,25 +4487,91 @@ window.MATKUPP_DATA = {
       "flyerOnly": true
     },
     {
-      "id": "rema-v6SSgsG1lvgddTVE",
+      "id": "rema-IwlArIhzaZjika_G",
       "chain": "rema",
-      "name": "Spekepølser",
+      "name": "Kyllingfilet",
       "brand": "",
-      "pack": "220 g",
-      "price": 49.9,
-      "unitPrice": "226,82 kr/kg",
+      "pack": "750 g",
+      "price": 109.9,
+      "unitPrice": "146,53 kr/kg",
       "category": "dinner",
-      "page": 21,
+      "page": 20,
       "ends": "19. des.",
       "note": "Pris fra ukens kundeavis.",
       "amount": "kr/pk",
       "bounds": [
-        0.045,
-        0.585,
-        0.325,
-        0.925
+        0.07,
+        0.14,
+        0.51,
+        0.4
       ],
-      "image": "assets/offers/rema-v6SSgsG1lvgddTVE.jpg",
+      "image": "assets/offers/rema-IwlArIhzaZjika_G.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "rema-nTZdJSarMw8hHrlw",
+      "chain": "rema",
+      "name": "Laksefilet Fersk",
+      "brand": "",
+      "pack": "650 g",
+      "price": 149.9,
+      "unitPrice": "230,62 kr/kg",
+      "category": "dinner",
+      "page": 20,
+      "ends": "19. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/pk",
+      "bounds": [
+        0.6,
+        0.66,
+        0.98,
+        0.93
+      ],
+      "image": "assets/offers/rema-nTZdJSarMw8hHrlw.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "rema-ALUImmsrpPAkrcB5",
+      "chain": "rema",
+      "name": "Kylling Lårfilet",
+      "brand": "",
+      "pack": "600 g",
+      "price": 109.9,
+      "unitPrice": "183,17 kr/kg",
+      "category": "dinner",
+      "page": 20,
+      "ends": "19. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/pk",
+      "bounds": [
+        0.52,
+        0.14,
+        0.98,
+        0.4
+      ],
+      "image": "assets/offers/rema-ALUImmsrpPAkrcB5.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "rema-xWL-ikP7DAdXgApr",
+      "chain": "rema",
+      "name": "Utvalgte Kjøttprodukter",
+      "brand": "",
+      "pack": "550–600 g",
+      "price": 59.9,
+      "unitPrice": "108,91 kr/kg",
+      "category": "dinner",
+      "page": 20,
+      "ends": "19. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/pk",
+      "bounds": [
+        0.04,
+        0.35,
+        0.51,
+        0.66
+      ],
+      "image": "assets/offers/rema-xWL-ikP7DAdXgApr.jpg",
       "flyerOnly": true
     },
     {
@@ -4612,6 +4594,28 @@ window.MATKUPP_DATA = {
         0.925
       ],
       "image": "assets/offers/rema-7bLxMQPG_knv3Vq3.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "rema-v6SSgsG1lvgddTVE",
+      "chain": "rema",
+      "name": "Spekepølser",
+      "brand": "",
+      "pack": "220 g",
+      "price": 49.9,
+      "unitPrice": "226,82 kr/kg",
+      "category": "dinner",
+      "page": 21,
+      "ends": "19. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/pk",
+      "bounds": [
+        0.045,
+        0.585,
+        0.325,
+        0.925
+      ],
+      "image": "assets/offers/rema-v6SSgsG1lvgddTVE.jpg",
       "flyerOnly": true
     },
     {
@@ -4659,28 +4663,6 @@ window.MATKUPP_DATA = {
       "flyerOnly": true
     },
     {
-      "id": "rema--DSTq9jdzzTOBb7B",
-      "chain": "rema",
-      "name": "Bondens Potetchips",
-      "brand": "",
-      "pack": "2 x 180 g",
-      "price": 49.0,
-      "unitPrice": "136,11 kr/kg",
-      "category": "produce",
-      "page": 22,
-      "ends": "19. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/pk",
-      "bounds": [
-        0.5,
-        0.54,
-        0.95,
-        0.93
-      ],
-      "image": "assets/offers/rema--DSTq9jdzzTOBb7B.jpg",
-      "flyerOnly": true
-    },
-    {
       "id": "rema-94oN4qnU6tqF-El4",
       "chain": "rema",
       "name": "Royal Iskrem",
@@ -4703,25 +4685,25 @@ window.MATKUPP_DATA = {
       "flyerOnly": true
     },
     {
-      "id": "rema-h6EWzDuR2vkNkkbk",
+      "id": "rema--DSTq9jdzzTOBb7B",
       "chain": "rema",
-      "name": "Stange Sauser",
+      "name": "Bondens Potetchips",
       "brand": "",
-      "pack": "250 ml",
-      "price": 29.9,
-      "unitPrice": "119,60 kr/l",
-      "category": "other",
-      "page": 23,
+      "pack": "2 x 180 g",
+      "price": 49.0,
+      "unitPrice": "136,11 kr/kg",
+      "category": "produce",
+      "page": 22,
       "ends": "19. des.",
       "note": "Pris fra ukens kundeavis.",
       "amount": "kr/pk",
       "bounds": [
-        0.068,
-        0.668,
-        0.946,
-        0.925
+        0.5,
+        0.54,
+        0.95,
+        0.93
       ],
-      "image": "assets/offers/rema-h6EWzDuR2vkNkkbk.jpg",
+      "image": "assets/offers/rema--DSTq9jdzzTOBb7B.jpg",
       "flyerOnly": true
     },
     {
@@ -4744,6 +4726,50 @@ window.MATKUPP_DATA = {
         0.389
       ],
       "image": "assets/offers/rema-6EFDXsXvSiExrfb5.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "rema-9njyWNDa7RKC4laU",
+      "chain": "rema",
+      "name": "Hel Kalkun",
+      "brand": "",
+      "pack": "Pr. kg",
+      "price": 89.0,
+      "unitPrice": "89,00 kr/kg",
+      "category": "dinner",
+      "page": 23,
+      "ends": "19. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/kg",
+      "bounds": [
+        0.515,
+        0.398,
+        0.949,
+        0.658
+      ],
+      "image": "assets/offers/rema-9njyWNDa7RKC4laU.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "rema-h6EWzDuR2vkNkkbk",
+      "chain": "rema",
+      "name": "Stange Sauser",
+      "brand": "",
+      "pack": "250 ml",
+      "price": 29.9,
+      "unitPrice": "119,60 kr/l",
+      "category": "other",
+      "page": 23,
+      "ends": "19. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/pk",
+      "bounds": [
+        0.068,
+        0.668,
+        0.946,
+        0.925
+      ],
+      "image": "assets/offers/rema-h6EWzDuR2vkNkkbk.jpg",
       "flyerOnly": true
     },
     {
@@ -4791,28 +4817,6 @@ window.MATKUPP_DATA = {
       "flyerOnly": true
     },
     {
-      "id": "rema-9njyWNDa7RKC4laU",
-      "chain": "rema",
-      "name": "Hel Kalkun",
-      "brand": "",
-      "pack": "Pr. kg",
-      "price": 89.0,
-      "unitPrice": "89,00 kr/kg",
-      "category": "dinner",
-      "page": 23,
-      "ends": "19. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/kg",
-      "bounds": [
-        0.515,
-        0.398,
-        0.949,
-        0.658
-      ],
-      "image": "assets/offers/rema-9njyWNDa7RKC4laU.jpg",
-      "flyerOnly": true
-    },
-    {
       "id": "rema-ITns7Q4R4i-pzNnv",
       "chain": "rema",
       "name": "Moroccan Argan S",
@@ -4832,6 +4836,28 @@ window.MATKUPP_DATA = {
         0.66
       ],
       "image": "assets/offers/rema-ITns7Q4R4i-pzNnv.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "rema-h416kClWs_Lma2Vc",
+      "chain": "rema",
+      "name": "Moroccan Argan C",
+      "brand": "",
+      "pack": "200 ml",
+      "price": 59.9,
+      "unitPrice": "299,50 kr/l",
+      "category": "other",
+      "page": 25,
+      "ends": "19. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/pk",
+      "bounds": [
+        0.06,
+        0.22,
+        0.36,
+        0.66
+      ],
+      "image": "assets/offers/rema-h416kClWs_Lma2Vc.jpg",
       "flyerOnly": true
     },
     {
@@ -4901,138 +4927,6 @@ window.MATKUPP_DATA = {
       "flyerOnly": true
     },
     {
-      "id": "rema-h416kClWs_Lma2Vc",
-      "chain": "rema",
-      "name": "Moroccan Argan C",
-      "brand": "",
-      "pack": "200 ml",
-      "price": 59.9,
-      "unitPrice": "299,50 kr/l",
-      "category": "other",
-      "page": 25,
-      "ends": "19. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/pk",
-      "bounds": [
-        0.06,
-        0.22,
-        0.36,
-        0.66
-      ],
-      "image": "assets/offers/rema-h416kClWs_Lma2Vc.jpg",
-      "flyerOnly": true
-    },
-    {
-      "id": "rema-zQdcLIiC3EwR5uQC",
-      "chain": "rema",
-      "name": "Fish",
-      "brand": "",
-      "pack": "300 g",
-      "price": 39.9,
-      "unitPrice": "133,00 kr/kg",
-      "category": "other",
-      "page": 26,
-      "ends": "19. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/pk",
-      "bounds": [
-        0.388,
-        0.753,
-        0.639,
-        0.92
-      ],
-      "image": "assets/offers/rema-zQdcLIiC3EwR5uQC.jpg",
-      "flyerOnly": true
-    },
-    {
-      "id": "rema-QwX90zHiGr40HOI8",
-      "chain": "rema",
-      "name": "Tasty Minis",
-      "brand": "",
-      "pack": "140 g",
-      "price": 29.9,
-      "unitPrice": "213,57 kr/kg",
-      "category": "other",
-      "page": 26,
-      "ends": "19. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/pk",
-      "bounds": [
-        0.687,
-        0.398,
-        0.939,
-        0.562
-      ],
-      "image": "assets/offers/rema-QwX90zHiGr40HOI8.jpg",
-      "flyerOnly": true
-    },
-    {
-      "id": "rema-FqRLNXPoXgJbtEMf",
-      "chain": "rema",
-      "name": "Pedigree Sausages",
-      "brand": "",
-      "pack": "60 g",
-      "price": 29.9,
-      "unitPrice": "498,33 kr/kg",
-      "category": "other",
-      "page": 26,
-      "ends": "19. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/pk",
-      "bounds": [
-        0.088,
-        0.398,
-        0.339,
-        0.562
-      ],
-      "image": "assets/offers/rema-FqRLNXPoXgJbtEMf.jpg",
-      "flyerOnly": true
-    },
-    {
-      "id": "rema-fatUxOAAzq_kcxR_",
-      "chain": "rema",
-      "name": "Poultry",
-      "brand": "",
-      "pack": "300 g",
-      "price": 39.9,
-      "unitPrice": "133,00 kr/kg",
-      "category": "other",
-      "page": 26,
-      "ends": "19. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/pk",
-      "bounds": [
-        0.687,
-        0.753,
-        0.939,
-        0.92
-      ],
-      "image": "assets/offers/rema-fatUxOAAzq_kcxR_.jpg",
-      "flyerOnly": true
-    },
-    {
-      "id": "rema-TqRPl6lM-9qdNK3n",
-      "chain": "rema",
-      "name": "Sheba Tunfisk",
-      "brand": "",
-      "pack": "0,09 kg",
-      "price": 10.9,
-      "unitPrice": "121,11 kr/kg",
-      "category": "dinner",
-      "page": 26,
-      "ends": "19. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/pk",
-      "bounds": [
-        0.687,
-        0.575,
-        0.939,
-        0.741
-      ],
-      "image": "assets/offers/rema-TqRPl6lM-9qdNK3n.jpg",
-      "flyerOnly": true
-    },
-    {
       "id": "rema-kcdT0k7nu5_MDk_t",
       "chain": "rema",
       "name": "Sheba Soup",
@@ -5052,72 +4946,6 @@ window.MATKUPP_DATA = {
         0.92
       ],
       "image": "assets/offers/rema-kcdT0k7nu5_MDk_t.jpg",
-      "flyerOnly": true
-    },
-    {
-      "id": "rema-GpPVSXur5suuXkyv",
-      "chain": "rema",
-      "name": "Sheba Fjærkre",
-      "brand": "",
-      "pack": "85 g",
-      "price": 10.9,
-      "unitPrice": "128,24 kr/kg",
-      "category": "other",
-      "page": 26,
-      "ends": "19. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/pk",
-      "bounds": [
-        0.088,
-        0.575,
-        0.339,
-        0.741
-      ],
-      "image": "assets/offers/rema-GpPVSXur5suuXkyv.jpg",
-      "flyerOnly": true
-    },
-    {
-      "id": "rema-88ZobQfWxZJ3H6MG",
-      "chain": "rema",
-      "name": "Sheba Selection",
-      "brand": "",
-      "pack": "85 g",
-      "price": 10.9,
-      "unitPrice": "128,24 kr/kg",
-      "category": "other",
-      "page": 26,
-      "ends": "19. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/pk",
-      "bounds": [
-        0.388,
-        0.575,
-        0.639,
-        0.741
-      ],
-      "image": "assets/offers/rema-88ZobQfWxZJ3H6MG.jpg",
-      "flyerOnly": true
-    },
-    {
-      "id": "rema-e2JUjWrB-DwvxcWO",
-      "chain": "rema",
-      "name": "Kylling Dreamies",
-      "brand": "",
-      "pack": "60 g",
-      "price": 19.9,
-      "unitPrice": "331,67 kr/kg",
-      "category": "dinner",
-      "page": 26,
-      "ends": "19. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/pk",
-      "bounds": [
-        0.388,
-        0.134,
-        0.639,
-        0.384
-      ],
-      "image": "assets/offers/rema-e2JUjWrB-DwvxcWO.jpg",
       "flyerOnly": true
     },
     {
@@ -5187,23 +5015,268 @@ window.MATKUPP_DATA = {
       "flyerOnly": true
     },
     {
+      "id": "rema-TqRPl6lM-9qdNK3n",
+      "chain": "rema",
+      "name": "Sheba Tunfisk",
+      "brand": "",
+      "pack": "0,09 kg",
+      "price": 10.9,
+      "unitPrice": "121,11 kr/kg",
+      "category": "dinner",
+      "page": 26,
+      "ends": "19. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/pk",
+      "bounds": [
+        0.687,
+        0.575,
+        0.939,
+        0.741
+      ],
+      "image": "assets/offers/rema-TqRPl6lM-9qdNK3n.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "rema-QwX90zHiGr40HOI8",
+      "chain": "rema",
+      "name": "Tasty Minis",
+      "brand": "",
+      "pack": "140 g",
+      "price": 29.9,
+      "unitPrice": "213,57 kr/kg",
+      "category": "other",
+      "page": 26,
+      "ends": "19. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/pk",
+      "bounds": [
+        0.687,
+        0.398,
+        0.939,
+        0.562
+      ],
+      "image": "assets/offers/rema-QwX90zHiGr40HOI8.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "rema-88ZobQfWxZJ3H6MG",
+      "chain": "rema",
+      "name": "Sheba Selection",
+      "brand": "",
+      "pack": "85 g",
+      "price": 10.9,
+      "unitPrice": "128,24 kr/kg",
+      "category": "other",
+      "page": 26,
+      "ends": "19. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/pk",
+      "bounds": [
+        0.388,
+        0.575,
+        0.639,
+        0.741
+      ],
+      "image": "assets/offers/rema-88ZobQfWxZJ3H6MG.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "rema-zQdcLIiC3EwR5uQC",
+      "chain": "rema",
+      "name": "Fish",
+      "brand": "",
+      "pack": "300 g",
+      "price": 39.9,
+      "unitPrice": "133,00 kr/kg",
+      "category": "other",
+      "page": 26,
+      "ends": "19. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/pk",
+      "bounds": [
+        0.388,
+        0.753,
+        0.639,
+        0.92
+      ],
+      "image": "assets/offers/rema-zQdcLIiC3EwR5uQC.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "rema-GpPVSXur5suuXkyv",
+      "chain": "rema",
+      "name": "Sheba Fjærkre",
+      "brand": "",
+      "pack": "85 g",
+      "price": 10.9,
+      "unitPrice": "128,24 kr/kg",
+      "category": "other",
+      "page": 26,
+      "ends": "19. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/pk",
+      "bounds": [
+        0.088,
+        0.575,
+        0.339,
+        0.741
+      ],
+      "image": "assets/offers/rema-GpPVSXur5suuXkyv.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "rema-fatUxOAAzq_kcxR_",
+      "chain": "rema",
+      "name": "Poultry",
+      "brand": "",
+      "pack": "300 g",
+      "price": 39.9,
+      "unitPrice": "133,00 kr/kg",
+      "category": "other",
+      "page": 26,
+      "ends": "19. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/pk",
+      "bounds": [
+        0.687,
+        0.753,
+        0.939,
+        0.92
+      ],
+      "image": "assets/offers/rema-fatUxOAAzq_kcxR_.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "rema-FqRLNXPoXgJbtEMf",
+      "chain": "rema",
+      "name": "Pedigree Sausages",
+      "brand": "",
+      "pack": "60 g",
+      "price": 29.9,
+      "unitPrice": "498,33 kr/kg",
+      "category": "other",
+      "page": 26,
+      "ends": "19. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/pk",
+      "bounds": [
+        0.088,
+        0.398,
+        0.339,
+        0.562
+      ],
+      "image": "assets/offers/rema-FqRLNXPoXgJbtEMf.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "rema-e2JUjWrB-DwvxcWO",
+      "chain": "rema",
+      "name": "Kylling Dreamies",
+      "brand": "",
+      "pack": "60 g",
+      "price": 19.9,
+      "unitPrice": "331,67 kr/kg",
+      "category": "dinner",
+      "page": 26,
+      "ends": "19. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/pk",
+      "bounds": [
+        0.388,
+        0.134,
+        0.639,
+        0.384
+      ],
+      "image": "assets/offers/rema-e2JUjWrB-DwvxcWO.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "rema-ocr-p12-1",
+      "chain": "rema",
+      "name": "Pa Fersk Frukt",
+      "brand": "",
+      "pack": "Se avis",
+      "price": null,
+      "unitPrice": "",
+      "category": "produce",
+      "page": 12,
+      "ends": "19. des.",
+      "note": "-10% i ukens kundeavis.",
+      "amount": "",
+      "offerLabel": "-10%",
+      "bounds": [
+        0.04,
+        0.848,
+        0.96,
+        0.95
+      ],
+      "image": "assets/offers/rema-ocr-p12-1.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "rema-ocr-p13-1",
+      "chain": "rema",
+      "name": "Pa Fersk Frukt",
+      "brand": "",
+      "pack": "Se avis",
+      "price": null,
+      "unitPrice": "",
+      "category": "produce",
+      "page": 13,
+      "ends": "19. des.",
+      "note": "-10% i ukens kundeavis.",
+      "amount": "",
+      "offerLabel": "-10%",
+      "bounds": [
+        0.04,
+        0.848,
+        0.96,
+        0.95
+      ],
+      "image": "assets/offers/rema-ocr-p13-1.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "rema-ocr-p14-1",
+      "chain": "rema",
+      "name": "Pa Fersk Frukt",
+      "brand": "",
+      "pack": "Se avis",
+      "price": null,
+      "unitPrice": "",
+      "category": "produce",
+      "page": 14,
+      "ends": "19. des.",
+      "note": "-10% i ukens kundeavis.",
+      "amount": "",
+      "offerLabel": "-10%",
+      "bounds": [
+        0.04,
+        0.848,
+        0.96,
+        0.95
+      ],
+      "image": "assets/offers/rema-ocr-p14-1.jpg",
+      "flyerOnly": true
+    },
+    {
       "id": "kiwi-oe1KER7ObTw_8j1i",
       "chain": "kiwi",
       "name": "Vossakorv",
       "brand": "",
       "pack": "350 g",
-      "price": 19.8,
-      "unitPrice": "56,57 kr/kg",
+      "price": 18.9,
+      "unitPrice": "54,00 kr/kg",
       "category": "other",
       "page": 1,
       "ends": "20. des.",
       "note": "Pris fra ukens kundeavis.",
       "amount": "kr/pk",
       "bounds": [
-        0.353,
-        0.622,
-        0.625,
-        0.935
+        0.35,
+        0.62,
+        0.64,
+        0.93
       ],
       "image": "assets/offers/kiwi-oe1KER7ObTw_8j1i.jpg",
       "flyerOnly": true
@@ -5222,10 +5295,10 @@ window.MATKUPP_DATA = {
       "note": "Pris fra ukens kundeavis.",
       "amount": "kr/pk",
       "bounds": [
-        0.354,
-        0.345,
-        0.672,
-        0.627
+        0.35,
+        0.34,
+        0.676,
+        0.63
       ],
       "image": "assets/offers/kiwi-cFC5swmNrx8qHF_B.jpg",
       "flyerOnly": true
@@ -5236,20 +5309,64 @@ window.MATKUPP_DATA = {
       "name": "Vossakorv",
       "brand": "",
       "pack": "350 g",
-      "price": 19.8,
-      "unitPrice": "56,57 kr/kg",
+      "price": 18.9,
+      "unitPrice": "54,00 kr/kg",
       "category": "other",
       "page": 3,
       "ends": "20. des.",
       "note": "Pris fra ukens kundeavis.",
       "amount": "kr/pk",
       "bounds": [
-        0.36,
+        0.35,
         0.6,
         0.66,
         0.93
       ],
       "image": "assets/offers/kiwi-CuxPzFqRASInLZ_j.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "kiwi-M7xx-xWnC-r_M01Z",
+      "chain": "kiwi",
+      "name": "Grov Sennep",
+      "brand": "",
+      "pack": "275 g",
+      "price": 15.9,
+      "unitPrice": "57,82 kr/kg",
+      "category": "other",
+      "page": 4,
+      "ends": "20. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/pk",
+      "bounds": [
+        0.65,
+        0.61,
+        0.96,
+        0.94
+      ],
+      "image": "assets/offers/kiwi-M7xx-xWnC-r_M01Z.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "kiwi-diA_HtlnQGoxEUfx",
+      "chain": "kiwi",
+      "name": "Pariseragurker",
+      "brand": "",
+      "pack": "580 g",
+      "price": 19.9,
+      "unitPrice": "34,31 kr/kg",
+      "category": "produce",
+      "page": 4,
+      "ends": "20. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/pk",
+      "bounds": [
+        0.34,
+        0.61,
+        0.66,
+        0.94
+      ],
+      "image": "assets/offers/kiwi-diA_HtlnQGoxEUfx.jpg",
       "flyerOnly": true
     },
     {
@@ -5266,10 +5383,10 @@ window.MATKUPP_DATA = {
       "note": "Pris fra ukens kundeavis.",
       "amount": "kr/stk",
       "bounds": [
-        0.015,
-        0.595,
-        0.34,
-        0.93
+        0.01,
+        0.59,
+        0.36,
+        0.94
       ],
       "image": "assets/offers/kiwi-Qh8Y7MHOF3AnmEuq.jpg",
       "flyerOnly": true
@@ -5289,9 +5406,9 @@ window.MATKUPP_DATA = {
       "amount": "kr/pk",
       "bounds": [
         0.49,
-        0.245,
-        0.94,
-        0.585
+        0.24,
+        0.93,
+        0.59
       ],
       "image": "assets/offers/kiwi-u4q47nThCQ25JFqu.jpg",
       "flyerOnly": true
@@ -5310,56 +5427,12 @@ window.MATKUPP_DATA = {
       "note": "Pris fra ukens kundeavis.",
       "amount": "kr/pk",
       "bounds": [
-        0.025,
-        0.245,
-        0.49,
-        0.585
+        0.02,
+        0.24,
+        0.5,
+        0.59
       ],
       "image": "assets/offers/kiwi-AhDBlaHEiUCRYn8K.jpg",
-      "flyerOnly": true
-    },
-    {
-      "id": "kiwi-diA_HtlnQGoxEUfx",
-      "chain": "kiwi",
-      "name": "Pariseragurker",
-      "brand": "",
-      "pack": "580 g",
-      "price": 19.9,
-      "unitPrice": "34,31 kr/kg",
-      "category": "produce",
-      "page": 4,
-      "ends": "20. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/pk",
-      "bounds": [
-        0.34,
-        0.615,
-        0.665,
-        0.93
-      ],
-      "image": "assets/offers/kiwi-diA_HtlnQGoxEUfx.jpg",
-      "flyerOnly": true
-    },
-    {
-      "id": "kiwi-M7xx-xWnC-r_M01Z",
-      "chain": "kiwi",
-      "name": "Grov Sennep",
-      "brand": "",
-      "pack": "275 g",
-      "price": 16.9,
-      "unitPrice": "61,45 kr/kg",
-      "category": "other",
-      "page": 4,
-      "ends": "20. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/pk",
-      "bounds": [
-        0.665,
-        0.625,
-        0.955,
-        0.93
-      ],
-      "image": "assets/offers/kiwi-M7xx-xWnC-r_M01Z.jpg",
       "flyerOnly": true
     },
     {
@@ -5368,42 +5441,20 @@ window.MATKUPP_DATA = {
       "name": "Lutefiskbacon",
       "brand": "",
       "pack": "250 g",
-      "price": 26.9,
-      "unitPrice": "107,60 kr/kg",
+      "price": 26.8,
+      "unitPrice": "107,20 kr/kg",
       "category": "dinner",
       "page": 7,
       "ends": "20. des.",
       "note": "Pris fra ukens kundeavis.",
       "amount": "kr/pk",
       "bounds": [
-        0.57,
+        0.56,
         0.58,
-        0.91,
+        0.96,
         0.93
       ],
       "image": "assets/offers/kiwi-S4qIUn_9xsq_0PAd.jpg",
-      "flyerOnly": true
-    },
-    {
-      "id": "kiwi-thTeFEM0-5DlWRik",
-      "chain": "kiwi",
-      "name": "Julesylte Rund Hel",
-      "brand": "",
-      "pack": "Pr. kg",
-      "price": 229.0,
-      "unitPrice": "229,00 kr/kg",
-      "category": "basics",
-      "page": 8,
-      "ends": "20. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/kg",
-      "bounds": [
-        0.03,
-        0.24,
-        0.48,
-        0.585
-      ],
-      "image": "assets/offers/kiwi-thTeFEM0-5DlWRik.jpg",
       "flyerOnly": true
     },
     {
@@ -5429,28 +5480,6 @@ window.MATKUPP_DATA = {
       "flyerOnly": true
     },
     {
-      "id": "kiwi-RR-hFvSM2STrGVnn",
-      "chain": "kiwi",
-      "name": "Ørret Røkt Skivet",
-      "brand": "",
-      "pack": "Pr. hg",
-      "price": 46.9,
-      "unitPrice": "469,00 kr/kg",
-      "category": "dinner",
-      "page": 8,
-      "ends": "20. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/hg",
-      "bounds": [
-        0.03,
-        0.59,
-        0.48,
-        0.93
-      ],
-      "image": "assets/offers/kiwi-RR-hFvSM2STrGVnn.jpg",
-      "flyerOnly": true
-    },
-    {
       "id": "kiwi-qrxbdxUn4Ti3l1dY",
       "chain": "kiwi",
       "name": "Laks Røkt Halvside",
@@ -5473,25 +5502,47 @@ window.MATKUPP_DATA = {
       "flyerOnly": true
     },
     {
-      "id": "kiwi-mmxw4iURP-xBhQfn",
+      "id": "kiwi-thTeFEM0-5DlWRik",
       "chain": "kiwi",
-      "name": "Juleskinke",
+      "name": "Julesylte Rund Hel",
       "brand": "",
-      "pack": "250 g",
-      "price": 69.9,
-      "unitPrice": "279,60 kr/kg",
-      "category": "dinner",
-      "page": 9,
+      "pack": "Pr. kg",
+      "price": 229.0,
+      "unitPrice": "229,00 kr/kg",
+      "category": "basics",
+      "page": 8,
       "ends": "20. des.",
       "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/pk",
+      "amount": "kr/kg",
       "bounds": [
-        0.61,
-        0.245,
-        0.965,
-        0.618
+        0.03,
+        0.24,
+        0.48,
+        0.585
       ],
-      "image": "assets/offers/kiwi-mmxw4iURP-xBhQfn.jpg",
+      "image": "assets/offers/kiwi-thTeFEM0-5DlWRik.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "kiwi-RR-hFvSM2STrGVnn",
+      "chain": "kiwi",
+      "name": "Ørret Røkt Skivet",
+      "brand": "",
+      "pack": "Pr. hg",
+      "price": 46.9,
+      "unitPrice": "469,00 kr/kg",
+      "category": "dinner",
+      "page": 8,
+      "ends": "20. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/hg",
+      "bounds": [
+        0.03,
+        0.59,
+        0.48,
+        0.93
+      ],
+      "image": "assets/offers/kiwi-RR-hFvSM2STrGVnn.jpg",
       "flyerOnly": true
     },
     {
@@ -5561,31 +5612,31 @@ window.MATKUPP_DATA = {
       "flyerOnly": true
     },
     {
-      "id": "kiwi-OlSjLKMxq4a-s9eu",
+      "id": "kiwi-mmxw4iURP-xBhQfn",
       "chain": "kiwi",
-      "name": "Gräddost",
+      "name": "Juleskinke",
       "brand": "",
-      "pack": "125 g",
-      "price": 29.9,
-      "unitPrice": "239,20 kr/kg",
-      "category": "basics",
-      "page": 10,
+      "pack": "250 g",
+      "price": 69.9,
+      "unitPrice": "279,60 kr/kg",
+      "category": "dinner",
+      "page": 9,
       "ends": "20. des.",
       "note": "Pris fra ukens kundeavis.",
       "amount": "kr/pk",
       "bounds": [
-        0.655,
-        0.228,
-        0.97,
-        0.585
+        0.61,
+        0.245,
+        0.965,
+        0.618
       ],
-      "image": "assets/offers/kiwi-OlSjLKMxq4a-s9eu.jpg",
+      "image": "assets/offers/kiwi-mmxw4iURP-xBhQfn.jpg",
       "flyerOnly": true
     },
     {
       "id": "kiwi-K6JOsssju4DZZG4K",
       "chain": "kiwi",
-      "name": "Camembert/brie",
+      "name": "Camembert",
       "brand": "",
       "pack": "150 g",
       "price": 34.9,
@@ -5596,34 +5647,34 @@ window.MATKUPP_DATA = {
       "note": "Pris fra ukens kundeavis.",
       "amount": "kr/pk",
       "bounds": [
-        0.02,
-        0.245,
-        0.34,
+        0.03,
+        0.29,
+        0.32,
         0.585
       ],
       "image": "assets/offers/kiwi-K6JOsssju4DZZG4K.jpg",
       "flyerOnly": true
     },
     {
-      "id": "kiwi-r216wkwo0Bu_J23z",
+      "id": "kiwi-zIYy_aezmEN_8QvE",
       "chain": "kiwi",
-      "name": "Julebrunost",
+      "name": "Brie",
       "brand": "",
-      "pack": "500 g",
-      "price": 39.9,
-      "unitPrice": "79,80 kr/kg",
-      "category": "basics",
+      "pack": "150 g",
+      "price": 32.9,
+      "unitPrice": "219,33 kr/kg",
+      "category": "other",
       "page": 10,
       "ends": "20. des.",
       "note": "Pris fra ukens kundeavis.",
       "amount": "kr/pk",
       "bounds": [
-        0.03,
-        0.601,
-        0.528,
-        0.93
+        0.32,
+        0.29,
+        0.645,
+        0.585
       ],
-      "image": "assets/offers/kiwi-r216wkwo0Bu_J23z.jpg",
+      "image": "assets/offers/kiwi-zIYy_aezmEN_8QvE.jpg",
       "flyerOnly": true
     },
     {
@@ -5632,17 +5683,17 @@ window.MATKUPP_DATA = {
       "name": "Edamer Ost",
       "brand": "",
       "pack": "850 g",
-      "price": 119.0,
-      "unitPrice": "140,00 kr/kg",
+      "price": 109.0,
+      "unitPrice": "128,24 kr/kg",
       "category": "basics",
       "page": 10,
       "ends": "20. des.",
       "note": "Pris fra ukens kundeavis.",
       "amount": "kr/pk",
       "bounds": [
-        0.53,
-        0.601,
-        0.935,
+        0.63,
+        0.63,
+        0.96,
         0.93
       ],
       "image": "assets/offers/kiwi-_jYVIv6VjB7LVoSR.jpg",
@@ -5662,56 +5713,56 @@ window.MATKUPP_DATA = {
       "note": "Pris fra ukens kundeavis.",
       "amount": "kr/pk",
       "bounds": [
-        0.325,
-        0.285,
-        0.665,
+        0.62,
+        0.29,
+        0.98,
         0.585
       ],
       "image": "assets/offers/kiwi-hAC97vPFMpegY7BF.jpg",
       "flyerOnly": true
     },
     {
-      "id": "kiwi-HrA9ixFwCbpUmT57",
+      "id": "kiwi-r216wkwo0Bu_J23z",
       "chain": "kiwi",
-      "name": "Speltbrød",
+      "name": "Julebrunost",
       "brand": "",
-      "pack": "530 g",
-      "price": 22.9,
-      "unitPrice": "43,21 kr/kg",
+      "pack": "500 g",
+      "price": 37.9,
+      "unitPrice": "75,80 kr/kg",
       "category": "basics",
-      "page": 11,
+      "page": 10,
       "ends": "20. des.",
       "note": "Pris fra ukens kundeavis.",
       "amount": "kr/pk",
       "bounds": [
-        0.5,
-        0.58,
-        0.94,
+        0.03,
+        0.63,
+        0.38,
         0.93
       ],
-      "image": "assets/offers/kiwi-HrA9ixFwCbpUmT57.jpg",
+      "image": "assets/offers/kiwi-r216wkwo0Bu_J23z.jpg",
       "flyerOnly": true
     },
     {
-      "id": "kiwi-VnV2mpdbOS65-t-1",
+      "id": "kiwi-OlSjLKMxq4a-s9eu",
       "chain": "kiwi",
-      "name": "Kornbrød",
+      "name": "Gräddost",
       "brand": "",
-      "pack": "680 g",
+      "pack": "125 g",
       "price": 29.9,
-      "unitPrice": "43,97 kr/kg",
+      "unitPrice": "239,20 kr/kg",
       "category": "basics",
-      "page": 11,
+      "page": 10,
       "ends": "20. des.",
       "note": "Pris fra ukens kundeavis.",
       "amount": "kr/pk",
       "bounds": [
-        0.02,
-        0.23,
-        0.46,
-        0.585
+        0.35,
+        0.58,
+        0.66,
+        0.93
       ],
-      "image": "assets/offers/kiwi-VnV2mpdbOS65-t-1.jpg",
+      "image": "assets/offers/kiwi-OlSjLKMxq4a-s9eu.jpg",
       "flyerOnly": true
     },
     {
@@ -5759,47 +5810,91 @@ window.MATKUPP_DATA = {
       "flyerOnly": true
     },
     {
-      "id": "kiwi-GUhDT9LPO9q23tJG",
+      "id": "kiwi-VnV2mpdbOS65-t-1",
       "chain": "kiwi",
-      "name": "Juletallerken",
+      "name": "Kornbrød",
       "brand": "",
-      "pack": "490 g",
-      "price": 99.0,
-      "unitPrice": "202,04 kr/kg",
-      "category": "other",
+      "pack": "680 g",
+      "price": 29.9,
+      "unitPrice": "43,97 kr/kg",
+      "category": "basics",
+      "page": 11,
+      "ends": "20. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/pk",
+      "bounds": [
+        0.02,
+        0.23,
+        0.46,
+        0.585
+      ],
+      "image": "assets/offers/kiwi-VnV2mpdbOS65-t-1.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "kiwi-HrA9ixFwCbpUmT57",
+      "chain": "kiwi",
+      "name": "Speltbrød",
+      "brand": "",
+      "pack": "530 g",
+      "price": 22.9,
+      "unitPrice": "43,21 kr/kg",
+      "category": "basics",
+      "page": 11,
+      "ends": "20. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/pk",
+      "bounds": [
+        0.5,
+        0.58,
+        0.94,
+        0.93
+      ],
+      "image": "assets/offers/kiwi-HrA9ixFwCbpUmT57.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "kiwi-Mz8AXReElHixA0zA",
+      "chain": "kiwi",
+      "name": "Peppes Pizza",
+      "brand": "",
+      "pack": "570 g",
+      "price": 39.9,
+      "unitPrice": "70,00 kr/kg",
+      "category": "dinner",
       "page": 12,
       "ends": "20. des.",
       "note": "Pris fra ukens kundeavis.",
       "amount": "kr/pk",
       "bounds": [
-        0.34,
-        0.25,
         0.65,
+        0.3,
+        0.98,
         0.6
       ],
-      "image": "assets/offers/kiwi-GUhDT9LPO9q23tJG.jpg",
+      "image": "assets/offers/kiwi-Mz8AXReElHixA0zA.jpg",
       "flyerOnly": true
     },
     {
-      "id": "kiwi-sL3AL6X5jnq1T844",
+      "id": "kiwi-E1cFmyHUADpGY9iW",
       "chain": "kiwi",
-      "name": "Juleskinke",
+      "name": "Salame Milano",
       "brand": "",
-      "pack": "Pr. kg",
-      "price": 199.0,
-      "unitPrice": "199,00 kr/kg",
+      "pack": "80 g",
+      "price": 39.9,
+      "unitPrice": "498,75 kr/kg",
       "category": "dinner",
       "page": 12,
       "ends": "20. des.",
       "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/kg",
+      "amount": "kr/pk",
       "bounds": [
         0.02,
-        0.27,
-        0.34,
-        0.585
+        0.63,
+        0.33,
+        0.93
       ],
-      "image": "assets/offers/kiwi-sL3AL6X5jnq1T844.jpg",
+      "image": "assets/offers/kiwi-E1cFmyHUADpGY9iW.jpg",
       "flyerOnly": true
     },
     {
@@ -5847,47 +5942,47 @@ window.MATKUPP_DATA = {
       "flyerOnly": true
     },
     {
-      "id": "kiwi-E1cFmyHUADpGY9iW",
+      "id": "kiwi-sL3AL6X5jnq1T844",
       "chain": "kiwi",
-      "name": "Salame Milano",
+      "name": "Juleskinke",
       "brand": "",
-      "pack": "80 g",
-      "price": 39.9,
-      "unitPrice": "498,75 kr/kg",
+      "pack": "Pr. kg",
+      "price": 199.0,
+      "unitPrice": "199,00 kr/kg",
       "category": "dinner",
       "page": 12,
       "ends": "20. des.",
       "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/pk",
+      "amount": "kr/kg",
       "bounds": [
         0.02,
-        0.63,
-        0.33,
-        0.93
+        0.27,
+        0.34,
+        0.585
       ],
-      "image": "assets/offers/kiwi-E1cFmyHUADpGY9iW.jpg",
+      "image": "assets/offers/kiwi-sL3AL6X5jnq1T844.jpg",
       "flyerOnly": true
     },
     {
-      "id": "kiwi-Mz8AXReElHixA0zA",
+      "id": "kiwi-GUhDT9LPO9q23tJG",
       "chain": "kiwi",
-      "name": "Peppes Pizza",
+      "name": "Juletallerken",
       "brand": "",
-      "pack": "570 g",
-      "price": 39.9,
-      "unitPrice": "70,00 kr/kg",
-      "category": "dinner",
+      "pack": "490 g",
+      "price": 99.0,
+      "unitPrice": "202,04 kr/kg",
+      "category": "other",
       "page": 12,
       "ends": "20. des.",
       "note": "Pris fra ukens kundeavis.",
       "amount": "kr/pk",
       "bounds": [
+        0.34,
+        0.25,
         0.65,
-        0.3,
-        0.98,
         0.6
       ],
-      "image": "assets/offers/kiwi-Mz8AXReElHixA0zA.jpg",
+      "image": "assets/offers/kiwi-GUhDT9LPO9q23tJG.jpg",
       "flyerOnly": true
     },
     {
@@ -5913,25 +6008,25 @@ window.MATKUPP_DATA = {
       "flyerOnly": true
     },
     {
-      "id": "kiwi-jgAYMDvnobPfICJc",
+      "id": "kiwi-HpZ5WGuNCfh9R1uL",
       "chain": "kiwi",
-      "name": "Julegrøt",
+      "name": "Spekeskinke",
       "brand": "",
-      "pack": "350 g",
-      "price": 29.9,
-      "unitPrice": "85,43 kr/kg",
+      "pack": "300 g",
+      "price": 99.0,
+      "unitPrice": "330,00 kr/kg",
       "category": "dinner",
       "page": 13,
       "ends": "20. des.",
       "note": "Pris fra ukens kundeavis.",
       "amount": "kr/pk",
       "bounds": [
-        0.62,
-        0.6,
-        0.98,
-        0.93
+        0.33,
+        0.24,
+        0.64,
+        0.58
       ],
-      "image": "assets/offers/kiwi-jgAYMDvnobPfICJc.jpg",
+      "image": "assets/offers/kiwi-HpZ5WGuNCfh9R1uL.jpg",
       "flyerOnly": true
     },
     {
@@ -5957,6 +6052,28 @@ window.MATKUPP_DATA = {
       "flyerOnly": true
     },
     {
+      "id": "kiwi-Ex31BjFgAQu4tG0B",
+      "chain": "kiwi",
+      "name": "Ekte Majones",
+      "brand": "",
+      "pack": "3 x 495 g",
+      "price": 39.9,
+      "unitPrice": "26,87 kr/kg",
+      "category": "basics",
+      "page": 13,
+      "ends": "20. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/pk",
+      "bounds": [
+        0.02,
+        0.25,
+        0.35,
+        0.58
+      ],
+      "image": "assets/offers/kiwi-Ex31BjFgAQu4tG0B.jpg",
+      "flyerOnly": true
+    },
+    {
       "id": "kiwi-pLnSNcOnhrfIB0J_",
       "chain": "kiwi",
       "name": "Flatbrød",
@@ -5979,47 +6096,25 @@ window.MATKUPP_DATA = {
       "flyerOnly": true
     },
     {
-      "id": "kiwi-HpZ5WGuNCfh9R1uL",
+      "id": "kiwi-jgAYMDvnobPfICJc",
       "chain": "kiwi",
-      "name": "Spekeskinke",
+      "name": "Julegrøt",
       "brand": "",
-      "pack": "300 g",
-      "price": 99.0,
-      "unitPrice": "330,00 kr/kg",
+      "pack": "350 g",
+      "price": 29.9,
+      "unitPrice": "85,43 kr/kg",
       "category": "dinner",
       "page": 13,
       "ends": "20. des.",
       "note": "Pris fra ukens kundeavis.",
       "amount": "kr/pk",
       "bounds": [
-        0.33,
-        0.24,
-        0.64,
-        0.58
+        0.62,
+        0.6,
+        0.98,
+        0.93
       ],
-      "image": "assets/offers/kiwi-HpZ5WGuNCfh9R1uL.jpg",
-      "flyerOnly": true
-    },
-    {
-      "id": "kiwi-Ex31BjFgAQu4tG0B",
-      "chain": "kiwi",
-      "name": "Ekte Majones",
-      "brand": "",
-      "pack": "3 x 495 g",
-      "price": 39.9,
-      "unitPrice": "26,87 kr/kg",
-      "category": "basics",
-      "page": 13,
-      "ends": "20. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/pk",
-      "bounds": [
-        0.02,
-        0.25,
-        0.35,
-        0.58
-      ],
-      "image": "assets/offers/kiwi-Ex31BjFgAQu4tG0B.jpg",
+      "image": "assets/offers/kiwi-jgAYMDvnobPfICJc.jpg",
       "flyerOnly": true
     },
     {
@@ -6045,28 +6140,6 @@ window.MATKUPP_DATA = {
       "flyerOnly": true
     },
     {
-      "id": "kiwi-mNYAUjErfZCVBYbl",
-      "chain": "kiwi",
-      "name": "Rødbeter",
-      "brand": "",
-      "pack": "500 g",
-      "price": 27.9,
-      "unitPrice": "55,80 kr/kg",
-      "category": "basics",
-      "page": 14,
-      "ends": "20. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/pk",
-      "bounds": [
-        0.03,
-        0.61,
-        0.34,
-        0.94
-      ],
-      "image": "assets/offers/kiwi-mNYAUjErfZCVBYbl.jpg",
-      "flyerOnly": true
-    },
-    {
       "id": "kiwi-HoIoQOtnWebxQlmb",
       "chain": "kiwi",
       "name": "Poteter",
@@ -6086,6 +6159,50 @@ window.MATKUPP_DATA = {
         0.59
       ],
       "image": "assets/offers/kiwi-HoIoQOtnWebxQlmb.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "kiwi-EmMx96xsCAgSgvQ9",
+      "chain": "kiwi",
+      "name": "Mandelpoteter",
+      "brand": "",
+      "pack": "2 kg",
+      "price": 19.7,
+      "unitPrice": "9,85 kr/kg",
+      "category": "produce",
+      "page": 14,
+      "ends": "20. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/pk",
+      "bounds": [
+        0.04,
+        0.25,
+        0.46,
+        0.59
+      ],
+      "image": "assets/offers/kiwi-EmMx96xsCAgSgvQ9.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "kiwi-mNYAUjErfZCVBYbl",
+      "chain": "kiwi",
+      "name": "Rødbeter",
+      "brand": "",
+      "pack": "500 g",
+      "price": 27.9,
+      "unitPrice": "55,80 kr/kg",
+      "category": "basics",
+      "page": 14,
+      "ends": "20. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/pk",
+      "bounds": [
+        0.03,
+        0.61,
+        0.34,
+        0.94
+      ],
+      "image": "assets/offers/kiwi-mNYAUjErfZCVBYbl.jpg",
       "flyerOnly": true
     },
     {
@@ -6111,25 +6228,47 @@ window.MATKUPP_DATA = {
       "flyerOnly": true
     },
     {
-      "id": "kiwi-EmMx96xsCAgSgvQ9",
+      "id": "kiwi-_4_Isk1irxQCrf2V",
       "chain": "kiwi",
-      "name": "Mandelpoteter",
+      "name": "Purre",
       "brand": "",
-      "pack": "2 kg",
-      "price": 19.7,
-      "unitPrice": "9,85 kr/kg",
+      "pack": "Pr. kg",
+      "price": 27.9,
+      "unitPrice": "27,90 kr/kg",
       "category": "produce",
-      "page": 14,
+      "page": 15,
       "ends": "20. des.",
       "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/pk",
+      "amount": "kr/kg",
       "bounds": [
-        0.04,
-        0.25,
-        0.46,
-        0.59
+        0.32,
+        0.58,
+        0.65,
+        0.93
       ],
-      "image": "assets/offers/kiwi-EmMx96xsCAgSgvQ9.jpg",
+      "image": "assets/offers/kiwi-_4_Isk1irxQCrf2V.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "kiwi-_CN-B2GwCcKcg_K1",
+      "chain": "kiwi",
+      "name": "Kålrot",
+      "brand": "",
+      "pack": "Pr. kg",
+      "price": 8.9,
+      "unitPrice": "8,90 kr/kg",
+      "category": "produce",
+      "page": 15,
+      "ends": "20. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/kg",
+      "bounds": [
+        0.49,
+        0.26,
+        0.97,
+        0.58
+      ],
+      "image": "assets/offers/kiwi-_CN-B2GwCcKcg_K1.jpg",
       "flyerOnly": true
     },
     {
@@ -6177,50 +6316,6 @@ window.MATKUPP_DATA = {
       "flyerOnly": true
     },
     {
-      "id": "kiwi-_CN-B2GwCcKcg_K1",
-      "chain": "kiwi",
-      "name": "Kålrot",
-      "brand": "",
-      "pack": "Pr. kg",
-      "price": 8.9,
-      "unitPrice": "8,90 kr/kg",
-      "category": "produce",
-      "page": 15,
-      "ends": "20. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/kg",
-      "bounds": [
-        0.49,
-        0.26,
-        0.97,
-        0.58
-      ],
-      "image": "assets/offers/kiwi-_CN-B2GwCcKcg_K1.jpg",
-      "flyerOnly": true
-    },
-    {
-      "id": "kiwi-_4_Isk1irxQCrf2V",
-      "chain": "kiwi",
-      "name": "Purre",
-      "brand": "",
-      "pack": "Pr. kg",
-      "price": 27.9,
-      "unitPrice": "27,90 kr/kg",
-      "category": "produce",
-      "page": 15,
-      "ends": "20. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/kg",
-      "bounds": [
-        0.32,
-        0.58,
-        0.65,
-        0.93
-      ],
-      "image": "assets/offers/kiwi-_4_Isk1irxQCrf2V.jpg",
-      "flyerOnly": true
-    },
-    {
       "id": "kiwi-xhfCT7jzIhqtavA2",
       "chain": "kiwi",
       "name": "Kinakål",
@@ -6240,50 +6335,6 @@ window.MATKUPP_DATA = {
         0.93
       ],
       "image": "assets/offers/kiwi-xhfCT7jzIhqtavA2.jpg",
-      "flyerOnly": true
-    },
-    {
-      "id": "kiwi-8uWZddJxPH6GT7i6",
-      "chain": "kiwi",
-      "name": "Rødløk",
-      "brand": "",
-      "pack": "2 x",
-      "price": 16.9,
-      "unitPrice": "",
-      "category": "produce",
-      "page": 16,
-      "ends": "20. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/pk",
-      "bounds": [
-        0.5,
-        0.59,
-        0.98,
-        0.94
-      ],
-      "image": "assets/offers/kiwi-8uWZddJxPH6GT7i6.jpg",
-      "flyerOnly": true
-    },
-    {
-      "id": "kiwi-BlHkqziiRn_lxOzq",
-      "chain": "kiwi",
-      "name": "Rødkål",
-      "brand": "",
-      "pack": "Pr. kg",
-      "price": 9.9,
-      "unitPrice": "9,90 kr/kg",
-      "category": "produce",
-      "page": 16,
-      "ends": "20. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/kg",
-      "bounds": [
-        0.03,
-        0.25,
-        0.49,
-        0.59
-      ],
-      "image": "assets/offers/kiwi-BlHkqziiRn_lxOzq.jpg",
       "flyerOnly": true
     },
     {
@@ -6309,6 +6360,28 @@ window.MATKUPP_DATA = {
       "flyerOnly": true
     },
     {
+      "id": "kiwi-8uWZddJxPH6GT7i6",
+      "chain": "kiwi",
+      "name": "Rødløk",
+      "brand": "",
+      "pack": "2 x",
+      "price": 16.9,
+      "unitPrice": "",
+      "category": "produce",
+      "page": 16,
+      "ends": "20. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/pk",
+      "bounds": [
+        0.5,
+        0.59,
+        0.98,
+        0.94
+      ],
+      "image": "assets/offers/kiwi-8uWZddJxPH6GT7i6.jpg",
+      "flyerOnly": true
+    },
+    {
       "id": "kiwi-p3NDRChIkH8_kofv",
       "chain": "kiwi",
       "name": "Hodekål",
@@ -6328,6 +6401,72 @@ window.MATKUPP_DATA = {
         0.59
       ],
       "image": "assets/offers/kiwi-p3NDRChIkH8_kofv.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "kiwi-BlHkqziiRn_lxOzq",
+      "chain": "kiwi",
+      "name": "Rødkål",
+      "brand": "",
+      "pack": "Pr. kg",
+      "price": 9.9,
+      "unitPrice": "9,90 kr/kg",
+      "category": "produce",
+      "page": 16,
+      "ends": "20. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/kg",
+      "bounds": [
+        0.03,
+        0.25,
+        0.49,
+        0.59
+      ],
+      "image": "assets/offers/kiwi-BlHkqziiRn_lxOzq.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "kiwi-xIEUBb5B4BUXgnS4",
+      "chain": "kiwi",
+      "name": "Klementiner",
+      "brand": "",
+      "pack": "Pr. kg",
+      "price": 14.9,
+      "unitPrice": "14,90 kr/kg",
+      "category": "produce",
+      "page": 17,
+      "ends": "20. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/kg",
+      "bounds": [
+        0.51,
+        0.235,
+        0.995,
+        0.585
+      ],
+      "image": "assets/offers/kiwi-xIEUBb5B4BUXgnS4.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "kiwi-xjYHADLsxb3wWLXA",
+      "chain": "kiwi",
+      "name": "Klementiner",
+      "brand": "",
+      "pack": "Pr. kg",
+      "price": 19.9,
+      "unitPrice": "19,90 kr/kg",
+      "category": "produce",
+      "page": 17,
+      "ends": "20. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/kg",
+      "bounds": [
+        0.0,
+        0.235,
+        0.585,
+        0.585
+      ],
+      "image": "assets/offers/kiwi-xjYHADLsxb3wWLXA.jpg",
       "flyerOnly": true
     },
     {
@@ -6375,47 +6514,47 @@ window.MATKUPP_DATA = {
       "flyerOnly": true
     },
     {
-      "id": "kiwi-xjYHADLsxb3wWLXA",
+      "id": "kiwi-_4s9XNgWyecoZ92u",
       "chain": "kiwi",
-      "name": "Klementiner",
+      "name": "Ertestuing",
       "brand": "",
-      "pack": "Pr. kg",
+      "pack": "400 g",
       "price": 19.9,
-      "unitPrice": "19,90 kr/kg",
-      "category": "produce",
-      "page": 17,
+      "unitPrice": "49,75 kr/kg",
+      "category": "basics",
+      "page": 18,
       "ends": "20. des.",
       "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/kg",
+      "amount": "kr/pk",
       "bounds": [
-        0.0,
-        0.235,
-        0.585,
-        0.585
+        0.025,
+        0.615,
+        0.335,
+        0.935
       ],
-      "image": "assets/offers/kiwi-xjYHADLsxb3wWLXA.jpg",
+      "image": "assets/offers/kiwi-_4s9XNgWyecoZ92u.jpg",
       "flyerOnly": true
     },
     {
-      "id": "kiwi-xIEUBb5B4BUXgnS4",
+      "id": "kiwi-sXsB39H5niQXHd4J",
       "chain": "kiwi",
-      "name": "Klementiner",
+      "name": "Kålrotstappe",
       "brand": "",
       "pack": "Pr. kg",
-      "price": 14.9,
-      "unitPrice": "14,90 kr/kg",
+      "price": 39.9,
+      "unitPrice": "39,90 kr/kg",
       "category": "produce",
-      "page": 17,
+      "page": 18,
       "ends": "20. des.",
       "note": "Pris fra ukens kundeavis.",
       "amount": "kr/kg",
       "bounds": [
-        0.51,
-        0.235,
-        0.995,
-        0.585
+        0.335,
+        0.615,
+        0.645,
+        0.935
       ],
-      "image": "assets/offers/kiwi-xIEUBb5B4BUXgnS4.jpg",
+      "image": "assets/offers/kiwi-sXsB39H5niQXHd4J.jpg",
       "flyerOnly": true
     },
     {
@@ -6485,50 +6624,6 @@ window.MATKUPP_DATA = {
       "flyerOnly": true
     },
     {
-      "id": "kiwi-sXsB39H5niQXHd4J",
-      "chain": "kiwi",
-      "name": "Kålrotstappe",
-      "brand": "",
-      "pack": "Pr. kg",
-      "price": 39.9,
-      "unitPrice": "39,90 kr/kg",
-      "category": "produce",
-      "page": 18,
-      "ends": "20. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/kg",
-      "bounds": [
-        0.335,
-        0.615,
-        0.645,
-        0.935
-      ],
-      "image": "assets/offers/kiwi-sXsB39H5niQXHd4J.jpg",
-      "flyerOnly": true
-    },
-    {
-      "id": "kiwi-_4s9XNgWyecoZ92u",
-      "chain": "kiwi",
-      "name": "Ertestuing",
-      "brand": "",
-      "pack": "400 g",
-      "price": 19.9,
-      "unitPrice": "49,75 kr/kg",
-      "category": "basics",
-      "page": 18,
-      "ends": "20. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/pk",
-      "bounds": [
-        0.025,
-        0.615,
-        0.335,
-        0.935
-      ],
-      "image": "assets/offers/kiwi-_4s9XNgWyecoZ92u.jpg",
-      "flyerOnly": true
-    },
-    {
       "id": "kiwi-wTIYaAZAsWd3KBTl",
       "chain": "kiwi",
       "name": "Mandelpoteter",
@@ -6548,50 +6643,6 @@ window.MATKUPP_DATA = {
         0.605
       ],
       "image": "assets/offers/kiwi-wTIYaAZAsWd3KBTl.jpg",
-      "flyerOnly": true
-    },
-    {
-      "id": "kiwi-FynhNTfuXw_tRMh_",
-      "chain": "kiwi",
-      "name": "Mosekrans",
-      "brand": "",
-      "pack": "1 stk",
-      "price": 179.0,
-      "unitPrice": "",
-      "category": "other",
-      "page": 19,
-      "ends": "20. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/stk",
-      "bounds": [
-        0.28,
-        0.58,
-        0.62,
-        0.94
-      ],
-      "image": "assets/offers/kiwi-FynhNTfuXw_tRMh_.jpg",
-      "flyerOnly": true
-    },
-    {
-      "id": "kiwi-ZR0-x9kVpt9BRCzq",
-      "chain": "kiwi",
-      "name": "Barkrans",
-      "brand": "",
-      "pack": "1 stk",
-      "price": 199.0,
-      "unitPrice": "",
-      "category": "other",
-      "page": 19,
-      "ends": "20. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/stk",
-      "bounds": [
-        0.6,
-        0.58,
-        0.99,
-        0.94
-      ],
-      "image": "assets/offers/kiwi-ZR0-x9kVpt9BRCzq.jpg",
       "flyerOnly": true
     },
     {
@@ -6639,6 +6690,28 @@ window.MATKUPP_DATA = {
       "flyerOnly": true
     },
     {
+      "id": "kiwi-ZR0-x9kVpt9BRCzq",
+      "chain": "kiwi",
+      "name": "Barkrans",
+      "brand": "",
+      "pack": "1 stk",
+      "price": 199.0,
+      "unitPrice": "",
+      "category": "other",
+      "page": 19,
+      "ends": "20. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/stk",
+      "bounds": [
+        0.6,
+        0.58,
+        0.99,
+        0.94
+      ],
+      "image": "assets/offers/kiwi-ZR0-x9kVpt9BRCzq.jpg",
+      "flyerOnly": true
+    },
+    {
       "id": "kiwi--F0RRAvopdJ1pzrX",
       "chain": "kiwi",
       "name": "Julestjerne",
@@ -6661,25 +6734,25 @@ window.MATKUPP_DATA = {
       "flyerOnly": true
     },
     {
-      "id": "kiwi--bJ8xTMwI8D94PKp",
+      "id": "kiwi-FynhNTfuXw_tRMh_",
       "chain": "kiwi",
-      "name": "Evergood Kaffe",
+      "name": "Mosekrans",
       "brand": "",
-      "pack": "500 g",
-      "price": 77.9,
-      "unitPrice": "155,80 kr/kg",
-      "category": "basics",
-      "page": 20,
+      "pack": "1 stk",
+      "price": 179.0,
+      "unitPrice": "",
+      "category": "other",
+      "page": 19,
       "ends": "20. des.",
       "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/pk",
+      "amount": "kr/stk",
       "bounds": [
-        0.13,
-        0.22,
-        0.87,
-        0.59
+        0.28,
+        0.58,
+        0.62,
+        0.94
       ],
-      "image": "assets/offers/kiwi--bJ8xTMwI8D94PKp.jpg",
+      "image": "assets/offers/kiwi-FynhNTfuXw_tRMh_.jpg",
       "flyerOnly": true
     },
     {
@@ -6702,6 +6775,28 @@ window.MATKUPP_DATA = {
         0.93
       ],
       "image": "assets/offers/kiwi-tFrStwg3NhPjr3Ic.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "kiwi--bJ8xTMwI8D94PKp",
+      "chain": "kiwi",
+      "name": "Evergood Kaffe",
+      "brand": "",
+      "pack": "500 g",
+      "price": 77.9,
+      "unitPrice": "155,80 kr/kg",
+      "category": "basics",
+      "page": 20,
+      "ends": "20. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/pk",
+      "bounds": [
+        0.13,
+        0.22,
+        0.87,
+        0.59
+      ],
+      "image": "assets/offers/kiwi--bJ8xTMwI8D94PKp.jpg",
       "flyerOnly": true
     },
     {
@@ -6793,28 +6888,6 @@ window.MATKUPP_DATA = {
       "flyerOnly": true
     },
     {
-      "id": "kiwi-tJUR1mCfskwyvuWX",
-      "chain": "kiwi",
-      "name": "Premium Fløteis",
-      "brand": "",
-      "pack": "0,8–0,85 l",
-      "price": 69.9,
-      "unitPrice": "87,38 kr/l",
-      "category": "basics",
-      "page": 22,
-      "ends": "20. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/pk",
-      "bounds": [
-        0.03,
-        0.58,
-        0.96,
-        0.935
-      ],
-      "image": "assets/offers/kiwi-tJUR1mCfskwyvuWX.jpg",
-      "flyerOnly": true
-    },
-    {
       "id": "kiwi-cH2Qa_nmqLMdw2G0",
       "chain": "kiwi",
       "name": "Potetgull",
@@ -6837,47 +6910,25 @@ window.MATKUPP_DATA = {
       "flyerOnly": true
     },
     {
-      "id": "kiwi-9KVlzNZwLeziQ2ob",
+      "id": "kiwi-tJUR1mCfskwyvuWX",
       "chain": "kiwi",
-      "name": "Julebrus",
+      "name": "Premium Fløteis",
       "brand": "",
-      "pack": "1,5 l",
-      "price": 18.9,
-      "unitPrice": "12,60 kr/l",
-      "category": "other",
-      "page": 23,
+      "pack": "0,8–0,85 l",
+      "price": 69.9,
+      "unitPrice": "87,38 kr/l",
+      "category": "basics",
+      "page": 22,
       "ends": "20. des.",
       "note": "Pris fra ukens kundeavis.",
       "amount": "kr/pk",
       "bounds": [
-        0.33,
-        0.23,
-        0.64,
-        0.64
+        0.03,
+        0.58,
+        0.96,
+        0.935
       ],
-      "image": "assets/offers/kiwi-9KVlzNZwLeziQ2ob.jpg",
-      "flyerOnly": true
-    },
-    {
-      "id": "kiwi-D-lzt6dXS2VjXzZk",
-      "chain": "kiwi",
-      "name": "Appelsinjuice",
-      "brand": "",
-      "pack": "1 l",
-      "price": 39.9,
-      "unitPrice": "39,90 kr/l",
-      "category": "produce",
-      "page": 23,
-      "ends": "20. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/pk",
-      "bounds": [
-        0.64,
-        0.23,
-        0.98,
-        0.63
-      ],
-      "image": "assets/offers/kiwi-D-lzt6dXS2VjXzZk.jpg",
+      "image": "assets/offers/kiwi-tJUR1mCfskwyvuWX.jpg",
       "flyerOnly": true
     },
     {
@@ -6903,6 +6954,50 @@ window.MATKUPP_DATA = {
       "flyerOnly": true
     },
     {
+      "id": "kiwi-D-lzt6dXS2VjXzZk",
+      "chain": "kiwi",
+      "name": "Appelsinjuice",
+      "brand": "",
+      "pack": "1 l",
+      "price": 39.9,
+      "unitPrice": "39,90 kr/l",
+      "category": "produce",
+      "page": 23,
+      "ends": "20. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/pk",
+      "bounds": [
+        0.64,
+        0.23,
+        0.98,
+        0.63
+      ],
+      "image": "assets/offers/kiwi-D-lzt6dXS2VjXzZk.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "kiwi-9KVlzNZwLeziQ2ob",
+      "chain": "kiwi",
+      "name": "Julebrus",
+      "brand": "",
+      "pack": "1,5 l",
+      "price": 18.9,
+      "unitPrice": "12,60 kr/l",
+      "category": "other",
+      "page": 23,
+      "ends": "20. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/pk",
+      "bounds": [
+        0.33,
+        0.23,
+        0.64,
+        0.64
+      ],
+      "image": "assets/offers/kiwi-9KVlzNZwLeziQ2ob.jpg",
+      "flyerOnly": true
+    },
+    {
       "id": "kiwi-xCYHUQ2GY9rczzjR",
       "chain": "kiwi",
       "name": "Julebrus",
@@ -6925,13 +7020,57 @@ window.MATKUPP_DATA = {
       "flyerOnly": true
     },
     {
+      "id": "kiwi-zKas_weBMOdsa0rP",
+      "chain": "kiwi",
+      "name": "Sylte",
+      "brand": "",
+      "pack": "200 g",
+      "price": 27.4,
+      "unitPrice": "137,00 kr/kg",
+      "category": "basics",
+      "page": 24,
+      "ends": "20. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/pk",
+      "bounds": [
+        0.35,
+        0.25,
+        0.66,
+        0.54
+      ],
+      "image": "assets/offers/kiwi-zKas_weBMOdsa0rP.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "kiwi-Tn7BYLMAYHOypZQM",
+      "chain": "kiwi",
+      "name": "Juleskinke",
+      "brand": "",
+      "pack": "Pr. kg",
+      "price": 84.0,
+      "unitPrice": "84,00 kr/kg",
+      "category": "dinner",
+      "page": 24,
+      "ends": "20. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/kg",
+      "bounds": [
+        0.67,
+        0.2,
+        0.98,
+        0.56
+      ],
+      "image": "assets/offers/kiwi-Tn7BYLMAYHOypZQM.jpg",
+      "flyerOnly": true
+    },
+    {
       "id": "kiwi-8ukcr2y50miiIZkA",
       "chain": "kiwi",
       "name": "Sylte Halv Rund",
       "brand": "",
       "pack": "Pr. kg",
-      "price": 142.0,
-      "unitPrice": "142,00 kr/kg",
+      "price": 128.0,
+      "unitPrice": "128,00 kr/kg",
       "category": "basics",
       "page": 24,
       "ends": "20. des.",
@@ -6944,50 +7083,6 @@ window.MATKUPP_DATA = {
         0.54
       ],
       "image": "assets/offers/kiwi-8ukcr2y50miiIZkA.jpg",
-      "flyerOnly": true
-    },
-    {
-      "id": "kiwi-zKas_weBMOdsa0rP",
-      "chain": "kiwi",
-      "name": "Sylte",
-      "brand": "",
-      "pack": "200 g",
-      "price": 28.8,
-      "unitPrice": "144,00 kr/kg",
-      "category": "basics",
-      "page": 24,
-      "ends": "20. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/pk",
-      "bounds": [
-        0.35,
-        0.26,
-        0.66,
-        0.54
-      ],
-      "image": "assets/offers/kiwi-zKas_weBMOdsa0rP.jpg",
-      "flyerOnly": true
-    },
-    {
-      "id": "kiwi-D2KlYTMD6S7LHuFY",
-      "chain": "kiwi",
-      "name": "Rødbeter/agurk",
-      "brand": "",
-      "pack": "490 g",
-      "price": 17.9,
-      "unitPrice": "36,53 kr/kg",
-      "category": "produce",
-      "page": 24,
-      "ends": "20. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/pk",
-      "bounds": [
-        0.02,
-        0.54,
-        0.36,
-        0.92
-      ],
-      "image": "assets/offers/kiwi-D2KlYTMD6S7LHuFY.jpg",
       "flyerOnly": true
     },
     {
@@ -7007,7 +7102,7 @@ window.MATKUPP_DATA = {
         0.67,
         0.56,
         0.98,
-        0.92
+        0.93
       ],
       "image": "assets/offers/kiwi-TM28p2pv1loC8WMT.jpg",
       "flyerOnly": true
@@ -7028,54 +7123,32 @@ window.MATKUPP_DATA = {
       "bounds": [
         0.35,
         0.54,
-        0.66,
-        0.92
+        0.65,
+        0.93
       ],
       "image": "assets/offers/kiwi-m64IS6ofogk5ncY9.jpg",
       "flyerOnly": true
     },
     {
-      "id": "kiwi-Tn7BYLMAYHOypZQM",
+      "id": "kiwi-D2KlYTMD6S7LHuFY",
       "chain": "kiwi",
-      "name": "Juleskinke",
+      "name": "Rødbeter/agurk",
       "brand": "",
-      "pack": "Pr. kg",
-      "price": 99.0,
-      "unitPrice": "99,00 kr/kg",
-      "category": "dinner",
-      "page": 24,
-      "ends": "20. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/kg",
-      "bounds": [
-        0.67,
-        0.18,
-        0.98,
-        0.55
-      ],
-      "image": "assets/offers/kiwi-Tn7BYLMAYHOypZQM.jpg",
-      "flyerOnly": true
-    },
-    {
-      "id": "kiwi-txqEgo7vuUWFnXta",
-      "chain": "kiwi",
-      "name": "Tyttebærsyltetøy",
-      "brand": "",
-      "pack": "960 g",
-      "price": 39.9,
-      "unitPrice": "41,56 kr/kg",
+      "pack": "490 g",
+      "price": 17.9,
+      "unitPrice": "36,53 kr/kg",
       "category": "produce",
-      "page": 25,
+      "page": 24,
       "ends": "20. des.",
       "note": "Pris fra ukens kundeavis.",
       "amount": "kr/pk",
       "bounds": [
-        0.34,
-        0.65,
-        0.68,
+        0.02,
+        0.54,
+        0.35,
         0.93
       ],
-      "image": "assets/offers/kiwi-txqEgo7vuUWFnXta.jpg",
+      "image": "assets/offers/kiwi-D2KlYTMD6S7LHuFY.jpg",
       "flyerOnly": true
     },
     {
@@ -7084,8 +7157,8 @@ window.MATKUPP_DATA = {
       "name": "Vossakorv",
       "brand": "",
       "pack": "350 g",
-      "price": 18.9,
-      "unitPrice": "54,00 kr/kg",
+      "price": 17.9,
+      "unitPrice": "51,14 kr/kg",
       "category": "other",
       "page": 25,
       "ends": "20. des.",
@@ -7114,7 +7187,7 @@ window.MATKUPP_DATA = {
       "note": "Pris fra ukens kundeavis.",
       "amount": "kr/kg",
       "bounds": [
-        0.01,
+        0.02,
         0.65,
         0.35,
         0.93
@@ -7128,8 +7201,8 @@ window.MATKUPP_DATA = {
       "name": "Surkål",
       "brand": "",
       "pack": "450 g",
-      "price": 5.9,
-      "unitPrice": "13,11 kr/kg",
+      "price": 4.9,
+      "unitPrice": "10,89 kr/kg",
       "category": "produce",
       "page": 25,
       "ends": "20. des.",
@@ -7145,25 +7218,69 @@ window.MATKUPP_DATA = {
       "flyerOnly": true
     },
     {
+      "id": "kiwi-txqEgo7vuUWFnXta",
+      "chain": "kiwi",
+      "name": "Tyttebærsyltetøy",
+      "brand": "",
+      "pack": "960 g",
+      "price": 34.9,
+      "unitPrice": "36,35 kr/kg",
+      "category": "produce",
+      "page": 25,
+      "ends": "20. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/pk",
+      "bounds": [
+        0.34,
+        0.65,
+        0.68,
+        0.93
+      ],
+      "image": "assets/offers/kiwi-txqEgo7vuUWFnXta.jpg",
+      "flyerOnly": true
+    },
+    {
       "id": "kiwi-kapZUTgAYPIxjNc-",
       "chain": "kiwi",
       "name": "Julepølse",
       "brand": "",
       "pack": "400 g",
-      "price": 18.4,
-      "unitPrice": "46,00 kr/kg",
+      "price": 12.9,
+      "unitPrice": "32,25 kr/kg",
       "category": "dinner",
       "page": 25,
       "ends": "20. des.",
       "note": "Pris fra ukens kundeavis.",
       "amount": "kr/pk",
       "bounds": [
-        0.49,
+        0.5,
         0.28,
         0.97,
         0.58
       ],
       "image": "assets/offers/kiwi-kapZUTgAYPIxjNc-.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "kiwi-R3BZPeNKYvipPOcU",
+      "chain": "kiwi",
+      "name": "Santa Clausthaler",
+      "brand": "",
+      "pack": "0,33 l",
+      "price": 7.9,
+      "unitPrice": "23,94 kr/l",
+      "category": "other",
+      "page": 26,
+      "ends": "20. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/pk",
+      "bounds": [
+        0.33,
+        0.23,
+        0.67,
+        0.585
+      ],
+      "image": "assets/offers/kiwi-R3BZPeNKYvipPOcU.jpg",
       "flyerOnly": true
     },
     {
@@ -7189,9 +7306,9 @@ window.MATKUPP_DATA = {
       "flyerOnly": true
     },
     {
-      "id": "kiwi-R3BZPeNKYvipPOcU",
+      "id": "kiwi-2PgJKd27-Pi9_EnI",
       "chain": "kiwi",
-      "name": "Santa Clausthaler",
+      "name": "Munkholm Juleøl",
       "brand": "",
       "pack": "0,33 l",
       "price": 7.9,
@@ -7202,12 +7319,34 @@ window.MATKUPP_DATA = {
       "note": "Pris fra ukens kundeavis.",
       "amount": "kr/pk",
       "bounds": [
-        0.33,
-        0.23,
-        0.67,
-        0.585
+        0.655,
+        0.575,
+        0.985,
+        0.938
       ],
-      "image": "assets/offers/kiwi-R3BZPeNKYvipPOcU.jpg",
+      "image": "assets/offers/kiwi-2PgJKd27-Pi9_EnI.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "kiwi-22W_ltIk7LFD_HIP",
+      "chain": "kiwi",
+      "name": "Clausthaler",
+      "brand": "",
+      "pack": "0,33 l",
+      "price": 7.9,
+      "unitPrice": "23,94 kr/l",
+      "category": "other",
+      "page": 26,
+      "ends": "20. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/pk",
+      "bounds": [
+        0.015,
+        0.575,
+        0.35,
+        0.948
+      ],
+      "image": "assets/offers/kiwi-22W_ltIk7LFD_HIP.jpg",
       "flyerOnly": true
     },
     {
@@ -7255,50 +7394,6 @@ window.MATKUPP_DATA = {
       "flyerOnly": true
     },
     {
-      "id": "kiwi-22W_ltIk7LFD_HIP",
-      "chain": "kiwi",
-      "name": "Clausthaler",
-      "brand": "",
-      "pack": "0,33 l",
-      "price": 7.9,
-      "unitPrice": "23,94 kr/l",
-      "category": "other",
-      "page": 26,
-      "ends": "20. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/pk",
-      "bounds": [
-        0.015,
-        0.575,
-        0.35,
-        0.948
-      ],
-      "image": "assets/offers/kiwi-22W_ltIk7LFD_HIP.jpg",
-      "flyerOnly": true
-    },
-    {
-      "id": "kiwi-2PgJKd27-Pi9_EnI",
-      "chain": "kiwi",
-      "name": "Munkholm Juleøl",
-      "brand": "",
-      "pack": "0,33 l",
-      "price": 7.9,
-      "unitPrice": "23,94 kr/l",
-      "category": "other",
-      "page": 26,
-      "ends": "20. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/pk",
-      "bounds": [
-        0.655,
-        0.575,
-        0.985,
-        0.938
-      ],
-      "image": "assets/offers/kiwi-2PgJKd27-Pi9_EnI.jpg",
-      "flyerOnly": true
-    },
-    {
       "id": "kiwi-0lR8oiGRvVlAysLh",
       "chain": "kiwi",
       "name": "Marsipan",
@@ -7318,94 +7413,6 @@ window.MATKUPP_DATA = {
         0.93
       ],
       "image": "assets/offers/kiwi-0lR8oiGRvVlAysLh.jpg",
-      "flyerOnly": true
-    },
-    {
-      "id": "kiwi-w16_N4-JcyKJpE5Q",
-      "chain": "kiwi",
-      "name": "Melange Margarin",
-      "brand": "",
-      "pack": "500 g",
-      "price": 36.9,
-      "unitPrice": "73,80 kr/kg",
-      "category": "basics",
-      "page": 27,
-      "ends": "20. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/pk",
-      "bounds": [
-        0.02,
-        0.58,
-        0.34,
-        0.93
-      ],
-      "image": "assets/offers/kiwi-w16_N4-JcyKJpE5Q.jpg",
-      "flyerOnly": true
-    },
-    {
-      "id": "kiwi-6WIf2_creT6qPbfH",
-      "chain": "kiwi",
-      "name": "Geisha Grøtris",
-      "brand": "",
-      "pack": "800 g",
-      "price": 14.9,
-      "unitPrice": "18,62 kr/kg",
-      "category": "dinner",
-      "page": 27,
-      "ends": "20. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/pk",
-      "bounds": [
-        0.65,
-        0.58,
-        0.98,
-        0.93
-      ],
-      "image": "assets/offers/kiwi-6WIf2_creT6qPbfH.jpg",
-      "flyerOnly": true
-    },
-    {
-      "id": "kiwi-ru4_n1TiS7sfdIEF",
-      "chain": "kiwi",
-      "name": "Melis",
-      "brand": "",
-      "pack": "500 g",
-      "price": 13.9,
-      "unitPrice": "27,80 kr/kg",
-      "category": "basics",
-      "page": 27,
-      "ends": "20. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/pk",
-      "bounds": [
-        0.33,
-        0.24,
-        0.64,
-        0.58
-      ],
-      "image": "assets/offers/kiwi-ru4_n1TiS7sfdIEF.jpg",
-      "flyerOnly": true
-    },
-    {
-      "id": "kiwi-9QFPdFZkNr9jFMYe",
-      "chain": "kiwi",
-      "name": "Sukker",
-      "brand": "",
-      "pack": "Pr. kg",
-      "price": 32.9,
-      "unitPrice": "32,90 kr/kg",
-      "category": "basics",
-      "page": 27,
-      "ends": "20. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/kg",
-      "bounds": [
-        0.02,
-        0.24,
-        0.33,
-        0.58
-      ],
-      "image": "assets/offers/kiwi-9QFPdFZkNr9jFMYe.jpg",
       "flyerOnly": true
     },
     {
@@ -7431,69 +7438,91 @@ window.MATKUPP_DATA = {
       "flyerOnly": true
     },
     {
-      "id": "kiwi-6ENxcDqs7IDIN4Y9",
+      "id": "kiwi-6WIf2_creT6qPbfH",
       "chain": "kiwi",
-      "name": "Juleskum",
+      "name": "Geisha Grøtris",
       "brand": "",
-      "pack": "200 g",
-      "price": 19.8,
-      "unitPrice": "99,00 kr/kg",
-      "category": "other",
-      "page": 28,
+      "pack": "800 g",
+      "price": 14.9,
+      "unitPrice": "18,62 kr/kg",
+      "category": "dinner",
+      "page": 27,
       "ends": "20. des.",
       "note": "Pris fra ukens kundeavis.",
       "amount": "kr/pk",
       "bounds": [
-        0.032,
-        0.615,
+        0.65,
+        0.58,
+        0.98,
+        0.93
+      ],
+      "image": "assets/offers/kiwi-6WIf2_creT6qPbfH.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "kiwi-9QFPdFZkNr9jFMYe",
+      "chain": "kiwi",
+      "name": "Sukker",
+      "brand": "",
+      "pack": "Pr. kg",
+      "price": 32.9,
+      "unitPrice": "32,90 kr/kg",
+      "category": "basics",
+      "page": 27,
+      "ends": "20. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/kg",
+      "bounds": [
+        0.02,
+        0.24,
         0.33,
-        0.932
+        0.58
       ],
-      "image": "assets/offers/kiwi-6ENxcDqs7IDIN4Y9.jpg",
+      "image": "assets/offers/kiwi-9QFPdFZkNr9jFMYe.jpg",
       "flyerOnly": true
     },
     {
-      "id": "kiwi-MWGw_euzkTRdRZZk",
+      "id": "kiwi-ru4_n1TiS7sfdIEF",
       "chain": "kiwi",
-      "name": "Labans Nissefest",
+      "name": "Melis",
       "brand": "",
-      "pack": "350 g",
-      "price": 39.9,
-      "unitPrice": "114,00 kr/kg",
-      "category": "other",
-      "page": 28,
+      "pack": "500 g",
+      "price": 13.9,
+      "unitPrice": "27,80 kr/kg",
+      "category": "basics",
+      "page": 27,
       "ends": "20. des.",
       "note": "Pris fra ukens kundeavis.",
       "amount": "kr/pk",
       "bounds": [
-        0.065,
-        0.252,
-        0.45,
-        0.575
+        0.33,
+        0.24,
+        0.64,
+        0.58
       ],
-      "image": "assets/offers/kiwi-MWGw_euzkTRdRZZk.jpg",
+      "image": "assets/offers/kiwi-ru4_n1TiS7sfdIEF.jpg",
       "flyerOnly": true
     },
     {
-      "id": "kiwi-KtOF7nxBBqA0XdcM",
+      "id": "kiwi-w16_N4-JcyKJpE5Q",
       "chain": "kiwi",
-      "name": "Julemarsipan",
+      "name": "Melange Margarin",
       "brand": "",
-      "pack": "193 g",
-      "price": 39.9,
-      "unitPrice": "206,74 kr/kg",
-      "category": "other",
-      "page": 28,
+      "pack": "500 g",
+      "price": 36.9,
+      "unitPrice": "73,80 kr/kg",
+      "category": "basics",
+      "page": 27,
       "ends": "20. des.",
       "note": "Pris fra ukens kundeavis.",
       "amount": "kr/pk",
       "bounds": [
-        0.51,
-        0.252,
-        0.955,
-        0.575
+        0.02,
+        0.58,
+        0.34,
+        0.93
       ],
-      "image": "assets/offers/kiwi-KtOF7nxBBqA0XdcM.jpg",
+      "image": "assets/offers/kiwi-w16_N4-JcyKJpE5Q.jpg",
       "flyerOnly": true
     },
     {
@@ -7541,47 +7570,69 @@ window.MATKUPP_DATA = {
       "flyerOnly": true
     },
     {
-      "id": "kiwi-XlSdmNBQ0f-U21lG",
+      "id": "kiwi-KtOF7nxBBqA0XdcM",
       "chain": "kiwi",
-      "name": "Aspargesbønner",
+      "name": "Julemarsipan",
       "brand": "",
-      "pack": "300 g",
-      "price": 11.9,
-      "unitPrice": "39,67 kr/kg",
+      "pack": "193 g",
+      "price": 39.9,
+      "unitPrice": "206,74 kr/kg",
       "category": "other",
-      "page": 30,
+      "page": 28,
       "ends": "20. des.",
       "note": "Pris fra ukens kundeavis.",
       "amount": "kr/pk",
       "bounds": [
-        0.33,
-        0.7,
-        0.65,
-        0.925
+        0.51,
+        0.252,
+        0.955,
+        0.575
       ],
-      "image": "assets/offers/kiwi-XlSdmNBQ0f-U21lG.jpg",
+      "image": "assets/offers/kiwi-KtOF7nxBBqA0XdcM.jpg",
       "flyerOnly": true
     },
     {
-      "id": "kiwi-QV6GHEBvoNlAFVlf",
+      "id": "kiwi-6ENxcDqs7IDIN4Y9",
       "chain": "kiwi",
-      "name": "Lapskaus",
+      "name": "Juleskum",
       "brand": "",
-      "pack": "800 g",
-      "price": 14.9,
-      "unitPrice": "18,62 kr/kg",
-      "category": "dinner",
-      "page": 30,
+      "pack": "200 g",
+      "price": 19.8,
+      "unitPrice": "99,00 kr/kg",
+      "category": "other",
+      "page": 28,
       "ends": "20. des.",
       "note": "Pris fra ukens kundeavis.",
       "amount": "kr/pk",
       "bounds": [
-        0.65,
-        0.7,
-        0.98,
-        0.925
+        0.032,
+        0.615,
+        0.33,
+        0.932
       ],
-      "image": "assets/offers/kiwi-QV6GHEBvoNlAFVlf.jpg",
+      "image": "assets/offers/kiwi-6ENxcDqs7IDIN4Y9.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "kiwi-MWGw_euzkTRdRZZk",
+      "chain": "kiwi",
+      "name": "Labans Nissefest",
+      "brand": "",
+      "pack": "350 g",
+      "price": 39.9,
+      "unitPrice": "114,00 kr/kg",
+      "category": "other",
+      "page": 28,
+      "ends": "20. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/pk",
+      "bounds": [
+        0.065,
+        0.252,
+        0.45,
+        0.575
+      ],
+      "image": "assets/offers/kiwi-MWGw_euzkTRdRZZk.jpg",
       "flyerOnly": true
     },
     {
@@ -7607,6 +7658,28 @@ window.MATKUPP_DATA = {
       "flyerOnly": true
     },
     {
+      "id": "kiwi-yBIZZ7QdNbkqIBBX",
+      "chain": "kiwi",
+      "name": "Brokkoliblanding",
+      "brand": "",
+      "pack": "500 g",
+      "price": 15.9,
+      "unitPrice": "31,80 kr/kg",
+      "category": "produce",
+      "page": 30,
+      "ends": "20. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/pk",
+      "bounds": [
+        0.02,
+        0.7,
+        0.33,
+        0.925
+      ],
+      "image": "assets/offers/kiwi-yBIZZ7QdNbkqIBBX.jpg",
+      "flyerOnly": true
+    },
+    {
       "id": "kiwi-zUckjEbiQ4MAm1Cm",
       "chain": "kiwi",
       "name": "Erter",
@@ -7626,6 +7699,50 @@ window.MATKUPP_DATA = {
         0.71
       ],
       "image": "assets/offers/kiwi-zUckjEbiQ4MAm1Cm.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "kiwi-QV6GHEBvoNlAFVlf",
+      "chain": "kiwi",
+      "name": "Lapskaus",
+      "brand": "",
+      "pack": "800 g",
+      "price": 14.9,
+      "unitPrice": "18,62 kr/kg",
+      "category": "dinner",
+      "page": 30,
+      "ends": "20. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/pk",
+      "bounds": [
+        0.65,
+        0.7,
+        0.98,
+        0.925
+      ],
+      "image": "assets/offers/kiwi-QV6GHEBvoNlAFVlf.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "kiwi-XlSdmNBQ0f-U21lG",
+      "chain": "kiwi",
+      "name": "Aspargesbønner",
+      "brand": "",
+      "pack": "300 g",
+      "price": 11.9,
+      "unitPrice": "39,67 kr/kg",
+      "category": "other",
+      "page": 30,
+      "ends": "20. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/pk",
+      "bounds": [
+        0.33,
+        0.7,
+        0.65,
+        0.925
+      ],
+      "image": "assets/offers/kiwi-XlSdmNBQ0f-U21lG.jpg",
       "flyerOnly": true
     },
     {
@@ -7651,25 +7768,118 @@ window.MATKUPP_DATA = {
       "flyerOnly": true
     },
     {
-      "id": "kiwi-yBIZZ7QdNbkqIBBX",
+      "id": "kiwi-ocr-p01-1",
       "chain": "kiwi",
-      "name": "Brokkoliblanding",
+      "name": "Itillegg / Trumf-bonus paALL",
       "brand": "",
-      "pack": "500 g",
-      "price": 15.9,
-      "unitPrice": "31,80 kr/kg",
-      "category": "produce",
-      "page": 30,
+      "pack": "Se avis",
+      "price": null,
+      "unitPrice": "",
+      "category": "basics",
+      "page": 1,
       "ends": "20. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/pk",
+      "note": "-15% i ukens kundeavis.",
+      "amount": "",
+      "offerLabel": "-15%",
       "bounds": [
-        0.02,
-        0.7,
-        0.33,
-        0.925
+        0.04,
+        0.05,
+        0.96,
+        0.234
       ],
-      "image": "assets/offers/kiwi-yBIZZ7QdNbkqIBBX.jpg",
+      "image": "assets/offers/kiwi-ocr-p01-1.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "kiwi-ocr-p17-1",
+      "chain": "kiwi",
+      "name": "Itillegg / Trumf-bonuspa ALL",
+      "brand": "",
+      "pack": "Se avis",
+      "price": null,
+      "unitPrice": "",
+      "category": "basics",
+      "page": 17,
+      "ends": "20. des.",
+      "note": "-15% i ukens kundeavis.",
+      "amount": "",
+      "offerLabel": "-15%",
+      "bounds": [
+        0.04,
+        0.05,
+        0.96,
+        0.227
+      ],
+      "image": "assets/offers/kiwi-ocr-p17-1.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "kiwi-ocr-p18-1",
+      "chain": "kiwi",
+      "name": "Itillegg / Trumf-bonuspa ALL",
+      "brand": "",
+      "pack": "Se avis",
+      "price": null,
+      "unitPrice": "",
+      "category": "basics",
+      "page": 18,
+      "ends": "20. des.",
+      "note": "-15% i ukens kundeavis.",
+      "amount": "",
+      "offerLabel": "-15%",
+      "bounds": [
+        0.04,
+        0.05,
+        0.96,
+        0.257
+      ],
+      "image": "assets/offers/kiwi-ocr-p18-1.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "kiwi-ocr-p31-1",
+      "chain": "kiwi",
+      "name": "Tampongavtale",
+      "brand": "",
+      "pack": "Se avis",
+      "price": null,
+      "unitPrice": "",
+      "category": "other",
+      "page": 31,
+      "ends": "20. des.",
+      "note": "-50% i ukens kundeavis.",
+      "amount": "",
+      "offerLabel": "-50%",
+      "bounds": [
+        0.04,
+        0.4646,
+        0.96,
+        0.94
+      ],
+      "image": "assets/offers/kiwi-ocr-p31-1.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "kiwi-ocr-p31-2",
+      "chain": "kiwi",
+      "name": "Spar50",
+      "brand": "",
+      "pack": "Se avis",
+      "price": null,
+      "unitPrice": "",
+      "category": "other",
+      "page": 31,
+      "ends": "20. des.",
+      "note": "-50% i ukens kundeavis.",
+      "amount": "",
+      "offerLabel": "-50%",
+      "bounds": [
+        0.04,
+        0.06,
+        0.96,
+        0.4566
+      ],
+      "image": "assets/offers/kiwi-ocr-p31-2.jpg",
       "flyerOnly": true
     },
     {
@@ -8157,50 +8367,6 @@ window.MATKUPP_DATA = {
       "flyerOnly": true
     },
     {
-      "id": "extra-Eh5ziVtnaL3k7iM5",
-      "chain": "extra",
-      "name": "Tine norsk Edamer",
-      "brand": "",
-      "pack": "850 g",
-      "price": 119.0,
-      "unitPrice": "140,00 kr/kg",
-      "category": "other",
-      "page": 13,
-      "ends": "20. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/pk",
-      "bounds": [
-        0.06,
-        0.59,
-        0.39,
-        0.94
-      ],
-      "image": "assets/offers/extra-Eh5ziVtnaL3k7iM5.jpg",
-      "flyerOnly": true
-    },
-    {
-      "id": "extra-xSMAqvtqn3_g4JC_",
-      "chain": "extra",
-      "name": "Sunniva Eple & Appelsin",
-      "brand": "",
-      "pack": "1 l",
-      "price": 39.9,
-      "unitPrice": "39,90 kr/l",
-      "category": "produce",
-      "page": 13,
-      "ends": "20. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/pk",
-      "bounds": [
-        0.69,
-        0.39,
-        0.94,
-        0.94
-      ],
-      "image": "assets/offers/extra-xSMAqvtqn3_g4JC_.jpg",
-      "flyerOnly": true
-    },
-    {
       "id": "extra-sTDcGZwYeYh7x5F8",
       "chain": "extra",
       "name": "Tine julebrunost",
@@ -8220,28 +8386,6 @@ window.MATKUPP_DATA = {
         0.37
       ],
       "image": "assets/offers/extra-sTDcGZwYeYh7x5F8.jpg",
-      "flyerOnly": true
-    },
-    {
-      "id": "extra-bEr7eAlp-VcLc-Kl",
-      "chain": "extra",
-      "name": "Gilde julepålegg",
-      "brand": "",
-      "pack": "170–180 g",
-      "price": 49.9,
-      "unitPrice": "293,53 kr/kg",
-      "category": "basics",
-      "page": 13,
-      "ends": "20. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/pk",
-      "bounds": [
-        0.06,
-        0.05,
-        0.47,
-        0.38
-      ],
-      "image": "assets/offers/extra-bEr7eAlp-VcLc-Kl.jpg",
       "flyerOnly": true
     },
     {
@@ -8267,6 +8411,72 @@ window.MATKUPP_DATA = {
       "flyerOnly": true
     },
     {
+      "id": "extra-bEr7eAlp-VcLc-Kl",
+      "chain": "extra",
+      "name": "Gilde julepålegg",
+      "brand": "",
+      "pack": "170–180 g",
+      "price": 49.9,
+      "unitPrice": "293,53 kr/kg",
+      "category": "basics",
+      "page": 13,
+      "ends": "20. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/pk",
+      "bounds": [
+        0.06,
+        0.05,
+        0.47,
+        0.38
+      ],
+      "image": "assets/offers/extra-bEr7eAlp-VcLc-Kl.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "extra-xSMAqvtqn3_g4JC_",
+      "chain": "extra",
+      "name": "Sunniva Eple & Appelsin",
+      "brand": "",
+      "pack": "1 l",
+      "price": 39.9,
+      "unitPrice": "39,90 kr/l",
+      "category": "produce",
+      "page": 13,
+      "ends": "20. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/pk",
+      "bounds": [
+        0.69,
+        0.39,
+        0.94,
+        0.94
+      ],
+      "image": "assets/offers/extra-xSMAqvtqn3_g4JC_.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "extra-Eh5ziVtnaL3k7iM5",
+      "chain": "extra",
+      "name": "Tine norsk Edamer",
+      "brand": "",
+      "pack": "850 g",
+      "price": 119.0,
+      "unitPrice": "140,00 kr/kg",
+      "category": "other",
+      "page": 13,
+      "ends": "20. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/pk",
+      "bounds": [
+        0.06,
+        0.59,
+        0.39,
+        0.94
+      ],
+      "image": "assets/offers/extra-Eh5ziVtnaL3k7iM5.jpg",
+      "flyerOnly": true
+    },
+    {
       "id": "extra-QFbgakP2JFqhq0UE",
       "chain": "extra",
       "name": "Mills rødbetsalat",
@@ -8286,72 +8496,6 @@ window.MATKUPP_DATA = {
         0.95
       ],
       "image": "assets/offers/extra-QFbgakP2JFqhq0UE.jpg",
-      "flyerOnly": true
-    },
-    {
-      "id": "extra-xK7TxPN1lfIRzcaE",
-      "chain": "extra",
-      "name": "Dr. Oetker Geléhjerter",
-      "brand": "",
-      "pack": "Pr. hg",
-      "price": 20.9,
-      "unitPrice": "209,00 kr/kg",
-      "category": "basics",
-      "page": 15,
-      "ends": "20. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/hg",
-      "bounds": [
-        0.059,
-        0.441,
-        0.358,
-        0.687
-      ],
-      "image": "assets/offers/extra-xK7TxPN1lfIRzcaE.jpg",
-      "flyerOnly": true
-    },
-    {
-      "id": "extra-NVziqT84LFrNmp9O",
-      "chain": "extra",
-      "name": "Dr. Oetker Baking Glue",
-      "brand": "",
-      "pack": "Pr. hg",
-      "price": 29.9,
-      "unitPrice": "299,00 kr/kg",
-      "category": "other",
-      "page": 15,
-      "ends": "20. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/hg",
-      "bounds": [
-        0.443,
-        0.147,
-        0.584,
-        0.416
-      ],
-      "image": "assets/offers/extra-NVziqT84LFrNmp9O.jpg",
-      "flyerOnly": true
-    },
-    {
-      "id": "extra-2EeOk-Bv2c2Bpwov",
-      "chain": "extra",
-      "name": "Dr. Oetker Gelétopper",
-      "brand": "",
-      "pack": "Pr. hg",
-      "price": 28.9,
-      "unitPrice": "289,00 kr/kg",
-      "category": "other",
-      "page": 15,
-      "ends": "20. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/hg",
-      "bounds": [
-        0.388,
-        0.441,
-        0.63,
-        0.688
-      ],
-      "image": "assets/offers/extra-2EeOk-Bv2c2Bpwov.jpg",
       "flyerOnly": true
     },
     {
@@ -8377,25 +8521,25 @@ window.MATKUPP_DATA = {
       "flyerOnly": true
     },
     {
-      "id": "extra-1Ie0xvUMRfd69C1f",
+      "id": "extra-NVziqT84LFrNmp9O",
       "chain": "extra",
-      "name": "Dr. Oetker konditorfarger",
+      "name": "Dr. Oetker Baking Glue",
       "brand": "",
-      "pack": "10 g",
-      "price": 39.9,
-      "unitPrice": "3 990,00 kr/kg",
+      "pack": "Pr. hg",
+      "price": 29.9,
+      "unitPrice": "299,00 kr/kg",
       "category": "other",
       "page": 15,
       "ends": "20. des.",
       "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/pk",
+      "amount": "kr/hg",
       "bounds": [
-        0.088,
-        0.725,
-        0.354,
-        0.939
+        0.443,
+        0.147,
+        0.584,
+        0.416
       ],
-      "image": "assets/offers/extra-1Ie0xvUMRfd69C1f.jpg",
+      "image": "assets/offers/extra-NVziqT84LFrNmp9O.jpg",
       "flyerOnly": true
     },
     {
@@ -8465,6 +8609,94 @@ window.MATKUPP_DATA = {
       "flyerOnly": true
     },
     {
+      "id": "extra-1Ie0xvUMRfd69C1f",
+      "chain": "extra",
+      "name": "Dr. Oetker konditorfarger",
+      "brand": "",
+      "pack": "10 g",
+      "price": 39.9,
+      "unitPrice": "3 990,00 kr/kg",
+      "category": "other",
+      "page": 15,
+      "ends": "20. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/pk",
+      "bounds": [
+        0.088,
+        0.725,
+        0.354,
+        0.939
+      ],
+      "image": "assets/offers/extra-1Ie0xvUMRfd69C1f.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "extra-xK7TxPN1lfIRzcaE",
+      "chain": "extra",
+      "name": "Dr. Oetker Geléhjerter",
+      "brand": "",
+      "pack": "Pr. hg",
+      "price": 20.9,
+      "unitPrice": "209,00 kr/kg",
+      "category": "basics",
+      "page": 15,
+      "ends": "20. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/hg",
+      "bounds": [
+        0.059,
+        0.441,
+        0.358,
+        0.687
+      ],
+      "image": "assets/offers/extra-xK7TxPN1lfIRzcaE.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "extra-2EeOk-Bv2c2Bpwov",
+      "chain": "extra",
+      "name": "Dr. Oetker Gelétopper",
+      "brand": "",
+      "pack": "Pr. hg",
+      "price": 28.9,
+      "unitPrice": "289,00 kr/kg",
+      "category": "other",
+      "page": 15,
+      "ends": "20. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/hg",
+      "bounds": [
+        0.388,
+        0.441,
+        0.63,
+        0.688
+      ],
+      "image": "assets/offers/extra-2EeOk-Bv2c2Bpwov.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "extra--jsaWfw88ArJ1lw8",
+      "chain": "extra",
+      "name": "Dr. Oetker Writing Icing Black",
+      "brand": "",
+      "pack": "25 g",
+      "price": 19.9,
+      "unitPrice": "796,00 kr/kg",
+      "category": "other",
+      "page": 15,
+      "ends": "20. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/pk",
+      "bounds": [
+        0.285,
+        0.147,
+        0.428,
+        0.415
+      ],
+      "image": "assets/offers/extra--jsaWfw88ArJ1lw8.jpg",
+      "flyerOnly": true
+    },
+    {
       "id": "extra-5r_i_g65jsUvburQ",
       "chain": "extra",
       "name": "Dr. Oetker Sugar Decorations",
@@ -8506,28 +8738,6 @@ window.MATKUPP_DATA = {
         0.414
       ],
       "image": "assets/offers/extra-WdurlmjsRw5OKwLx.jpg",
-      "flyerOnly": true
-    },
-    {
-      "id": "extra--jsaWfw88ArJ1lw8",
-      "chain": "extra",
-      "name": "Dr. Oetker Writing Icing Black",
-      "brand": "",
-      "pack": "25 g",
-      "price": 19.9,
-      "unitPrice": "796,00 kr/kg",
-      "category": "other",
-      "page": 15,
-      "ends": "20. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/pk",
-      "bounds": [
-        0.285,
-        0.147,
-        0.428,
-        0.415
-      ],
-      "image": "assets/offers/extra--jsaWfw88ArJ1lw8.jpg",
       "flyerOnly": true
     },
     {
@@ -8795,28 +9005,6 @@ window.MATKUPP_DATA = {
       "flyerOnly": true
     },
     {
-      "id": "extra-R6CGaWZjbQe-gWd8",
-      "chain": "extra",
-      "name": "Friele frokostkaffe",
-      "brand": "",
-      "pack": "500 g",
-      "price": 77.9,
-      "unitPrice": "155,80 kr/kg",
-      "category": "basics",
-      "page": 18,
-      "ends": "20. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/pk",
-      "bounds": [
-        0.53,
-        0.65,
-        0.88,
-        0.94
-      ],
-      "image": "assets/offers/extra-R6CGaWZjbQe-gWd8.jpg",
-      "flyerOnly": true
-    },
-    {
       "id": "extra-y9eVu-5ba2_O-Tr0",
       "chain": "extra",
       "name": "DanSukker melis",
@@ -8836,28 +9024,6 @@ window.MATKUPP_DATA = {
         0.38
       ],
       "image": "assets/offers/extra-y9eVu-5ba2_O-Tr0.jpg",
-      "flyerOnly": true
-    },
-    {
-      "id": "extra-zsd3RvNqnkjNrPWN",
-      "chain": "extra",
-      "name": "Friele frokostkaffe",
-      "brand": "",
-      "pack": "250 g",
-      "price": 39.9,
-      "unitPrice": "159,60 kr/kg",
-      "category": "basics",
-      "page": 18,
-      "ends": "20. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/pk",
-      "bounds": [
-        0.11,
-        0.65,
-        0.49,
-        0.94
-      ],
-      "image": "assets/offers/extra-zsd3RvNqnkjNrPWN.jpg",
       "flyerOnly": true
     },
     {
@@ -8883,6 +9049,50 @@ window.MATKUPP_DATA = {
       "flyerOnly": true
     },
     {
+      "id": "extra-R6CGaWZjbQe-gWd8",
+      "chain": "extra",
+      "name": "Friele frokostkaffe",
+      "brand": "",
+      "pack": "500 g",
+      "price": 77.9,
+      "unitPrice": "155,80 kr/kg",
+      "category": "basics",
+      "page": 18,
+      "ends": "20. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/pk",
+      "bounds": [
+        0.53,
+        0.65,
+        0.88,
+        0.94
+      ],
+      "image": "assets/offers/extra-R6CGaWZjbQe-gWd8.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "extra-zsd3RvNqnkjNrPWN",
+      "chain": "extra",
+      "name": "Friele frokostkaffe",
+      "brand": "",
+      "pack": "250 g",
+      "price": 39.9,
+      "unitPrice": "159,60 kr/kg",
+      "category": "basics",
+      "page": 18,
+      "ends": "20. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/pk",
+      "bounds": [
+        0.11,
+        0.65,
+        0.49,
+        0.94
+      ],
+      "image": "assets/offers/extra-zsd3RvNqnkjNrPWN.jpg",
+      "flyerOnly": true
+    },
+    {
       "id": "extra-nd386DSd-5braES8",
       "chain": "extra",
       "name": "Idun grov sennep",
@@ -8902,28 +9112,6 @@ window.MATKUPP_DATA = {
         0.495
       ],
       "image": "assets/offers/extra-nd386DSd-5braES8.jpg",
-      "flyerOnly": true
-    },
-    {
-      "id": "extra-Kp0zzR-0txVEiMvT",
-      "chain": "extra",
-      "name": "Gilde ribberull",
-      "brand": "",
-      "pack": "Pr. hg",
-      "price": 19.9,
-      "unitPrice": "199,00 kr/kg",
-      "category": "dinner",
-      "page": 19,
-      "ends": "20. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/hg",
-      "bounds": [
-        0.585,
-        0.525,
-        0.89,
-        0.945
-      ],
-      "image": "assets/offers/extra-Kp0zzR-0txVEiMvT.jpg",
       "flyerOnly": true
     },
     {
@@ -8971,47 +9159,25 @@ window.MATKUPP_DATA = {
       "flyerOnly": true
     },
     {
-      "id": "extra-42JAFoDPKhmR-LN9",
+      "id": "extra-Kp0zzR-0txVEiMvT",
       "chain": "extra",
-      "name": "Xtra surkål",
+      "name": "Gilde ribberull",
       "brand": "",
-      "pack": "450 g",
-      "price": 5.9,
-      "unitPrice": "13,11 kr/kg",
-      "category": "produce",
-      "page": 20,
+      "pack": "Pr. hg",
+      "price": 19.9,
+      "unitPrice": "199,00 kr/kg",
+      "category": "dinner",
+      "page": 19,
       "ends": "20. des.",
       "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/pk",
+      "amount": "kr/hg",
       "bounds": [
-        0.08,
-        0.74,
-        0.5,
-        0.93
+        0.585,
+        0.525,
+        0.89,
+        0.945
       ],
-      "image": "assets/offers/extra-42JAFoDPKhmR-LN9.jpg",
-      "flyerOnly": true
-    },
-    {
-      "id": "extra-hnJpAF778LZUYHVo",
-      "chain": "extra",
-      "name": "Xtra rødkål",
-      "brand": "",
-      "pack": "450 g",
-      "price": 13.9,
-      "unitPrice": "30,89 kr/kg",
-      "category": "produce",
-      "page": 20,
-      "ends": "20. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/pk",
-      "bounds": [
-        0.53,
-        0.74,
-        0.91,
-        0.93
-      ],
-      "image": "assets/offers/extra-hnJpAF778LZUYHVo.jpg",
+      "image": "assets/offers/extra-Kp0zzR-0txVEiMvT.jpg",
       "flyerOnly": true
     },
     {
@@ -9037,50 +9203,6 @@ window.MATKUPP_DATA = {
       "flyerOnly": true
     },
     {
-      "id": "extra-tBRKkes0po7RBoCm",
-      "chain": "extra",
-      "name": "Xtra rødbeter i skiver",
-      "brand": "",
-      "pack": "490 g",
-      "price": 17.9,
-      "unitPrice": "36,53 kr/kg",
-      "category": "basics",
-      "page": 20,
-      "ends": "20. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/pk",
-      "bounds": [
-        0.4,
-        0.47,
-        0.61,
-        0.73
-      ],
-      "image": "assets/offers/extra-tBRKkes0po7RBoCm.jpg",
-      "flyerOnly": true
-    },
-    {
-      "id": "extra-1_a7YQcY8C9fL5fj",
-      "chain": "extra",
-      "name": "Xtra tyttebærsyltetøy",
-      "brand": "",
-      "pack": "940 g",
-      "price": 39.1,
-      "unitPrice": "41,60 kr/kg",
-      "category": "produce",
-      "page": 20,
-      "ends": "20. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/pk",
-      "bounds": [
-        0.39,
-        0.21,
-        0.6,
-        0.48
-      ],
-      "image": "assets/offers/extra-1_a7YQcY8C9fL5fj.jpg",
-      "flyerOnly": true
-    },
-    {
       "id": "extra-efbIyFYs_H6x-rBM",
       "chain": "extra",
       "name": "Xtra agurker i skiver",
@@ -9100,6 +9222,28 @@ window.MATKUPP_DATA = {
         0.73
       ],
       "image": "assets/offers/extra-efbIyFYs_H6x-rBM.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "extra-hnJpAF778LZUYHVo",
+      "chain": "extra",
+      "name": "Xtra rødkål",
+      "brand": "",
+      "pack": "450 g",
+      "price": 13.9,
+      "unitPrice": "30,89 kr/kg",
+      "category": "produce",
+      "page": 20,
+      "ends": "20. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/pk",
+      "bounds": [
+        0.53,
+        0.74,
+        0.91,
+        0.93
+      ],
+      "image": "assets/offers/extra-hnJpAF778LZUYHVo.jpg",
       "flyerOnly": true
     },
     {
@@ -9125,6 +9269,72 @@ window.MATKUPP_DATA = {
       "flyerOnly": true
     },
     {
+      "id": "extra-1_a7YQcY8C9fL5fj",
+      "chain": "extra",
+      "name": "Xtra tyttebærsyltetøy",
+      "brand": "",
+      "pack": "940 g",
+      "price": 39.1,
+      "unitPrice": "41,60 kr/kg",
+      "category": "produce",
+      "page": 20,
+      "ends": "20. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/pk",
+      "bounds": [
+        0.39,
+        0.21,
+        0.6,
+        0.48
+      ],
+      "image": "assets/offers/extra-1_a7YQcY8C9fL5fj.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "extra-42JAFoDPKhmR-LN9",
+      "chain": "extra",
+      "name": "Xtra surkål",
+      "brand": "",
+      "pack": "450 g",
+      "price": 5.9,
+      "unitPrice": "13,11 kr/kg",
+      "category": "produce",
+      "page": 20,
+      "ends": "20. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/pk",
+      "bounds": [
+        0.08,
+        0.74,
+        0.5,
+        0.93
+      ],
+      "image": "assets/offers/extra-42JAFoDPKhmR-LN9.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "extra-tBRKkes0po7RBoCm",
+      "chain": "extra",
+      "name": "Xtra rødbeter i skiver",
+      "brand": "",
+      "pack": "490 g",
+      "price": 17.9,
+      "unitPrice": "36,53 kr/kg",
+      "category": "basics",
+      "page": 20,
+      "ends": "20. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/pk",
+      "bounds": [
+        0.4,
+        0.47,
+        0.61,
+        0.73
+      ],
+      "image": "assets/offers/extra-tBRKkes0po7RBoCm.jpg",
+      "flyerOnly": true
+    },
+    {
       "id": "extra-W_xPqBY7lWtpJNnf",
       "chain": "extra",
       "name": "Strandaskinke",
@@ -9144,28 +9354,6 @@ window.MATKUPP_DATA = {
         0.942
       ],
       "image": "assets/offers/extra-W_xPqBY7lWtpJNnf.jpg",
-      "flyerOnly": true
-    },
-    {
-      "id": "extra-TFNgBIpTRj4MyEX5",
-      "chain": "extra",
-      "name": "Gilde julepålegg",
-      "brand": "",
-      "pack": "170–180 g",
-      "price": 49.9,
-      "unitPrice": "293,53 kr/kg",
-      "category": "basics",
-      "page": 21,
-      "ends": "20. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/pk",
-      "bounds": [
-        0.353,
-        0.203,
-        0.686,
-        0.645
-      ],
-      "image": "assets/offers/extra-TFNgBIpTRj4MyEX5.jpg",
       "flyerOnly": true
     },
     {
@@ -9191,6 +9379,28 @@ window.MATKUPP_DATA = {
       "flyerOnly": true
     },
     {
+      "id": "extra-TFNgBIpTRj4MyEX5",
+      "chain": "extra",
+      "name": "Gilde julepålegg",
+      "brand": "",
+      "pack": "170–180 g",
+      "price": 49.9,
+      "unitPrice": "293,53 kr/kg",
+      "category": "basics",
+      "page": 21,
+      "ends": "20. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/pk",
+      "bounds": [
+        0.353,
+        0.203,
+        0.686,
+        0.645
+      ],
+      "image": "assets/offers/extra-TFNgBIpTRj4MyEX5.jpg",
+      "flyerOnly": true
+    },
+    {
       "id": "extra-dO7EWzGKM75F8pOK",
       "chain": "extra",
       "name": "Gilde skivet ribberull",
@@ -9210,28 +9420,6 @@ window.MATKUPP_DATA = {
         0.636
       ],
       "image": "assets/offers/extra-dO7EWzGKM75F8pOK.jpg",
-      "flyerOnly": true
-    },
-    {
-      "id": "extra-dUQJRVvHzGhB7vxa",
-      "chain": "extra",
-      "name": "Toro ertestuing",
-      "brand": "",
-      "pack": "164 g",
-      "price": 10.6,
-      "unitPrice": "64,63 kr/kg",
-      "category": "basics",
-      "page": 22,
-      "ends": "20. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/pk",
-      "bounds": [
-        0.49,
-        0.22,
-        0.93,
-        0.51
-      ],
-      "image": "assets/offers/extra-dUQJRVvHzGhB7vxa.jpg",
       "flyerOnly": true
     },
     {
@@ -9301,6 +9489,28 @@ window.MATKUPP_DATA = {
       "flyerOnly": true
     },
     {
+      "id": "extra-dUQJRVvHzGhB7vxa",
+      "chain": "extra",
+      "name": "Toro ertestuing",
+      "brand": "",
+      "pack": "164 g",
+      "price": 10.6,
+      "unitPrice": "64,63 kr/kg",
+      "category": "basics",
+      "page": 22,
+      "ends": "20. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/pk",
+      "bounds": [
+        0.49,
+        0.22,
+        0.93,
+        0.51
+      ],
+      "image": "assets/offers/extra-dUQJRVvHzGhB7vxa.jpg",
+      "flyerOnly": true
+    },
+    {
       "id": "extra-NvYI8HhJzyW1L2Bs",
       "chain": "extra",
       "name": "Nidar smågodt i beger",
@@ -9323,28 +9533,6 @@ window.MATKUPP_DATA = {
       "flyerOnly": true
     },
     {
-      "id": "extra-Nq2yAMt-ZZ4oTPVC",
-      "chain": "extra",
-      "name": "Coop Crispies",
-      "brand": "",
-      "pack": "Pr. hg",
-      "price": 20.0,
-      "unitPrice": "200,00 kr/kg",
-      "category": "dinner",
-      "page": 23,
-      "ends": "20. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/hg",
-      "bounds": [
-        0.521,
-        0.728,
-        0.922,
-        0.938
-      ],
-      "image": "assets/offers/extra-Nq2yAMt-ZZ4oTPVC.jpg",
-      "flyerOnly": true
-    },
-    {
       "id": "extra-TSHB2id82W2Xg7Kl",
       "chain": "extra",
       "name": "Schweppes Tonic",
@@ -9364,6 +9552,28 @@ window.MATKUPP_DATA = {
         0.925
       ],
       "image": "assets/offers/extra-TSHB2id82W2Xg7Kl.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "extra-Nq2yAMt-ZZ4oTPVC",
+      "chain": "extra",
+      "name": "Coop Crispies",
+      "brand": "",
+      "pack": "Pr. hg",
+      "price": 20.0,
+      "unitPrice": "200,00 kr/kg",
+      "category": "dinner",
+      "page": 23,
+      "ends": "20. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/hg",
+      "bounds": [
+        0.521,
+        0.728,
+        0.922,
+        0.938
+      ],
+      "image": "assets/offers/extra-Nq2yAMt-ZZ4oTPVC.jpg",
       "flyerOnly": true
     },
     {
@@ -9411,28 +9621,6 @@ window.MATKUPP_DATA = {
       "flyerOnly": true
     },
     {
-      "id": "extra-hu9yl6Zq1WtDMthO",
-      "chain": "extra",
-      "name": "Mudin avløpsåpner",
-      "brand": "",
-      "pack": "1 l",
-      "price": 149.0,
-      "unitPrice": "149,00 kr/l",
-      "category": "other",
-      "page": 24,
-      "ends": "20. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/pk",
-      "bounds": [
-        0.725,
-        0.035,
-        0.94,
-        0.405
-      ],
-      "image": "assets/offers/extra-hu9yl6Zq1WtDMthO.jpg",
-      "flyerOnly": true
-    },
-    {
       "id": "extra-M-tBMuDDtEQQDiGj",
       "chain": "extra",
       "name": "Pierre Robert strømpebukser",
@@ -9452,6 +9640,28 @@ window.MATKUPP_DATA = {
         0.948
       ],
       "image": "assets/offers/extra-M-tBMuDDtEQQDiGj.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "extra-hu9yl6Zq1WtDMthO",
+      "chain": "extra",
+      "name": "Mudin avløpsåpner",
+      "brand": "",
+      "pack": "1 l",
+      "price": 149.0,
+      "unitPrice": "149,00 kr/l",
+      "category": "other",
+      "page": 24,
+      "ends": "20. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/pk",
+      "bounds": [
+        0.725,
+        0.035,
+        0.94,
+        0.405
+      ],
+      "image": "assets/offers/extra-hu9yl6Zq1WtDMthO.jpg",
       "flyerOnly": true
     },
     {
@@ -9521,28 +9731,6 @@ window.MATKUPP_DATA = {
       "flyerOnly": true
     },
     {
-      "id": "extra-OCSw_SxhRHhqITCb",
-      "chain": "extra",
-      "name": "Softlan Outdoor Fresh",
-      "brand": "",
-      "pack": "1000 ml",
-      "price": 39.9,
-      "unitPrice": "39,90 kr/l",
-      "category": "other",
-      "page": 25,
-      "ends": "20. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/pk",
-      "bounds": [
-        0.13,
-        0.23,
-        0.46,
-        0.94
-      ],
-      "image": "assets/offers/extra-OCSw_SxhRHhqITCb.jpg",
-      "flyerOnly": true
-    },
-    {
       "id": "extra-PmnJl0vm0gSiEWa7",
       "chain": "extra",
       "name": "Carmex leppepomade",
@@ -9562,6 +9750,28 @@ window.MATKUPP_DATA = {
         0.94
       ],
       "image": "assets/offers/extra-PmnJl0vm0gSiEWa7.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "extra-OCSw_SxhRHhqITCb",
+      "chain": "extra",
+      "name": "Softlan Outdoor Fresh",
+      "brand": "",
+      "pack": "1000 ml",
+      "price": 39.9,
+      "unitPrice": "39,90 kr/l",
+      "category": "other",
+      "page": 25,
+      "ends": "20. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/pk",
+      "bounds": [
+        0.13,
+        0.23,
+        0.46,
+        0.94
+      ],
+      "image": "assets/offers/extra-OCSw_SxhRHhqITCb.jpg",
       "flyerOnly": true
     },
     {
@@ -9587,28 +9797,6 @@ window.MATKUPP_DATA = {
       "flyerOnly": true
     },
     {
-      "id": "extra-JsGfmZHaNQEmeVkD",
-      "chain": "extra",
-      "name": "Änglamark lettmelk/ helmelk",
-      "brand": "",
-      "pack": "2 x 1 l",
-      "price": 42.0,
-      "unitPrice": "21,00 kr/l",
-      "category": "dinner",
-      "page": 27,
-      "ends": "20. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/pk",
-      "bounds": [
-        0.565,
-        0.191,
-        0.948,
-        0.435
-      ],
-      "image": "assets/offers/extra-JsGfmZHaNQEmeVkD.jpg",
-      "flyerOnly": true
-    },
-    {
       "id": "extra-Lw6K--tg_kgL2zQW",
       "chain": "extra",
       "name": "Coop syltetøy",
@@ -9631,25 +9819,25 @@ window.MATKUPP_DATA = {
       "flyerOnly": true
     },
     {
-      "id": "extra-rX5pYxeJdQhzZNBM",
+      "id": "extra-s5xNPhxUgxawQalv",
       "chain": "extra",
-      "name": "Änglamark lettmelk/ skummet melk",
+      "name": "Coop morgenstykker 8 pk",
       "brand": "",
-      "pack": "2 x 1 l",
-      "price": 38.0,
-      "unitPrice": "19,00 kr/l",
-      "category": "dinner",
+      "pack": "2 x 560 g",
+      "price": 60.0,
+      "unitPrice": "53,57 kr/kg",
+      "category": "other",
       "page": 27,
       "ends": "20. des.",
       "note": "Pris fra ukens kundeavis.",
       "amount": "kr/pk",
       "bounds": [
-        0.117,
-        0.191,
-        0.495,
-        0.435
+        0.044,
+        0.702,
+        0.493,
+        0.942
       ],
-      "image": "assets/offers/extra-rX5pYxeJdQhzZNBM.jpg",
+      "image": "assets/offers/extra-s5xNPhxUgxawQalv.jpg",
       "flyerOnly": true
     },
     {
@@ -9697,25 +9885,47 @@ window.MATKUPP_DATA = {
       "flyerOnly": true
     },
     {
-      "id": "extra-s5xNPhxUgxawQalv",
+      "id": "extra-JsGfmZHaNQEmeVkD",
       "chain": "extra",
-      "name": "Coop morgenstykker 8 pk",
+      "name": "Änglamark lettmelk/ helmelk",
       "brand": "",
-      "pack": "2 x 560 g",
-      "price": 60.0,
-      "unitPrice": "53,57 kr/kg",
-      "category": "other",
+      "pack": "2 x 1 l",
+      "price": 42.0,
+      "unitPrice": "21,00 kr/l",
+      "category": "dinner",
       "page": 27,
       "ends": "20. des.",
       "note": "Pris fra ukens kundeavis.",
       "amount": "kr/pk",
       "bounds": [
-        0.044,
-        0.702,
-        0.493,
-        0.942
+        0.565,
+        0.191,
+        0.948,
+        0.435
       ],
-      "image": "assets/offers/extra-s5xNPhxUgxawQalv.jpg",
+      "image": "assets/offers/extra-JsGfmZHaNQEmeVkD.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "extra-rX5pYxeJdQhzZNBM",
+      "chain": "extra",
+      "name": "Änglamark lettmelk/ skummet melk",
+      "brand": "",
+      "pack": "2 x 1 l",
+      "price": 38.0,
+      "unitPrice": "19,00 kr/l",
+      "category": "dinner",
+      "page": 27,
+      "ends": "20. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/pk",
+      "bounds": [
+        0.117,
+        0.191,
+        0.495,
+        0.435
+      ],
+      "image": "assets/offers/extra-rX5pYxeJdQhzZNBM.jpg",
       "flyerOnly": true
     },
     {
@@ -9807,6 +10017,190 @@ window.MATKUPP_DATA = {
       "flyerOnly": true
     },
     {
+      "id": "extra-ocr-p02-1",
+      "chain": "extra",
+      "name": "Spinnville",
+      "brand": "",
+      "pack": "Se avis",
+      "price": null,
+      "unitPrice": "",
+      "category": "other",
+      "page": 2,
+      "ends": "20. des.",
+      "note": "-40% i ukens kundeavis.",
+      "amount": "",
+      "offerLabel": "-40%",
+      "bounds": [
+        0.04,
+        0.06,
+        0.4781,
+        0.661
+      ],
+      "image": "assets/offers/extra-ocr-p02-1.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "extra-ocr-p02-2",
+      "chain": "extra",
+      "name": "Kenya / BlaJava",
+      "brand": "",
+      "pack": "Se avis",
+      "price": null,
+      "unitPrice": "",
+      "category": "other",
+      "page": 2,
+      "ends": "20. des.",
+      "note": "-40% i ukens kundeavis.",
+      "amount": "",
+      "offerLabel": "-40%",
+      "bounds": [
+        0.4861,
+        0.06,
+        0.96,
+        0.661
+      ],
+      "image": "assets/offers/extra-ocr-p02-2.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "extra-ocr-p05-1",
+      "chain": "extra",
+      "name": "Spinnville",
+      "brand": "",
+      "pack": "Se avis",
+      "price": null,
+      "unitPrice": "",
+      "category": "other",
+      "page": 5,
+      "ends": "20. des.",
+      "note": "-40% i ukens kundeavis.",
+      "amount": "",
+      "offerLabel": "-40%",
+      "bounds": [
+        0.04,
+        0.06,
+        0.96,
+        0.512
+      ],
+      "image": "assets/offers/extra-ocr-p05-1.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "extra-ocr-p05-2",
+      "chain": "extra",
+      "name": "Smakk",
+      "brand": "",
+      "pack": "Se avis",
+      "price": null,
+      "unitPrice": "",
+      "category": "other",
+      "page": 5,
+      "ends": "20. des.",
+      "note": "-30% i ukens kundeavis.",
+      "amount": "",
+      "offerLabel": "-30%",
+      "bounds": [
+        0.438,
+        0.5,
+        0.96,
+        0.94
+      ],
+      "image": "assets/offers/extra-ocr-p05-2.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "extra-ocr-p06-1",
+      "chain": "extra",
+      "name": "Munkhola",
+      "brand": "",
+      "pack": "Se avis",
+      "price": null,
+      "unitPrice": "",
+      "category": "other",
+      "page": 6,
+      "ends": "20. des.",
+      "note": "-20% i ukens kundeavis.",
+      "amount": "",
+      "offerLabel": "-20%",
+      "bounds": [
+        0.04,
+        0.05,
+        0.96,
+        0.95
+      ],
+      "image": "assets/offers/extra-ocr-p06-1.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "extra-ocr-p24-1",
+      "chain": "extra",
+      "name": "Ninjago",
+      "brand": "",
+      "pack": "Se avis",
+      "price": null,
+      "unitPrice": "",
+      "category": "other",
+      "page": 24,
+      "ends": "20. des.",
+      "note": "-30% i ukens kundeavis.",
+      "amount": "",
+      "offerLabel": "-30%",
+      "bounds": [
+        0.04,
+        0.06,
+        0.717,
+        0.402
+      ],
+      "image": "assets/offers/extra-ocr-p24-1.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "extra-ocr-p30-1",
+      "chain": "extra",
+      "name": "Medlemsrabatt",
+      "brand": "",
+      "pack": "Se avis",
+      "price": null,
+      "unitPrice": "",
+      "category": "other",
+      "page": 30,
+      "ends": "20. des.",
+      "note": "-50% i ukens kundeavis.",
+      "amount": "",
+      "offerLabel": "-50%",
+      "bounds": [
+        0.04,
+        0.06,
+        0.96,
+        0.436
+      ],
+      "image": "assets/offers/extra-ocr-p30-1.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "extra-ocr-p30-2",
+      "chain": "extra",
+      "name": "Gjorsmabarnslivet",
+      "brand": "",
+      "pack": "Se avis",
+      "price": null,
+      "unitPrice": "",
+      "category": "other",
+      "page": 30,
+      "ends": "20. des.",
+      "note": "-50% i ukens kundeavis.",
+      "amount": "",
+      "offerLabel": "-50%",
+      "bounds": [
+        0.04,
+        0.444,
+        0.96,
+        0.94
+      ],
+      "image": "assets/offers/extra-ocr-p30-2.jpg",
+      "flyerOnly": true
+    },
+    {
       "id": "meny-ZcBBf4oNvXBD05OZ",
       "chain": "meny",
       "name": "Coca-Cola Zero",
@@ -9826,50 +10220,6 @@ window.MATKUPP_DATA = {
         0.952
       ],
       "image": "assets/offers/meny-ZcBBf4oNvXBD05OZ.jpg",
-      "flyerOnly": true
-    },
-    {
-      "id": "meny-EkR_yVDKhe3e_HjL",
-      "chain": "meny",
-      "name": "Egg Frittgående",
-      "brand": "",
-      "pack": "15 stk",
-      "price": 49.9,
-      "unitPrice": "",
-      "category": "basics",
-      "page": 2,
-      "ends": "19. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/pk",
-      "bounds": [
-        0.0,
-        0.134,
-        0.256,
-        0.371
-      ],
-      "image": "assets/offers/meny-EkR_yVDKhe3e_HjL.jpg",
-      "flyerOnly": true
-    },
-    {
-      "id": "meny-gQPdjsxkQZ8RxX-4",
-      "chain": "meny",
-      "name": "Nyskåret Pastrami",
-      "brand": "",
-      "pack": "Pr. hg",
-      "price": 41.9,
-      "unitPrice": "419,00 kr/kg",
-      "category": "other",
-      "page": 2,
-      "ends": "19. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/hg",
-      "bounds": [
-        0.0,
-        0.683,
-        0.255,
-        0.982
-      ],
-      "image": "assets/offers/meny-gQPdjsxkQZ8RxX-4.jpg",
       "flyerOnly": true
     },
     {
@@ -9895,6 +10245,50 @@ window.MATKUPP_DATA = {
       "flyerOnly": true
     },
     {
+      "id": "meny-gQPdjsxkQZ8RxX-4",
+      "chain": "meny",
+      "name": "Nyskåret Pastrami",
+      "brand": "",
+      "pack": "Pr. hg",
+      "price": 41.9,
+      "unitPrice": "419,00 kr/kg",
+      "category": "other",
+      "page": 2,
+      "ends": "19. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/hg",
+      "bounds": [
+        0.0,
+        0.683,
+        0.255,
+        0.982
+      ],
+      "image": "assets/offers/meny-gQPdjsxkQZ8RxX-4.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "meny-EkR_yVDKhe3e_HjL",
+      "chain": "meny",
+      "name": "Egg Frittgående",
+      "brand": "",
+      "pack": "15 stk",
+      "price": 49.9,
+      "unitPrice": "",
+      "category": "basics",
+      "page": 2,
+      "ends": "19. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/pk",
+      "bounds": [
+        0.0,
+        0.134,
+        0.256,
+        0.371
+      ],
+      "image": "assets/offers/meny-EkR_yVDKhe3e_HjL.jpg",
+      "flyerOnly": true
+    },
+    {
       "id": "meny-Pauc8bP_XOFh0jCI",
       "chain": "meny",
       "name": "Gräddost",
@@ -9917,28 +10311,6 @@ window.MATKUPP_DATA = {
       "flyerOnly": true
     },
     {
-      "id": "meny-Xj-WzXqmsCR8c4CX",
-      "chain": "meny",
-      "name": "Camembert",
-      "brand": "",
-      "pack": "200 g",
-      "price": 99.0,
-      "unitPrice": "495,00 kr/kg",
-      "category": "other",
-      "page": 3,
-      "ends": "19. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/pk",
-      "bounds": [
-        0.66,
-        0.134,
-        0.967,
-        0.339
-      ],
-      "image": "assets/offers/meny-Xj-WzXqmsCR8c4CX.jpg",
-      "flyerOnly": true
-    },
-    {
       "id": "meny-ab1i2zDxJoydB9vK",
       "chain": "meny",
       "name": "Vacherin Mont D’or",
@@ -9958,6 +10330,28 @@ window.MATKUPP_DATA = {
         0.555
       ],
       "image": "assets/offers/meny-ab1i2zDxJoydB9vK.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "meny-Xj-WzXqmsCR8c4CX",
+      "chain": "meny",
+      "name": "Camembert",
+      "brand": "",
+      "pack": "200 g",
+      "price": 99.0,
+      "unitPrice": "495,00 kr/kg",
+      "category": "other",
+      "page": 3,
+      "ends": "19. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/pk",
+      "bounds": [
+        0.66,
+        0.134,
+        0.967,
+        0.339
+      ],
+      "image": "assets/offers/meny-Xj-WzXqmsCR8c4CX.jpg",
       "flyerOnly": true
     },
     {
@@ -10005,28 +10399,6 @@ window.MATKUPP_DATA = {
       "flyerOnly": true
     },
     {
-      "id": "meny-iLHCwb3dZ85DwRoY",
-      "chain": "meny",
-      "name": "Askim/rørosbakeren",
-      "brand": "",
-      "pack": "1 stk",
-      "price": 299.0,
-      "unitPrice": "",
-      "category": "other",
-      "page": 6,
-      "ends": "19. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/stk",
-      "bounds": [
-        0.345,
-        0.525,
-        0.655,
-        0.755
-      ],
-      "image": "assets/offers/meny-iLHCwb3dZ85DwRoY.jpg",
-      "flyerOnly": true
-    },
-    {
       "id": "meny-f1pidLlmWL99SR82",
       "chain": "meny",
       "name": "Inderøy 64°",
@@ -10071,157 +10443,25 @@ window.MATKUPP_DATA = {
       "flyerOnly": true
     },
     {
-      "id": "meny-pEc1Wn7X8zwD1wxD",
+      "id": "meny-iLHCwb3dZ85DwRoY",
       "chain": "meny",
-      "name": "Julepinner",
-      "brand": "",
-      "pack": "160 g",
-      "price": 49.9,
-      "unitPrice": "311,88 kr/kg",
-      "category": "other",
-      "page": 7,
-      "ends": "19. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/pk",
-      "bounds": [
-        0.34,
-        0.365,
-        0.655,
-        0.565
-      ],
-      "image": "assets/offers/meny-pEc1Wn7X8zwD1wxD.jpg",
-      "flyerOnly": true
-    },
-    {
-      "id": "meny-xQvww32TQ1L73uL1",
-      "chain": "meny",
-      "name": "Tulipaner",
-      "brand": "",
-      "pack": "1 stk",
-      "price": 189.0,
-      "unitPrice": "",
-      "category": "other",
-      "page": 7,
-      "ends": "19. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/stk",
-      "bounds": [
-        0.34,
-        0.76,
-        0.655,
-        0.98
-      ],
-      "image": "assets/offers/meny-xQvww32TQ1L73uL1.jpg",
-      "flyerOnly": true
-    },
-    {
-      "id": "meny-f-TlMFfJ6D_Z9rul",
-      "chain": "meny",
-      "name": "Musserende drikke",
-      "brand": "",
-      "pack": "0,75 l",
-      "price": 69.9,
-      "unitPrice": "93,20 kr/l",
-      "category": "other",
-      "page": 7,
-      "ends": "19. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/pk",
-      "bounds": [
-        0.34,
-        0.11,
-        0.65,
-        0.365
-      ],
-      "image": "assets/offers/meny-f-TlMFfJ6D_Z9rul.jpg",
-      "flyerOnly": true
-    },
-    {
-      "id": "meny-kUmseR4EEjFzVJTY",
-      "chain": "meny",
-      "name": "Håndbundet gavebukett jul med Amaryllis og Roser",
+      "name": "Askim/rørosbakeren",
       "brand": "",
       "pack": "1 stk",
       "price": 299.0,
       "unitPrice": "",
       "category": "other",
-      "page": 7,
+      "page": 6,
       "ends": "19. des.",
       "note": "Pris fra ukens kundeavis.",
       "amount": "kr/stk",
       "bounds": [
+        0.345,
+        0.525,
         0.655,
-        0.76,
-        0.98,
-        0.98
+        0.755
       ],
-      "image": "assets/offers/meny-kUmseR4EEjFzVJTY.jpg",
-      "flyerOnly": true
-    },
-    {
-      "id": "meny-KWgJC4vKAMB2wnq1",
-      "chain": "meny",
-      "name": "Musserende drikke",
-      "brand": "",
-      "pack": "0,75 l",
-      "price": 69.9,
-      "unitPrice": "93,20 kr/l",
-      "category": "other",
-      "page": 7,
-      "ends": "19. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/pk",
-      "bounds": [
-        0.03,
-        0.11,
-        0.34,
-        0.365
-      ],
-      "image": "assets/offers/meny-KWgJC4vKAMB2wnq1.jpg",
-      "flyerOnly": true
-    },
-    {
-      "id": "meny-oGm_ncP_hAWs61UP",
-      "chain": "meny",
-      "name": "Sjokoladefryd, 15 biter",
-      "brand": "",
-      "pack": "180 g",
-      "price": 299.0,
-      "unitPrice": "1 661,11 kr/kg",
-      "category": "basics",
-      "page": 7,
-      "ends": "19. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/pk",
-      "bounds": [
-        0.03,
-        0.365,
-        0.34,
-        0.565
-      ],
-      "image": "assets/offers/meny-oGm_ncP_hAWs61UP.jpg",
-      "flyerOnly": true
-    },
-    {
-      "id": "meny-TC8_AoDGUX0pnjcz",
-      "chain": "meny",
-      "name": "Sjokoladefryd, 6 biter",
-      "brand": "",
-      "pack": "65 g",
-      "price": 139.0,
-      "unitPrice": "2 138,46 kr/kg",
-      "category": "basics",
-      "page": 7,
-      "ends": "19. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/pk",
-      "bounds": [
-        0.03,
-        0.565,
-        0.34,
-        0.76
-      ],
-      "image": "assets/offers/meny-TC8_AoDGUX0pnjcz.jpg",
+      "image": "assets/offers/meny-iLHCwb3dZ85DwRoY.jpg",
       "flyerOnly": true
     },
     {
@@ -10247,91 +10487,201 @@ window.MATKUPP_DATA = {
       "flyerOnly": true
     },
     {
-      "id": "meny-z9e17gRjLNiVf1LG",
+      "id": "meny-pEc1Wn7X8zwD1wxD",
       "chain": "meny",
-      "name": "Biff Stroganoff",
+      "name": "Julepinner",
       "brand": "",
-      "pack": "Pr. hg",
-      "price": 22.9,
-      "unitPrice": "229,00 kr/kg",
-      "category": "dinner",
-      "page": 8,
+      "pack": "160 g",
+      "price": 49.9,
+      "unitPrice": "311,88 kr/kg",
+      "category": "other",
+      "page": 7,
       "ends": "19. des.",
       "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/hg",
+      "amount": "kr/pk",
       "bounds": [
-        0.342,
-        0.525,
+        0.34,
+        0.365,
         0.655,
-        0.742
+        0.565
       ],
-      "image": "assets/offers/meny-z9e17gRjLNiVf1LG.jpg",
+      "image": "assets/offers/meny-pEc1Wn7X8zwD1wxD.jpg",
       "flyerOnly": true
     },
     {
-      "id": "meny-40di6aSysRXMqtVe",
+      "id": "meny-KWgJC4vKAMB2wnq1",
       "chain": "meny",
-      "name": "Fersk Angusburger",
+      "name": "Musserende drikke",
       "brand": "",
-      "pack": "130 g",
-      "price": 29.9,
-      "unitPrice": "230,00 kr/kg",
+      "pack": "0,75 l",
+      "price": 69.9,
+      "unitPrice": "93,20 kr/l",
+      "category": "other",
+      "page": 7,
+      "ends": "19. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/pk",
+      "bounds": [
+        0.03,
+        0.11,
+        0.34,
+        0.365
+      ],
+      "image": "assets/offers/meny-KWgJC4vKAMB2wnq1.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "meny-TC8_AoDGUX0pnjcz",
+      "chain": "meny",
+      "name": "Sjokoladefryd, 6 biter",
+      "brand": "",
+      "pack": "65 g",
+      "price": 139.0,
+      "unitPrice": "2 138,46 kr/kg",
+      "category": "basics",
+      "page": 7,
+      "ends": "19. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/pk",
+      "bounds": [
+        0.03,
+        0.565,
+        0.34,
+        0.76
+      ],
+      "image": "assets/offers/meny-TC8_AoDGUX0pnjcz.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "meny-kUmseR4EEjFzVJTY",
+      "chain": "meny",
+      "name": "Håndbundet gavebukett jul med Amaryllis og Roser",
+      "brand": "",
+      "pack": "1 stk",
+      "price": 299.0,
+      "unitPrice": "",
+      "category": "other",
+      "page": 7,
+      "ends": "19. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/stk",
+      "bounds": [
+        0.655,
+        0.76,
+        0.98,
+        0.98
+      ],
+      "image": "assets/offers/meny-kUmseR4EEjFzVJTY.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "meny-xQvww32TQ1L73uL1",
+      "chain": "meny",
+      "name": "Tulipaner",
+      "brand": "",
+      "pack": "1 stk",
+      "price": 189.0,
+      "unitPrice": "",
+      "category": "other",
+      "page": 7,
+      "ends": "19. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/stk",
+      "bounds": [
+        0.34,
+        0.76,
+        0.655,
+        0.98
+      ],
+      "image": "assets/offers/meny-xQvww32TQ1L73uL1.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "meny-oGm_ncP_hAWs61UP",
+      "chain": "meny",
+      "name": "Sjokoladefryd, 15 biter",
+      "brand": "",
+      "pack": "180 g",
+      "price": 299.0,
+      "unitPrice": "1 661,11 kr/kg",
+      "category": "basics",
+      "page": 7,
+      "ends": "19. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/pk",
+      "bounds": [
+        0.03,
+        0.365,
+        0.34,
+        0.565
+      ],
+      "image": "assets/offers/meny-oGm_ncP_hAWs61UP.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "meny-f-TlMFfJ6D_Z9rul",
+      "chain": "meny",
+      "name": "Musserende drikke",
+      "brand": "",
+      "pack": "0,75 l",
+      "price": 69.9,
+      "unitPrice": "93,20 kr/l",
+      "category": "other",
+      "page": 7,
+      "ends": "19. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/pk",
+      "bounds": [
+        0.34,
+        0.11,
+        0.65,
+        0.365
+      ],
+      "image": "assets/offers/meny-f-TlMFfJ6D_Z9rul.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "meny-X9ESLZkOBflmSUTq",
+      "chain": "meny",
+      "name": "Varm Angusburger",
+      "brand": "",
+      "pack": "195 g",
+      "price": 64.9,
+      "unitPrice": "332,82 kr/kg",
       "category": "dinner",
       "page": 8,
       "ends": "19. des.",
       "note": "Pris fra ukens kundeavis.",
       "amount": "kr/pk",
       "bounds": [
-        0.657,
-        0.525,
-        0.985,
-        0.742
+        0.252,
+        0.118,
+        0.963,
+        0.518
       ],
-      "image": "assets/offers/meny-40di6aSysRXMqtVe.jpg",
+      "image": "assets/offers/meny-X9ESLZkOBflmSUTq.jpg",
       "flyerOnly": true
     },
     {
-      "id": "meny-BrfBqH0DoBnvLeI5",
+      "id": "meny-4mC_HmByc3-tLJ3S",
       "chain": "meny",
-      "name": "Eplemost",
+      "name": "Kremet Fiskesuppe",
       "brand": "",
-      "pack": "3 l",
-      "price": 129.0,
-      "unitPrice": "43,00 kr/l",
-      "category": "produce",
-      "page": 9,
+      "pack": "4 dl",
+      "price": 84.0,
+      "unitPrice": "210,00 kr/l",
+      "category": "dinner",
+      "page": 8,
       "ends": "19. des.",
       "note": "Pris fra ukens kundeavis.",
       "amount": "kr/pk",
       "bounds": [
-        0.495,
-        0.32,
-        0.735,
-        0.525
+        0.338,
+        0.751,
+        0.655,
+        0.969
       ],
-      "image": "assets/offers/meny-BrfBqH0DoBnvLeI5.jpg",
-      "flyerOnly": true
-    },
-    {
-      "id": "meny-HLANAyTNy8UP-OwN",
-      "chain": "meny",
-      "name": "Cevita blåbær",
-      "brand": "",
-      "pack": "400 g",
-      "price": 59.9,
-      "unitPrice": "149,75 kr/kg",
-      "category": "produce",
-      "page": 9,
-      "ends": "19. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/pk",
-      "bounds": [
-        0.735,
-        0.32,
-        0.965,
-        0.525
-      ],
-      "image": "assets/offers/meny-HLANAyTNy8UP-OwN.jpg",
+      "image": "assets/offers/meny-4mC_HmByc3-tLJ3S.jpg",
       "flyerOnly": true
     },
     {
@@ -10357,9 +10707,9 @@ window.MATKUPP_DATA = {
       "flyerOnly": true
     },
     {
-      "id": "meny-6586sszdS2N2725y",
+      "id": "meny-zoClV8CA88JnxmdC",
       "chain": "meny",
-      "name": "Conference pærer",
+      "name": "Mandelpoteter sous vide",
       "brand": "",
       "pack": "Pr. kg",
       "price": 29.9,
@@ -10370,12 +10720,12 @@ window.MATKUPP_DATA = {
       "note": "Pris fra ukens kundeavis.",
       "amount": "kr/kg",
       "bounds": [
-        0.495,
-        0.11,
-        0.735,
-        0.32
+        0.265,
+        0.76,
+        0.498,
+        0.975
       ],
-      "image": "assets/offers/meny-6586sszdS2N2725y.jpg",
+      "image": "assets/offers/meny-zoClV8CA88JnxmdC.jpg",
       "flyerOnly": true
     },
     {
@@ -10401,75 +10751,31 @@ window.MATKUPP_DATA = {
       "flyerOnly": true
     },
     {
-      "id": "meny-f7MF451sIjBOfgHL",
+      "id": "meny-HLANAyTNy8UP-OwN",
       "chain": "meny",
-      "name": "Fløtepoteter med hvitløk",
-      "brand": "",
-      "pack": "1,2 kg",
-      "price": 59.9,
-      "unitPrice": "49,92 kr/kg",
-      "category": "produce",
-      "page": 9,
-      "ends": "19. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/pk",
-      "bounds": [
-        0.498,
-        0.76,
-        0.735,
-        0.975
-      ],
-      "image": "assets/offers/meny-f7MF451sIjBOfgHL.jpg",
-      "flyerOnly": true
-    },
-    {
-      "id": "meny-akZ73KUfzVkpp9Cw",
-      "chain": "meny",
-      "name": "Ertestuing",
+      "name": "Cevita blåbær",
       "brand": "",
       "pack": "400 g",
-      "price": 24.9,
-      "unitPrice": "62,25 kr/kg",
-      "category": "basics",
+      "price": 59.9,
+      "unitPrice": "149,75 kr/kg",
+      "category": "produce",
       "page": 9,
       "ends": "19. des.",
       "note": "Pris fra ukens kundeavis.",
       "amount": "kr/pk",
       "bounds": [
-        0.035,
-        0.76,
-        0.265,
-        0.975
-      ],
-      "image": "assets/offers/meny-akZ73KUfzVkpp9Cw.jpg",
-      "flyerOnly": true
-    },
-    {
-      "id": "meny-dvkfUpbNnzxBgTlF",
-      "chain": "meny",
-      "name": "Kålrotstappe",
-      "brand": "",
-      "pack": "Pr. kg",
-      "price": 39.9,
-      "unitPrice": "39,90 kr/kg",
-      "category": "produce",
-      "page": 9,
-      "ends": "19. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/kg",
-      "bounds": [
         0.735,
-        0.76,
+        0.32,
         0.965,
-        0.975
+        0.525
       ],
-      "image": "assets/offers/meny-dvkfUpbNnzxBgTlF.jpg",
+      "image": "assets/offers/meny-HLANAyTNy8UP-OwN.jpg",
       "flyerOnly": true
     },
     {
-      "id": "meny-zoClV8CA88JnxmdC",
+      "id": "meny-6586sszdS2N2725y",
       "chain": "meny",
-      "name": "Mandelpoteter sous vide",
+      "name": "Conference pærer",
       "brand": "",
       "pack": "Pr. kg",
       "price": 29.9,
@@ -10480,12 +10786,34 @@ window.MATKUPP_DATA = {
       "note": "Pris fra ukens kundeavis.",
       "amount": "kr/kg",
       "bounds": [
-        0.265,
-        0.76,
-        0.498,
-        0.975
+        0.495,
+        0.11,
+        0.735,
+        0.32
       ],
-      "image": "assets/offers/meny-zoClV8CA88JnxmdC.jpg",
+      "image": "assets/offers/meny-6586sszdS2N2725y.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "meny-BrfBqH0DoBnvLeI5",
+      "chain": "meny",
+      "name": "Eplemost",
+      "brand": "",
+      "pack": "3 l",
+      "price": 129.0,
+      "unitPrice": "43,00 kr/l",
+      "category": "produce",
+      "page": 9,
+      "ends": "19. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/pk",
+      "bounds": [
+        0.495,
+        0.32,
+        0.735,
+        0.525
+      ],
+      "image": "assets/offers/meny-BrfBqH0DoBnvLeI5.jpg",
       "flyerOnly": true
     },
     {
@@ -10511,113 +10839,69 @@ window.MATKUPP_DATA = {
       "flyerOnly": true
     },
     {
-      "id": "meny-HAjCCW8Mbxd8NqvN",
+      "id": "meny-akZ73KUfzVkpp9Cw",
       "chain": "meny",
-      "name": "Pariseragurker",
-      "brand": "",
-      "pack": "580 g",
-      "price": 19.9,
-      "unitPrice": "34,31 kr/kg",
-      "category": "produce",
-      "page": 10,
-      "ends": "19. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/pk",
-      "bounds": [
-        0.74,
-        0.07,
-        0.97,
-        0.275
-      ],
-      "image": "assets/offers/meny-HAjCCW8Mbxd8NqvN.jpg",
-      "flyerOnly": true
-    },
-    {
-      "id": "meny-HixD4FwvgFdb8Ww8",
-      "chain": "meny",
-      "name": "Cheez doodles",
-      "brand": "",
-      "pack": "120 g",
-      "price": 22.9,
-      "unitPrice": "190,83 kr/kg",
-      "category": "other",
-      "page": 10,
-      "ends": "19. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/pk",
-      "bounds": [
-        0.505,
-        0.75,
-        0.73,
-        0.98
-      ],
-      "image": "assets/offers/meny-HixD4FwvgFdb8Ww8.jpg",
-      "flyerOnly": true
-    },
-    {
-      "id": "meny-V2ajrsygIEcLc6Ei",
-      "chain": "meny",
-      "name": "Kyllingfilet strimler",
+      "name": "Ertestuing",
       "brand": "",
       "pack": "400 g",
-      "price": 69.9,
-      "unitPrice": "174,75 kr/kg",
-      "category": "dinner",
-      "page": 10,
-      "ends": "19. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/pk",
-      "bounds": [
-        0.265,
-        0.05,
-        0.495,
-        0.275
-      ],
-      "image": "assets/offers/meny-V2ajrsygIEcLc6Ei.jpg",
-      "flyerOnly": true
-    },
-    {
-      "id": "meny-qPSWcD5VFxiTABGS",
-      "chain": "meny",
-      "name": "Kremfløte",
-      "brand": "",
-      "pack": "0,75 l",
-      "price": 49.9,
-      "unitPrice": "66,53 kr/l",
+      "price": 24.9,
+      "unitPrice": "62,25 kr/kg",
       "category": "basics",
-      "page": 10,
+      "page": 9,
       "ends": "19. des.",
       "note": "Pris fra ukens kundeavis.",
       "amount": "kr/pk",
       "bounds": [
-        0.74,
-        0.285,
-        0.97,
-        0.52
+        0.035,
+        0.76,
+        0.265,
+        0.975
       ],
-      "image": "assets/offers/meny-qPSWcD5VFxiTABGS.jpg",
+      "image": "assets/offers/meny-akZ73KUfzVkpp9Cw.jpg",
       "flyerOnly": true
     },
     {
-      "id": "meny-IqxVbNlleP8J7FFk",
+      "id": "meny-f7MF451sIjBOfgHL",
       "chain": "meny",
-      "name": "Surkål/Rødkål",
+      "name": "Fløtepoteter med hvitløk",
       "brand": "",
-      "pack": "450 g",
-      "price": 14.9,
-      "unitPrice": "33,11 kr/kg",
+      "pack": "1,2 kg",
+      "price": 59.9,
+      "unitPrice": "49,92 kr/kg",
       "category": "produce",
-      "page": 10,
+      "page": 9,
       "ends": "19. des.",
       "note": "Pris fra ukens kundeavis.",
       "amount": "kr/pk",
       "bounds": [
-        0.505,
-        0.06,
-        0.73,
-        0.275
+        0.498,
+        0.76,
+        0.735,
+        0.975
       ],
-      "image": "assets/offers/meny-IqxVbNlleP8J7FFk.jpg",
+      "image": "assets/offers/meny-f7MF451sIjBOfgHL.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "meny-dvkfUpbNnzxBgTlF",
+      "chain": "meny",
+      "name": "Kålrotstappe",
+      "brand": "",
+      "pack": "Pr. kg",
+      "price": 39.9,
+      "unitPrice": "39,90 kr/kg",
+      "category": "produce",
+      "page": 9,
+      "ends": "19. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/kg",
+      "bounds": [
+        0.735,
+        0.76,
+        0.965,
+        0.975
+      ],
+      "image": "assets/offers/meny-dvkfUpbNnzxBgTlF.jpg",
       "flyerOnly": true
     },
     {
@@ -10643,91 +10927,25 @@ window.MATKUPP_DATA = {
       "flyerOnly": true
     },
     {
-      "id": "meny-HmRY0QdLbEOc-IXu",
+      "id": "meny-qPSWcD5VFxiTABGS",
       "chain": "meny",
-      "name": "Crispy sticks kylling",
+      "name": "Kremfløte",
       "brand": "",
-      "pack": "230 g",
-      "price": 59.9,
-      "unitPrice": "260,43 kr/kg",
-      "category": "dinner",
-      "page": 10,
-      "ends": "19. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/pk",
-      "bounds": [
-        0.03,
-        0.05,
-        0.26,
-        0.275
-      ],
-      "image": "assets/offers/meny-HmRY0QdLbEOc-IXu.jpg",
-      "flyerOnly": true
-    },
-    {
-      "id": "meny-OVrE864PSpZDPzPk",
-      "chain": "meny",
-      "name": "Smågodt",
-      "brand": "",
-      "pack": "Pr. hg",
-      "price": 12.9,
-      "unitPrice": "129,00 kr/kg",
-      "category": "other",
-      "page": 10,
-      "ends": "19. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/hg",
-      "bounds": [
-        0.74,
-        0.525,
-        0.97,
-        0.745
-      ],
-      "image": "assets/offers/meny-OVrE864PSpZDPzPk.jpg",
-      "flyerOnly": true
-    },
-    {
-      "id": "meny-Tg30CKckB4egDxlI",
-      "chain": "meny",
-      "name": "Frosne fristelser",
-      "brand": "",
-      "pack": "160 g",
-      "price": 99.0,
-      "unitPrice": "618,75 kr/kg",
-      "category": "dinner",
-      "page": 10,
-      "ends": "19. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/pk",
-      "bounds": [
-        0.03,
-        0.53,
-        0.265,
-        0.745
-      ],
-      "image": "assets/offers/meny-Tg30CKckB4egDxlI.jpg",
-      "flyerOnly": true
-    },
-    {
-      "id": "meny-OnTdEcNiiszEdcOi",
-      "chain": "meny",
-      "name": "Sjokoladeplater",
-      "brand": "",
-      "pack": "150–200 g",
-      "price": 34.9,
-      "unitPrice": "232,67 kr/kg",
+      "pack": "0,75 l",
+      "price": 49.9,
+      "unitPrice": "66,53 kr/l",
       "category": "basics",
       "page": 10,
       "ends": "19. des.",
       "note": "Pris fra ukens kundeavis.",
       "amount": "kr/pk",
       "bounds": [
-        0.03,
+        0.74,
         0.285,
-        0.265,
+        0.97,
         0.52
       ],
-      "image": "assets/offers/meny-OnTdEcNiiszEdcOi.jpg",
+      "image": "assets/offers/meny-qPSWcD5VFxiTABGS.jpg",
       "flyerOnly": true
     },
     {
@@ -10753,25 +10971,25 @@ window.MATKUPP_DATA = {
       "flyerOnly": true
     },
     {
-      "id": "meny-ZVaqn5tHw5UgTsFS",
+      "id": "meny-OnTdEcNiiszEdcOi",
       "chain": "meny",
-      "name": "Sjokoladekake",
+      "name": "Sjokoladeplater",
       "brand": "",
-      "pack": "320 g",
-      "price": 64.9,
-      "unitPrice": "202,81 kr/kg",
-      "category": "other",
+      "pack": "150–200 g",
+      "price": 34.9,
+      "unitPrice": "232,67 kr/kg",
+      "category": "basics",
       "page": 10,
       "ends": "19. des.",
       "note": "Pris fra ukens kundeavis.",
       "amount": "kr/pk",
       "bounds": [
-        0.505,
-        0.525,
-        0.73,
-        0.745
+        0.03,
+        0.285,
+        0.265,
+        0.52
       ],
-      "image": "assets/offers/meny-ZVaqn5tHw5UgTsFS.jpg",
+      "image": "assets/offers/meny-OnTdEcNiiszEdcOi.jpg",
       "flyerOnly": true
     },
     {
@@ -10797,6 +11015,28 @@ window.MATKUPP_DATA = {
       "flyerOnly": true
     },
     {
+      "id": "meny-OVrE864PSpZDPzPk",
+      "chain": "meny",
+      "name": "Smågodt",
+      "brand": "",
+      "pack": "Pr. hg",
+      "price": 12.9,
+      "unitPrice": "129,00 kr/kg",
+      "category": "other",
+      "page": 10,
+      "ends": "19. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/hg",
+      "bounds": [
+        0.74,
+        0.525,
+        0.97,
+        0.745
+      ],
+      "image": "assets/offers/meny-OVrE864PSpZDPzPk.jpg",
+      "flyerOnly": true
+    },
+    {
       "id": "meny-B_4RRC1YfoD5A6YG",
       "chain": "meny",
       "name": "Premium fløteis",
@@ -10816,6 +11056,94 @@ window.MATKUPP_DATA = {
         0.745
       ],
       "image": "assets/offers/meny-B_4RRC1YfoD5A6YG.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "meny-IqxVbNlleP8J7FFk",
+      "chain": "meny",
+      "name": "Surkål/Rødkål",
+      "brand": "",
+      "pack": "450 g",
+      "price": 14.9,
+      "unitPrice": "33,11 kr/kg",
+      "category": "produce",
+      "page": 10,
+      "ends": "19. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/pk",
+      "bounds": [
+        0.505,
+        0.06,
+        0.73,
+        0.275
+      ],
+      "image": "assets/offers/meny-IqxVbNlleP8J7FFk.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "meny-HAjCCW8Mbxd8NqvN",
+      "chain": "meny",
+      "name": "Pariseragurker",
+      "brand": "",
+      "pack": "580 g",
+      "price": 19.9,
+      "unitPrice": "34,31 kr/kg",
+      "category": "produce",
+      "page": 10,
+      "ends": "19. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/pk",
+      "bounds": [
+        0.74,
+        0.07,
+        0.97,
+        0.275
+      ],
+      "image": "assets/offers/meny-HAjCCW8Mbxd8NqvN.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "meny-V2ajrsygIEcLc6Ei",
+      "chain": "meny",
+      "name": "Kyllingfilet strimler",
+      "brand": "",
+      "pack": "400 g",
+      "price": 69.9,
+      "unitPrice": "174,75 kr/kg",
+      "category": "dinner",
+      "page": 10,
+      "ends": "19. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/pk",
+      "bounds": [
+        0.265,
+        0.05,
+        0.495,
+        0.275
+      ],
+      "image": "assets/offers/meny-V2ajrsygIEcLc6Ei.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "meny-ZVaqn5tHw5UgTsFS",
+      "chain": "meny",
+      "name": "Sjokoladekake",
+      "brand": "",
+      "pack": "320 g",
+      "price": 64.9,
+      "unitPrice": "202,81 kr/kg",
+      "category": "other",
+      "page": 10,
+      "ends": "19. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/pk",
+      "bounds": [
+        0.505,
+        0.525,
+        0.73,
+        0.745
+      ],
+      "image": "assets/offers/meny-ZVaqn5tHw5UgTsFS.jpg",
       "flyerOnly": true
     },
     {
@@ -10841,13 +11169,79 @@ window.MATKUPP_DATA = {
       "flyerOnly": true
     },
     {
+      "id": "meny-HixD4FwvgFdb8Ww8",
+      "chain": "meny",
+      "name": "Cheez doodles",
+      "brand": "",
+      "pack": "120 g",
+      "price": 22.9,
+      "unitPrice": "190,83 kr/kg",
+      "category": "other",
+      "page": 10,
+      "ends": "19. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/pk",
+      "bounds": [
+        0.505,
+        0.75,
+        0.73,
+        0.98
+      ],
+      "image": "assets/offers/meny-HixD4FwvgFdb8Ww8.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "meny-Tg30CKckB4egDxlI",
+      "chain": "meny",
+      "name": "Frosne fristelser",
+      "brand": "",
+      "pack": "160 g",
+      "price": 99.0,
+      "unitPrice": "618,75 kr/kg",
+      "category": "dinner",
+      "page": 10,
+      "ends": "19. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/pk",
+      "bounds": [
+        0.03,
+        0.53,
+        0.265,
+        0.745
+      ],
+      "image": "assets/offers/meny-Tg30CKckB4egDxlI.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "meny-HmRY0QdLbEOc-IXu",
+      "chain": "meny",
+      "name": "Crispy sticks kylling",
+      "brand": "",
+      "pack": "230 g",
+      "price": 59.9,
+      "unitPrice": "260,43 kr/kg",
+      "category": "dinner",
+      "page": 10,
+      "ends": "19. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/pk",
+      "bounds": [
+        0.03,
+        0.05,
+        0.26,
+        0.275
+      ],
+      "image": "assets/offers/meny-HmRY0QdLbEOc-IXu.jpg",
+      "flyerOnly": true
+    },
+    {
       "id": "meny-5G-xBn27rHqFrqjD",
       "chain": "meny",
       "name": "Coca-Cola Zero",
       "brand": "",
-      "pack": "1,5 l",
+      "pack": "8 x 1,5 l",
       "price": 119.0,
-      "unitPrice": "79,33 kr/l",
+      "unitPrice": "9,92 kr/l",
       "category": "other",
       "page": 11,
       "ends": "19. des.",
@@ -11061,6 +11455,28 @@ window.MATKUPP_DATA = {
       "flyerOnly": true
     },
     {
+      "id": "meny-Hm3FCGmAzPi4imU0",
+      "chain": "meny",
+      "name": "Toalettpapir",
+      "brand": "",
+      "pack": "1 stk",
+      "price": 79.9,
+      "unitPrice": "",
+      "category": "other",
+      "page": 17,
+      "ends": "19. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/stk",
+      "bounds": [
+        0.34,
+        0.383,
+        0.655,
+        0.638
+      ],
+      "image": "assets/offers/meny-Hm3FCGmAzPi4imU0.jpg",
+      "flyerOnly": true
+    },
+    {
       "id": "meny-Jo8554aqop8wT1r-",
       "chain": "meny",
       "name": "Tørkeruller",
@@ -11105,29 +11521,213 @@ window.MATKUPP_DATA = {
       "flyerOnly": true
     },
     {
-      "id": "meny-Hm3FCGmAzPi4imU0",
+      "id": "meny-ocr-p01-1",
       "chain": "meny",
-      "name": "Toalettpapir",
+      "name": "Julen",
       "brand": "",
-      "pack": "1 stk",
-      "price": 79.9,
+      "pack": "Se avis",
+      "price": null,
       "unitPrice": "",
       "category": "other",
-      "page": 17,
+      "page": 1,
       "ends": "19. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/stk",
+      "note": "3 for 2 i ukens kundeavis.",
+      "amount": "",
+      "offerLabel": "3 for 2",
       "bounds": [
-        0.34,
-        0.383,
-        0.655,
-        0.638
+        0.04,
+        0.06,
+        0.96,
+        0.707
       ],
-      "image": "assets/offers/meny-Hm3FCGmAzPi4imU0.jpg",
+      "image": "assets/offers/meny-ocr-p01-1.jpg",
       "flyerOnly": true
     },
     {
-      "id": "spar-A6vfIT0xkTNBgx0A",
+      "id": "meny-ocr-p01-2",
+      "chain": "meny",
+      "name": "Grandiosa",
+      "brand": "",
+      "pack": "Se avis",
+      "price": null,
+      "unitPrice": "",
+      "category": "dinner",
+      "page": 1,
+      "ends": "19. des.",
+      "note": "-30% i ukens kundeavis.",
+      "amount": "",
+      "offerLabel": "-30%",
+      "bounds": [
+        0.5498,
+        0.7312,
+        0.727,
+        0.95
+      ],
+      "image": "assets/offers/meny-ocr-p01-2.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "meny-ocr-p01-3",
+      "chain": "meny",
+      "name": "Salma",
+      "brand": "",
+      "pack": "Se avis",
+      "price": null,
+      "unitPrice": "",
+      "category": "other",
+      "page": 1,
+      "ends": "19. des.",
+      "note": "-20% i ukens kundeavis.",
+      "amount": "",
+      "offerLabel": "-20%",
+      "bounds": [
+        0.278,
+        0.695,
+        0.5418,
+        0.95
+      ],
+      "image": "assets/offers/meny-ocr-p01-3.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "meny-ocr-p03-1",
+      "chain": "meny",
+      "name": "Jacobsutvalgte",
+      "brand": "",
+      "pack": "Se avis",
+      "price": null,
+      "unitPrice": "",
+      "category": "basics",
+      "page": 3,
+      "ends": "19. des.",
+      "note": "3 for 2 i ukens kundeavis.",
+      "amount": "",
+      "offerLabel": "3 for 2",
+      "bounds": [
+        0.04,
+        0.788,
+        0.96,
+        0.95
+      ],
+      "image": "assets/offers/meny-ocr-p03-1.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "meny-ocr-p05-1",
+      "chain": "meny",
+      "name": "Fiskeloins r tykke,finfiskestykr",
+      "brand": "",
+      "pack": "Se avis",
+      "price": null,
+      "unitPrice": "",
+      "category": "dinner",
+      "page": 5,
+      "ends": "19. des.",
+      "note": "-20% i ukens kundeavis.",
+      "amount": "",
+      "offerLabel": "-20%",
+      "bounds": [
+        0.728,
+        0.11,
+        0.96,
+        0.432
+      ],
+      "image": "assets/offers/meny-ocr-p05-1.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "meny-ocr-p06-1",
+      "chain": "meny",
+      "name": "Vitrormatgaverbliraretsfavoritt undertreet",
+      "brand": "",
+      "pack": "Se avis",
+      "price": null,
+      "unitPrice": "",
+      "category": "other",
+      "page": 6,
+      "ends": "19. des.",
+      "note": "3 for 2 i ukens kundeavis.",
+      "amount": "",
+      "offerLabel": "3 for 2",
+      "bounds": [
+        0.04,
+        0.06,
+        0.96,
+        0.517
+      ],
+      "image": "assets/offers/meny-ocr-p06-1.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "meny-ocr-p14-1",
+      "chain": "meny",
+      "name": "Taco Pa Menyen",
+      "brand": "",
+      "pack": "Se avis",
+      "price": null,
+      "unitPrice": "",
+      "category": "dinner",
+      "page": 14,
+      "ends": "19. des.",
+      "note": "-40% i ukens kundeavis.",
+      "amount": "",
+      "offerLabel": "-40%",
+      "bounds": [
+        0.04,
+        0.05,
+        0.96,
+        0.95
+      ],
+      "image": "assets/offers/meny-ocr-p14-1.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "meny-ocr-p15-1",
+      "chain": "meny",
+      "name": "Bennemiks / Kidneybenner",
+      "brand": "",
+      "pack": "Se avis",
+      "price": null,
+      "unitPrice": "",
+      "category": "other",
+      "page": 15,
+      "ends": "19. des.",
+      "note": "-20% i ukens kundeavis.",
+      "amount": "",
+      "offerLabel": "-20%",
+      "bounds": [
+        0.04,
+        0.05,
+        0.96,
+        0.95
+      ],
+      "image": "assets/offers/meny-ocr-p15-1.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "spar-owhjrYCBPVO-DDZp",
+      "chain": "spar",
+      "name": "Smågodt",
+      "brand": "",
+      "pack": "Pr. hg",
+      "price": 11.9,
+      "unitPrice": "119,00 kr/kg",
+      "category": "other",
+      "page": 1,
+      "ends": "20. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/hg",
+      "bounds": [
+        0.06,
+        0.31,
+        0.95,
+        0.96
+      ],
+      "image": "assets/offers/spar-owhjrYCBPVO-DDZp.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "spar-zCoGgl7cIBS-hTj5",
       "chain": "spar",
       "name": "Freia storplater",
       "brand": "",
@@ -11135,21 +11735,21 @@ window.MATKUPP_DATA = {
       "price": 28.9,
       "unitPrice": "192,67 kr/kg",
       "category": "basics",
-      "page": 1,
+      "page": 2,
       "ends": "20. des.",
       "note": "Pris fra ukens kundeavis.",
       "amount": "kr/pk",
       "bounds": [
         0.05,
         0.62,
-        0.52,
+        0.51,
         0.95
       ],
-      "image": "assets/offers/spar-A6vfIT0xkTNBgx0A.jpg",
+      "image": "assets/offers/spar-zCoGgl7cIBS-hTj5.jpg",
       "flyerOnly": true
     },
     {
-      "id": "spar-IEhYrrHPHMfQsOjy",
+      "id": "spar-Ni7nJUkVmCi9eXie",
       "chain": "spar",
       "name": "Brus",
       "brand": "",
@@ -11157,7 +11757,7 @@ window.MATKUPP_DATA = {
       "price": 79.9,
       "unitPrice": "13,32 kr/l",
       "category": "other",
-      "page": 2,
+      "page": 3,
       "ends": "20. des.",
       "note": "Pris fra ukens kundeavis.",
       "amount": "kr/pk",
@@ -11167,41 +11767,63 @@ window.MATKUPP_DATA = {
         0.95,
         0.92
       ],
-      "image": "assets/offers/spar-IEhYrrHPHMfQsOjy.jpg",
+      "image": "assets/offers/spar-Ni7nJUkVmCi9eXie.jpg",
       "flyerOnly": true
     },
     {
-      "id": "spar-UViEt8lkS_ZL_wP_",
+      "id": "spar-OWCY3nYjWF8spcE8",
       "chain": "spar",
-      "name": "Belgiske trøfler, m/kakaopulver, 200 g",
+      "name": "Grov sennep",
       "brand": "",
-      "pack": "200 g",
-      "price": 41.93,
-      "unitPrice": "209,65 kr/kg",
+      "pack": "180 g",
+      "price": 27.93,
+      "unitPrice": "155,17 kr/kg",
       "category": "other",
-      "page": 3,
+      "page": 4,
       "ends": "20. des.",
       "note": "Pris fra ukens kundeavis.",
       "amount": "kr/pk",
       "bounds": [
-        0.37,
-        0.51,
-        0.64,
-        0.74
+        0.65,
+        0.73,
+        0.95,
+        0.92
       ],
-      "image": "assets/offers/spar-UViEt8lkS_ZL_wP_.jpg",
+      "image": "assets/offers/spar-OWCY3nYjWF8spcE8.jpg",
       "flyerOnly": true
     },
     {
-      "id": "spar-1Icem2Kmj5FsEaUL",
+      "id": "spar-QgCBF8E_7dsxMQWm",
       "chain": "spar",
-      "name": "Oksekraft, 250 ml",
+      "name": "Croissanter",
+      "brand": "",
+      "pack": "60 g",
+      "price": 39.13,
+      "unitPrice": "652,17 kr/kg",
+      "category": "basics",
+      "page": 4,
+      "ends": "20. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/pk",
+      "bounds": [
+        0.05,
+        0.51,
+        0.36,
+        0.73
+      ],
+      "image": "assets/offers/spar-QgCBF8E_7dsxMQWm.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "spar-37jZnu7a9MuoI6a8",
+      "chain": "spar",
+      "name": "Oksekraft",
       "brand": "",
       "pack": "250 ml",
       "price": 39.13,
       "unitPrice": "156,52 kr/l",
       "category": "other",
-      "page": 3,
+      "page": 4,
       "ends": "20. des.",
       "note": "Pris fra ukens kundeavis.",
       "amount": "kr/pk",
@@ -11211,77 +11833,55 @@ window.MATKUPP_DATA = {
         0.63,
         0.92
       ],
-      "image": "assets/offers/spar-1Icem2Kmj5FsEaUL.jpg",
+      "image": "assets/offers/spar-37jZnu7a9MuoI6a8.jpg",
       "flyerOnly": true
     },
     {
-      "id": "spar-hC4lunvFh0eQ0jsI",
+      "id": "spar-1rpEeIz__KUkDMXD",
       "chain": "spar",
-      "name": "Croissanter, 6x60 g",
+      "name": "Belgiske trøfler, m/kakaopulver",
       "brand": "",
-      "pack": "360 g",
-      "price": 39.13,
-      "unitPrice": "108,69 kr/kg",
-      "category": "basics",
-      "page": 3,
-      "ends": "20. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/pk",
-      "bounds": [
-        0.05,
-        0.51,
-        0.37,
-        0.74
-      ],
-      "image": "assets/offers/spar-hC4lunvFh0eQ0jsI.jpg",
-      "flyerOnly": true
-    },
-    {
-      "id": "spar-AGFQC8joC8nf5GHi",
-      "chain": "spar",
-      "name": "Grov sennep, 180 g",
-      "brand": "",
-      "pack": "180 g",
-      "price": 27.93,
-      "unitPrice": "155,17 kr/kg",
+      "pack": "200 g",
+      "price": 41.93,
+      "unitPrice": "209,65 kr/kg",
       "category": "other",
-      "page": 3,
+      "page": 4,
       "ends": "20. des.",
       "note": "Pris fra ukens kundeavis.",
       "amount": "kr/pk",
       "bounds": [
-        0.67,
-        0.73,
-        0.94,
-        0.92
+        0.37,
+        0.51,
+        0.63,
+        0.73
       ],
-      "image": "assets/offers/spar-AGFQC8joC8nf5GHi.jpg",
+      "image": "assets/offers/spar-1rpEeIz__KUkDMXD.jpg",
       "flyerOnly": true
     },
     {
-      "id": "spar-YJ-a8F1jhM1YyxL3",
+      "id": "spar-wGdTqQcEi9ecdi4x",
       "chain": "spar",
-      "name": "Syltetøy, fiken & honning, 110 g",
+      "name": "Syltetøy, fiken & honning",
       "brand": "",
       "pack": "110 g",
       "price": 20.93,
       "unitPrice": "190,27 kr/kg",
       "category": "basics",
-      "page": 3,
+      "page": 4,
       "ends": "20. des.",
       "note": "Pris fra ukens kundeavis.",
       "amount": "kr/pk",
       "bounds": [
         0.05,
         0.73,
-        0.34,
+        0.35,
         0.92
       ],
-      "image": "assets/offers/spar-YJ-a8F1jhM1YyxL3.jpg",
+      "image": "assets/offers/spar-wGdTqQcEi9ecdi4x.jpg",
       "flyerOnly": true
     },
     {
-      "id": "spar-5Dysuq5XdVRBuuQS",
+      "id": "spar-IFMCnL3UWR3TsyoB",
       "chain": "spar",
       "name": "Vossakorv",
       "brand": "",
@@ -11289,43 +11889,21 @@ window.MATKUPP_DATA = {
       "price": 42.9,
       "unitPrice": "143,00 kr/kg",
       "category": "other",
-      "page": 7,
+      "page": 8,
       "ends": "20. des.",
       "note": "Pris fra ukens kundeavis.",
       "amount": "kr/pk",
       "bounds": [
-        0.57,
-        0.05,
-        0.94,
-        0.43
+        0.578,
+        0.052,
+        0.945,
+        0.422
       ],
-      "image": "assets/offers/spar-5Dysuq5XdVRBuuQS.jpg",
+      "image": "assets/offers/spar-IFMCnL3UWR3TsyoB.jpg",
       "flyerOnly": true
     },
     {
-      "id": "spar-R7M3W_haI5y_8_4m",
-      "chain": "spar",
-      "name": "TORO saus",
-      "brand": "",
-      "pack": "1 stk",
-      "price": 12.9,
-      "unitPrice": "",
-      "category": "other",
-      "page": 8,
-      "ends": "20. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/stk",
-      "bounds": [
-        0.057,
-        0.319,
-        0.951,
-        0.587
-      ],
-      "image": "assets/offers/spar-R7M3W_haI5y_8_4m.jpg",
-      "flyerOnly": true
-    },
-    {
-      "id": "spar-gfw5K_rSadUaoWV7",
+      "id": "spar-lTpF1Y72GPbiPWEN",
       "chain": "spar",
       "name": "Crème Fraîche",
       "brand": "",
@@ -11333,21 +11911,43 @@ window.MATKUPP_DATA = {
       "price": 26.9,
       "unitPrice": "89,67 kr/kg",
       "category": "other",
-      "page": 8,
+      "page": 9,
       "ends": "20. des.",
       "note": "Pris fra ukens kundeavis.",
       "amount": "kr/pk",
       "bounds": [
-        0.052,
-        0.065,
-        0.925,
-        0.313
+        0.05,
+        0.06,
+        0.94,
+        0.31
       ],
-      "image": "assets/offers/spar-gfw5K_rSadUaoWV7.jpg",
+      "image": "assets/offers/spar-lTpF1Y72GPbiPWEN.jpg",
       "flyerOnly": true
     },
     {
-      "id": "spar-IOnfsz1thKLQvMEC",
+      "id": "spar-AJxKf7yd_y5Whttu",
+      "chain": "spar",
+      "name": "TORO saus",
+      "brand": "",
+      "pack": "1 stk",
+      "price": 12.9,
+      "unitPrice": "",
+      "category": "other",
+      "page": 9,
+      "ends": "20. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/stk",
+      "bounds": [
+        0.06,
+        0.32,
+        0.95,
+        0.58
+      ],
+      "image": "assets/offers/spar-AJxKf7yd_y5Whttu.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "spar-wpo11ESBLATmpYQC",
       "chain": "spar",
       "name": "Coca-Cola/Fanta/Sprite",
       "brand": "",
@@ -11355,21 +11955,21 @@ window.MATKUPP_DATA = {
       "price": 9.9,
       "unitPrice": "30,00 kr/l",
       "category": "basics",
-      "page": 9,
+      "page": 10,
       "ends": "20. des.",
       "note": "Pris fra ukens kundeavis.",
       "amount": "kr/pk",
       "bounds": [
-        0.5,
+        0.49,
         0.04,
         0.96,
-        0.47
+        0.48
       ],
-      "image": "assets/offers/spar-IOnfsz1thKLQvMEC.jpg",
+      "image": "assets/offers/spar-wpo11ESBLATmpYQC.jpg",
       "flyerOnly": true
     },
     {
-      "id": "spar-LlzsZacdvXXeb_Cm",
+      "id": "spar-Z7hC2KnoXfQVyQqr",
       "chain": "spar",
       "name": "Julebakst",
       "brand": "",
@@ -11377,21 +11977,21 @@ window.MATKUPP_DATA = {
       "price": 30.0,
       "unitPrice": "300,00 kr/kg",
       "category": "other",
-      "page": 11,
+      "page": 12,
       "ends": "20. des.",
       "note": "Pris fra ukens kundeavis.",
       "amount": "kr/pk",
       "bounds": [
-        0.034,
-        0.038,
-        0.966,
+        0.03,
+        0.03,
+        0.97,
         0.49
       ],
-      "image": "assets/offers/spar-LlzsZacdvXXeb_Cm.jpg",
+      "image": "assets/offers/spar-Z7hC2KnoXfQVyQqr.jpg",
       "flyerOnly": true
     },
     {
-      "id": "spar-x-TFbcXFYYJ4TwHZ",
+      "id": "spar-zXABKMdgfX9vCFsN",
       "chain": "spar",
       "name": "Julekake",
       "brand": "",
@@ -11399,21 +11999,21 @@ window.MATKUPP_DATA = {
       "price": 39.9,
       "unitPrice": "66,50 kr/kg",
       "category": "other",
-      "page": 11,
+      "page": 12,
       "ends": "20. des.",
       "note": "Pris fra ukens kundeavis.",
       "amount": "kr/pk",
       "bounds": [
-        0.034,
-        0.505,
-        0.966,
+        0.03,
+        0.51,
+        0.97,
         0.94
       ],
-      "image": "assets/offers/spar-x-TFbcXFYYJ4TwHZ.jpg",
+      "image": "assets/offers/spar-zXABKMdgfX9vCFsN.jpg",
       "flyerOnly": true
     },
     {
-      "id": "spar-mSCZoYgbwDmujud5",
+      "id": "spar-iMAn_l1f0LmYbAgM",
       "chain": "spar",
       "name": "Hennig-Olsen Premium",
       "brand": "",
@@ -11421,43 +12021,21 @@ window.MATKUPP_DATA = {
       "price": 59.94,
       "unitPrice": "",
       "category": "other",
-      "page": 14,
-      "ends": "20. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/stk",
-      "bounds": [
-        0.03,
-        0.03,
-        0.97,
-        0.92
-      ],
-      "image": "assets/offers/spar-mSCZoYgbwDmujud5.jpg",
-      "flyerOnly": true
-    },
-    {
-      "id": "spar-utUf3H-dIne0DB83",
-      "chain": "spar",
-      "name": "Julestjerne",
-      "brand": "",
-      "pack": "1 stk",
-      "price": 49.9,
-      "unitPrice": "",
-      "category": "other",
       "page": 15,
       "ends": "20. des.",
       "note": "Pris fra ukens kundeavis.",
       "amount": "kr/stk",
       "bounds": [
         0.03,
-        0.04,
+        0.08,
         0.97,
-        0.49
+        0.92
       ],
-      "image": "assets/offers/spar-utUf3H-dIne0DB83.jpg",
+      "image": "assets/offers/spar-iMAn_l1f0LmYbAgM.jpg",
       "flyerOnly": true
     },
     {
-      "id": "spar--SIzOn4i0W9gT5yi",
+      "id": "spar--LmElTPAgF2iIa0p",
       "chain": "spar",
       "name": "Tulipaner",
       "brand": "",
@@ -11465,21 +12043,43 @@ window.MATKUPP_DATA = {
       "price": 189.0,
       "unitPrice": "",
       "category": "other",
-      "page": 15,
+      "page": 16,
       "ends": "20. des.",
       "note": "Pris fra ukens kundeavis.",
       "amount": "kr/stk",
       "bounds": [
-        0.03,
-        0.51,
-        0.97,
-        0.93
+        0.034,
+        0.508,
+        0.966,
+        0.955
       ],
-      "image": "assets/offers/spar--SIzOn4i0W9gT5yi.jpg",
+      "image": "assets/offers/spar--LmElTPAgF2iIa0p.jpg",
       "flyerOnly": true
     },
     {
-      "id": "spar-xIJhjFYFHgYBdrDa",
+      "id": "spar-b68LrpFUGLMJJ5uN",
+      "chain": "spar",
+      "name": "Julestjerne",
+      "brand": "",
+      "pack": "1 stk",
+      "price": 49.9,
+      "unitPrice": "",
+      "category": "other",
+      "page": 16,
+      "ends": "20. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/stk",
+      "bounds": [
+        0.034,
+        0.038,
+        0.966,
+        0.49
+      ],
+      "image": "assets/offers/spar-b68LrpFUGLMJJ5uN.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "spar-22Yk-oKEIqieWNyl",
       "chain": "spar",
       "name": "Julius Favorittbrød/Norsk Fjellbrød/Hverdagsgrovt",
       "brand": "",
@@ -11487,43 +12087,21 @@ window.MATKUPP_DATA = {
       "price": 29.9,
       "unitPrice": "39,87 kr/kg",
       "category": "basics",
-      "page": 16,
+      "page": 17,
       "ends": "20. des.",
       "note": "Pris fra ukens kundeavis.",
       "amount": "kr/pk",
       "bounds": [
-        0.04,
         0.05,
-        0.94,
+        0.05,
+        0.95,
         0.92
       ],
-      "image": "assets/offers/spar-xIJhjFYFHgYBdrDa.jpg",
+      "image": "assets/offers/spar-22Yk-oKEIqieWNyl.jpg",
       "flyerOnly": true
     },
     {
-      "id": "spar-sQ_y-iIeCnwgL446",
-      "chain": "spar",
-      "name": "Bananer",
-      "brand": "",
-      "pack": "Pr. kg",
-      "price": 29.9,
-      "unitPrice": "29,90 kr/kg",
-      "category": "produce",
-      "page": 17,
-      "ends": "20. des.",
-      "note": "Pris fra ukens kundeavis.",
-      "amount": "kr/kg",
-      "bounds": [
-        0.1,
-        0.51,
-        0.88,
-        0.91
-      ],
-      "image": "assets/offers/spar-sQ_y-iIeCnwgL446.jpg",
-      "flyerOnly": true
-    },
-    {
-      "id": "spar-yqvsdw_QEnWRnw8f",
+      "id": "spar-tSrWVvtZkHZyCLBu",
       "chain": "spar",
       "name": "Kålrot",
       "brand": "",
@@ -11531,21 +12109,43 @@ window.MATKUPP_DATA = {
       "price": 9.9,
       "unitPrice": "9,90 kr/kg",
       "category": "produce",
-      "page": 17,
+      "page": 18,
       "ends": "20. des.",
       "note": "Pris fra ukens kundeavis.",
       "amount": "kr/kg",
       "bounds": [
-        0.25,
+        0.24,
         0.23,
         0.94,
-        0.55
+        0.56
       ],
-      "image": "assets/offers/spar-yqvsdw_QEnWRnw8f.jpg",
+      "image": "assets/offers/spar-tSrWVvtZkHZyCLBu.jpg",
       "flyerOnly": true
     },
     {
-      "id": "spar-hH0u4wYsXbiUaFYR",
+      "id": "spar-7TcPbsISUUWrQf93",
+      "chain": "spar",
+      "name": "Bananer",
+      "brand": "",
+      "pack": "Pr. kg",
+      "price": 29.9,
+      "unitPrice": "29,90 kr/kg",
+      "category": "produce",
+      "page": 18,
+      "ends": "20. des.",
+      "note": "Pris fra ukens kundeavis.",
+      "amount": "kr/kg",
+      "bounds": [
+        0.09,
+        0.5,
+        0.89,
+        0.92
+      ],
+      "image": "assets/offers/spar-7TcPbsISUUWrQf93.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "spar-tAO4KtxlYbrZViwC",
       "chain": "spar",
       "name": "Ali kaffe",
       "brand": "",
@@ -11553,7 +12153,7 @@ window.MATKUPP_DATA = {
       "price": 42.9,
       "unitPrice": "171,60 kr/kg",
       "category": "basics",
-      "page": 18,
+      "page": 19,
       "ends": "20. des.",
       "note": "Pris fra ukens kundeavis.",
       "amount": "kr/pk",
@@ -11563,7 +12163,697 @@ window.MATKUPP_DATA = {
         0.94,
         0.92
       ],
-      "image": "assets/offers/spar-hH0u4wYsXbiUaFYR.jpg",
+      "image": "assets/offers/spar-tAO4KtxlYbrZViwC.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "spar-ocr-p02-1",
+      "chain": "spar",
+      "name": "Evergod",
+      "brand": "",
+      "pack": "Se avis",
+      "price": null,
+      "unitPrice": "",
+      "category": "other",
+      "page": 2,
+      "ends": "20. des.",
+      "note": "-40% i ukens kundeavis.",
+      "amount": "",
+      "offerLabel": "-40%",
+      "bounds": [
+        0.5137,
+        0.32,
+        0.96,
+        0.65
+      ],
+      "image": "assets/offers/spar-ocr-p02-1.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "spar-ocr-p04-1",
+      "chain": "spar",
+      "name": "Alffil",
+      "brand": "",
+      "pack": "Se avis",
+      "price": null,
+      "unitPrice": "",
+      "category": "other",
+      "page": 4,
+      "ends": "20. des.",
+      "note": "-30% i ukens kundeavis.",
+      "amount": "",
+      "offerLabel": "-30%",
+      "bounds": [
+        0.04,
+        0.06,
+        0.96,
+        0.482
+      ],
+      "image": "assets/offers/spar-ocr-p04-1.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "spar-ocr-p09-1",
+      "chain": "spar",
+      "name": "Potet",
+      "brand": "",
+      "pack": "Se avis",
+      "price": null,
+      "unitPrice": "",
+      "category": "produce",
+      "page": 9,
+      "ends": "20. des.",
+      "note": "-30% i ukens kundeavis.",
+      "amount": "",
+      "offerLabel": "-30%",
+      "bounds": [
+        0.04,
+        0.588,
+        0.96,
+        0.94
+      ],
+      "image": "assets/offers/spar-ocr-p09-1.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "spar-ocr-p13-1",
+      "chain": "spar",
+      "name": "Stranda / Stranc",
+      "brand": "",
+      "pack": "Se avis",
+      "price": null,
+      "unitPrice": "",
+      "category": "dinner",
+      "page": 13,
+      "ends": "20. des.",
+      "note": "3 for 2 i ukens kundeavis.",
+      "amount": "",
+      "offerLabel": "3 for 2",
+      "bounds": [
+        0.04,
+        0.468,
+        0.96,
+        0.592
+      ],
+      "image": "assets/offers/spar-ocr-p13-1.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "spar-ocr-p13-2",
+      "chain": "spar",
+      "name": "Stranda",
+      "brand": "",
+      "pack": "Se avis",
+      "price": null,
+      "unitPrice": "",
+      "category": "dinner",
+      "page": 13,
+      "ends": "20. des.",
+      "note": "3 for 2 i ukens kundeavis.",
+      "amount": "",
+      "offerLabel": "3 for 2",
+      "bounds": [
+        0.04,
+        0.58,
+        0.472,
+        0.94
+      ],
+      "image": "assets/offers/spar-ocr-p13-2.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "spar-ocr-p14-1",
+      "chain": "spar",
+      "name": "K&Pres",
+      "brand": "",
+      "pack": "Se avis",
+      "price": null,
+      "unitPrice": "",
+      "category": "other",
+      "page": 14,
+      "ends": "20. des.",
+      "note": "-30% i ukens kundeavis.",
+      "amount": "",
+      "offerLabel": "-30%",
+      "bounds": [
+        0.04,
+        0.06,
+        0.572,
+        0.6478
+      ],
+      "image": "assets/offers/spar-ocr-p14-1.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "spar-ocr-p21-1",
+      "chain": "spar",
+      "name": "3for2",
+      "brand": "",
+      "pack": "Se avis",
+      "price": null,
+      "unitPrice": "",
+      "category": "other",
+      "page": 21,
+      "ends": "20. des.",
+      "note": "3 for 2 i ukens kundeavis.",
+      "amount": "",
+      "offerLabel": "3 for 2",
+      "bounds": [
+        0.04,
+        0.5018,
+        0.8996,
+        0.94
+      ],
+      "image": "assets/offers/spar-ocr-p21-1.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "spar-ocr-p21-3",
+      "chain": "spar",
+      "name": "Funfunfunfunfunfun",
+      "brand": "",
+      "pack": "Se avis",
+      "price": null,
+      "unitPrice": "",
+      "category": "other",
+      "page": 21,
+      "ends": "20. des.",
+      "note": "3 for 2 i ukens kundeavis.",
+      "amount": "",
+      "offerLabel": "3 for 2",
+      "bounds": [
+        0.6061,
+        0.06,
+        0.96,
+        0.3991
+      ],
+      "image": "assets/offers/spar-ocr-p21-3.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "spar-ocr-p21-5",
+      "chain": "spar",
+      "name": "Tilbud 3 for 2",
+      "brand": "",
+      "pack": "Se avis",
+      "price": null,
+      "unitPrice": "",
+      "category": "other",
+      "page": 21,
+      "ends": "20. des.",
+      "note": "3 for 2 i ukens kundeavis.",
+      "amount": "",
+      "offerLabel": "3 for 2",
+      "bounds": [
+        0.04,
+        0.06,
+        0.5409,
+        0.236
+      ],
+      "image": "assets/offers/spar-ocr-p21-5.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "spar-ocr-p22-1",
+      "chain": "spar",
+      "name": "Cookie",
+      "brand": "",
+      "pack": "Se avis",
+      "price": null,
+      "unitPrice": "",
+      "category": "other",
+      "page": 22,
+      "ends": "20. des.",
+      "note": "3 for 2 i ukens kundeavis.",
+      "amount": "",
+      "offerLabel": "3 for 2",
+      "bounds": [
+        0.04,
+        0.3182,
+        0.96,
+        0.5716
+      ],
+      "image": "assets/offers/spar-ocr-p22-1.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "spar-ocr-p22-2",
+      "chain": "spar",
+      "name": "Yoghurt",
+      "brand": "",
+      "pack": "Se avis",
+      "price": null,
+      "unitPrice": "",
+      "category": "basics",
+      "page": 22,
+      "ends": "20. des.",
+      "note": "3 for 2 i ukens kundeavis.",
+      "amount": "",
+      "offerLabel": "3 for 2",
+      "bounds": [
+        0.5119,
+        0.06,
+        0.96,
+        0.4729
+      ],
+      "image": "assets/offers/spar-ocr-p22-2.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "spar-ocr-p22-3",
+      "chain": "spar",
+      "name": "Grennsaksup",
+      "brand": "",
+      "pack": "Se avis",
+      "price": null,
+      "unitPrice": "",
+      "category": "other",
+      "page": 22,
+      "ends": "20. des.",
+      "note": "3 for 2 i ukens kundeavis.",
+      "amount": "",
+      "offerLabel": "3 for 2",
+      "bounds": [
+        0.04,
+        0.6326,
+        0.6252,
+        0.94
+      ],
+      "image": "assets/offers/spar-ocr-p22-3.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "spar-ocr-p22-4",
+      "chain": "spar",
+      "name": "Pesto",
+      "brand": "",
+      "pack": "Se avis",
+      "price": null,
+      "unitPrice": "",
+      "category": "other",
+      "page": 22,
+      "ends": "20. des.",
+      "note": "3 for 2 i ukens kundeavis.",
+      "amount": "",
+      "offerLabel": "3 for 2",
+      "bounds": [
+        0.6332,
+        0.4809,
+        0.96,
+        0.94
+      ],
+      "image": "assets/offers/spar-ocr-p22-4.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "spar-ocr-p22-5",
+      "chain": "spar",
+      "name": "Chocolate",
+      "brand": "",
+      "pack": "Se avis",
+      "price": null,
+      "unitPrice": "",
+      "category": "basics",
+      "page": 22,
+      "ends": "20. des.",
+      "note": "3 for 2 i ukens kundeavis.",
+      "amount": "",
+      "offerLabel": "3 for 2",
+      "bounds": [
+        0.04,
+        0.06,
+        0.5244,
+        0.2768
+      ],
+      "image": "assets/offers/spar-ocr-p22-5.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "spar-ocr-p23-1",
+      "chain": "spar",
+      "name": "SknSknSkr",
+      "brand": "",
+      "pack": "Se avis",
+      "price": null,
+      "unitPrice": "",
+      "category": "other",
+      "page": 23,
+      "ends": "20. des.",
+      "note": "3 for 2 i ukens kundeavis.",
+      "amount": "",
+      "offerLabel": "3 for 2",
+      "bounds": [
+        0.04,
+        0.7312,
+        0.96,
+        0.94
+      ],
+      "image": "assets/offers/spar-ocr-p23-1.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "spar-ocr-p23-2",
+      "chain": "spar",
+      "name": "Radler",
+      "brand": "",
+      "pack": "Se avis",
+      "price": null,
+      "unitPrice": "",
+      "category": "other",
+      "page": 23,
+      "ends": "20. des.",
+      "note": "3 for 2 i ukens kundeavis.",
+      "amount": "",
+      "offerLabel": "3 for 2",
+      "bounds": [
+        0.04,
+        0.2518,
+        0.6103,
+        0.4746
+      ],
+      "image": "assets/offers/spar-ocr-p23-2.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "spar-ocr-p23-3",
+      "chain": "spar",
+      "name": "3for2",
+      "brand": "",
+      "pack": "Se avis",
+      "price": null,
+      "unitPrice": "",
+      "category": "other",
+      "page": 23,
+      "ends": "20. des.",
+      "note": "3 for 2 i ukens kundeavis.",
+      "amount": "",
+      "offerLabel": "3 for 2",
+      "bounds": [
+        0.5105,
+        0.06,
+        0.96,
+        0.6577
+      ],
+      "image": "assets/offers/spar-ocr-p23-3.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "spar-ocr-p23-5",
+      "chain": "spar",
+      "name": "Tilbud 3 for 2",
+      "brand": "",
+      "pack": "Se avis",
+      "price": null,
+      "unitPrice": "",
+      "category": "other",
+      "page": 23,
+      "ends": "20. des.",
+      "note": "3 for 2 i ukens kundeavis.",
+      "amount": "",
+      "offerLabel": "3 for 2",
+      "bounds": [
+        0.04,
+        0.06,
+        0.96,
+        0.2438
+      ],
+      "image": "assets/offers/spar-ocr-p23-5.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "spar-ocr-p24-1",
+      "chain": "spar",
+      "name": "Matcha",
+      "brand": "",
+      "pack": "Se avis",
+      "price": null,
+      "unitPrice": "",
+      "category": "other",
+      "page": 24,
+      "ends": "20. des.",
+      "note": "3 for 2 i ukens kundeavis.",
+      "amount": "",
+      "offerLabel": "3 for 2",
+      "bounds": [
+        0.04,
+        0.4851,
+        0.96,
+        0.6488
+      ],
+      "image": "assets/offers/spar-ocr-p24-1.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "spar-ocr-p24-2",
+      "chain": "spar",
+      "name": "Farris/",
+      "brand": "",
+      "pack": "Se avis",
+      "price": null,
+      "unitPrice": "",
+      "category": "dinner",
+      "page": 24,
+      "ends": "20. des.",
+      "note": "3 for 2 i ukens kundeavis.",
+      "amount": "",
+      "offerLabel": "3 for 2",
+      "bounds": [
+        0.04,
+        0.6568,
+        0.96,
+        0.94
+      ],
+      "image": "assets/offers/spar-ocr-p24-2.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "spar-ocr-p24-3",
+      "chain": "spar",
+      "name": "2-Pakk",
+      "brand": "",
+      "pack": "Se avis",
+      "price": null,
+      "unitPrice": "",
+      "category": "other",
+      "page": 24,
+      "ends": "20. des.",
+      "note": "3 for 2 i ukens kundeavis.",
+      "amount": "",
+      "offerLabel": "3 for 2",
+      "bounds": [
+        0.5644,
+        0.06,
+        0.9314,
+        0.5007
+      ],
+      "image": "assets/offers/spar-ocr-p24-3.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "spar-ocr-p24-5",
+      "chain": "spar",
+      "name": "Tilbud 3 for 2",
+      "brand": "",
+      "pack": "Se avis",
+      "price": null,
+      "unitPrice": "",
+      "category": "other",
+      "page": 24,
+      "ends": "20. des.",
+      "note": "3 for 2 i ukens kundeavis.",
+      "amount": "",
+      "offerLabel": "3 for 2",
+      "bounds": [
+        0.04,
+        0.06,
+        0.5564,
+        0.3504
+      ],
+      "image": "assets/offers/spar-ocr-p24-5.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "spar-ocr-p25-1",
+      "chain": "spar",
+      "name": "Neutral",
+      "brand": "",
+      "pack": "Se avis",
+      "price": null,
+      "unitPrice": "",
+      "category": "other",
+      "page": 25,
+      "ends": "20. des.",
+      "note": "3 for 2 i ukens kundeavis.",
+      "amount": "",
+      "offerLabel": "3 for 2",
+      "bounds": [
+        0.04,
+        0.4471,
+        0.96,
+        0.94
+      ],
+      "image": "assets/offers/spar-ocr-p25-1.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "spar-ocr-p25-3",
+      "chain": "spar",
+      "name": "Neutral",
+      "brand": "",
+      "pack": "Se avis",
+      "price": null,
+      "unitPrice": "",
+      "category": "other",
+      "page": 25,
+      "ends": "20. des.",
+      "note": "3 for 2 i ukens kundeavis.",
+      "amount": "",
+      "offerLabel": "3 for 2",
+      "bounds": [
+        0.5012,
+        0.06,
+        0.96,
+        0.416
+      ],
+      "image": "assets/offers/spar-ocr-p25-3.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "spar-ocr-p25-4",
+      "chain": "spar",
+      "name": "Tilbud 3 for 2",
+      "brand": "",
+      "pack": "Se avis",
+      "price": null,
+      "unitPrice": "",
+      "category": "other",
+      "page": 25,
+      "ends": "20. des.",
+      "note": "3 for 2 i ukens kundeavis.",
+      "amount": "",
+      "offerLabel": "3 for 2",
+      "bounds": [
+        0.04,
+        0.06,
+        0.5244,
+        0.2313
+      ],
+      "image": "assets/offers/spar-ocr-p25-4.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "spar-ocr-p26-1",
+      "chain": "spar",
+      "name": "Fever-Tree",
+      "brand": "",
+      "pack": "Se avis",
+      "price": null,
+      "unitPrice": "",
+      "category": "other",
+      "page": 26,
+      "ends": "20. des.",
+      "note": "3 for 2 i ukens kundeavis.",
+      "amount": "",
+      "offerLabel": "3 for 2",
+      "bounds": [
+        0.5724,
+        0.06,
+        0.96,
+        0.3793
+      ],
+      "image": "assets/offers/spar-ocr-p26-1.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "spar-ocr-p26-2",
+      "chain": "spar",
+      "name": "Daveuust",
+      "brand": "",
+      "pack": "Se avis",
+      "price": null,
+      "unitPrice": "",
+      "category": "other",
+      "page": 26,
+      "ends": "20. des.",
+      "note": "3 for 2 i ukens kundeavis.",
+      "amount": "",
+      "offerLabel": "3 for 2",
+      "bounds": [
+        0.04,
+        0.4882,
+        0.96,
+        0.6938
+      ],
+      "image": "assets/offers/spar-ocr-p26-2.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "spar-ocr-p26-3",
+      "chain": "spar",
+      "name": "Ellato",
+      "brand": "",
+      "pack": "Se avis",
+      "price": null,
+      "unitPrice": "",
+      "category": "other",
+      "page": 26,
+      "ends": "20. des.",
+      "note": "3 for 2 i ukens kundeavis.",
+      "amount": "",
+      "offerLabel": "3 for 2",
+      "bounds": [
+        0.04,
+        0.7018,
+        0.96,
+        0.94
+      ],
+      "image": "assets/offers/spar-ocr-p26-3.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "spar-ocr-p26-4",
+      "chain": "spar",
+      "name": "ALi",
+      "brand": "",
+      "pack": "Se avis",
+      "price": null,
+      "unitPrice": "",
+      "category": "other",
+      "page": 26,
+      "ends": "20. des.",
+      "note": "3 for 2 i ukens kundeavis.",
+      "amount": "",
+      "offerLabel": "3 for 2",
+      "bounds": [
+        0.04,
+        0.2671,
+        0.96,
+        0.4802
+      ],
+      "image": "assets/offers/spar-ocr-p26-4.jpg",
+      "flyerOnly": true
+    },
+    {
+      "id": "spar-ocr-p26-5",
+      "chain": "spar",
+      "name": "Tilbud 3 for 2",
+      "brand": "",
+      "pack": "Se avis",
+      "price": null,
+      "unitPrice": "",
+      "category": "other",
+      "page": 26,
+      "ends": "20. des.",
+      "note": "3 for 2 i ukens kundeavis.",
+      "amount": "",
+      "offerLabel": "3 for 2",
+      "bounds": [
+        0.04,
+        0.06,
+        0.5644,
+        0.2521
+      ],
+      "image": "assets/offers/spar-ocr-p26-5.jpg",
       "flyerOnly": true
     }
   ],

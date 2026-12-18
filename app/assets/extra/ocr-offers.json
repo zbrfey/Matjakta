@@ -1,0 +1,101 @@
+{
+  "catalogId": "67QQcTuy",
+  "offers": [
+    {
+      "id_suffix": "ocr-p02-1",
+      "page": 2,
+      "name": "Spinnville",
+      "offerLabel": "-40%",
+      "bounds": [
+        0.04,
+        0.06,
+        0.4781,
+        0.661
+      ]
+    },
+    {
+      "id_suffix": "ocr-p02-2",
+      "page": 2,
+      "name": "Kenya / BlaJava",
+      "offerLabel": "-40%",
+      "bounds": [
+        0.4861,
+        0.06,
+        0.96,
+        0.661
+      ]
+    },
+    {
+      "id_suffix": "ocr-p05-1",
+      "page": 5,
+      "name": "Spinnville",
+      "offerLabel": "-40%",
+      "bounds": [
+        0.04,
+        0.06,
+        0.96,
+        0.512
+      ]
+    },
+    {
+      "id_suffix": "ocr-p05-2",
+      "page": 5,
+      "name": "Smakk",
+      "offerLabel": "-30%",
+      "bounds": [
+        0.438,
+        0.5,
+        0.96,
+        0.94
+      ]
+    },
+    {
+      "id_suffix": "ocr-p06-1",
+      "page": 6,
+      "name": "Munkhola",
+      "offerLabel": "-20%",
+      "bounds": [
+        0.04,
+        0.05,
+        0.96,
+        0.95
+      ]
+    },
+    {
+      "id_suffix": "ocr-p24-1",
+      "page": 24,
+      "name": "Ninjago",
+      "offerLabel": "-30%",
+      "bounds": [
+        0.04,
+        0.06,
+        0.717,
+        0.402
+      ]
+    },
+    {
+      "id_suffix": "ocr-p30-1",
+      "page": 30,
+      "name": "Medlemsrabatt",
+      "offerLabel": "-50%",
+      "bounds": [
+        0.04,
+        0.06,
+        0.96,
+        0.436
+      ]
+    },
+    {
+      "id_suffix": "ocr-p30-2",
+      "page": 30,
+      "name": "Gjorsmabarnslivet",
+      "offerLabel": "-50%",
+      "bounds": [
+        0.04,
+        0.444,
+        0.96,
+        0.94
+      ]
+    }
+  ]
+}

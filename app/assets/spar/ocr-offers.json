@@ -1,0 +1,425 @@
+{
+  "catalogId": "Usp84N1S",
+  "offers": [
+    {
+      "id_suffix": "ocr-p02-1",
+      "page": 2,
+      "name": "Evergod",
+      "offerLabel": "-40%",
+      "bounds": [
+        0.5137,
+        0.32,
+        0.96,
+        0.65
+      ]
+    },
+    {
+      "id_suffix": "ocr-p04-1",
+      "page": 4,
+      "name": "Alffil",
+      "offerLabel": "-30%",
+      "bounds": [
+        0.04,
+        0.06,
+        0.96,
+        0.482
+      ]
+    },
+    {
+      "id_suffix": "ocr-p09-1",
+      "page": 9,
+      "name": "Potet",
+      "offerLabel": "-30%",
+      "bounds": [
+        0.04,
+        0.588,
+        0.96,
+        0.94
+      ]
+    },
+    {
+      "id_suffix": "ocr-p13-1",
+      "page": 13,
+      "name": "Stranda / Stranc",
+      "offerLabel": "3 for 2",
+      "bounds": [
+        0.04,
+        0.468,
+        0.96,
+        0.592
+      ]
+    },
+    {
+      "id_suffix": "ocr-p13-2",
+      "page": 13,
+      "name": "Stranda",
+      "offerLabel": "3 for 2",
+      "bounds": [
+        0.04,
+        0.58,
+        0.472,
+        0.94
+      ]
+    },
+    {
+      "id_suffix": "ocr-p14-1",
+      "page": 14,
+      "name": "K&Pres",
+      "offerLabel": "-30%",
+      "bounds": [
+        0.04,
+        0.06,
+        0.572,
+        0.6478
+      ]
+    },
+    {
+      "id_suffix": "ocr-p21-1",
+      "page": 21,
+      "name": "3for2",
+      "offerLabel": "3 for 2",
+      "bounds": [
+        0.04,
+        0.5018,
+        0.8996,
+        0.94
+      ]
+    },
+    {
+      "id_suffix": "ocr-p21-2",
+      "page": 21,
+      "name": "Fun Light",
+      "offerLabel": "3 for 2",
+      "bounds": [
+        0.04,
+        0.244,
+        0.5981,
+        0.94
+      ]
+    },
+    {
+      "id_suffix": "ocr-p21-3",
+      "page": 21,
+      "name": "Funfunfunfunfunfun",
+      "offerLabel": "3 for 2",
+      "bounds": [
+        0.6061,
+        0.06,
+        0.96,
+        0.3991
+      ]
+    },
+    {
+      "id_suffix": "ocr-p21-4",
+      "page": 21,
+      "name": "Snaekx",
+      "offerLabel": "3 for 2",
+      "bounds": [
+        0.7474,
+        0.4071,
+        0.96,
+        0.94
+      ]
+    },
+    {
+      "id_suffix": "ocr-p21-5",
+      "page": 21,
+      "name": "Tilbud 3 for 2",
+      "offerLabel": "3 for 2",
+      "bounds": [
+        0.04,
+        0.06,
+        0.5409,
+        0.236
+      ]
+    },
+    {
+      "id_suffix": "ocr-p22-1",
+      "page": 22,
+      "name": "Cookie",
+      "offerLabel": "3 for 2",
+      "bounds": [
+        0.04,
+        0.3182,
+        0.96,
+        0.5716
+      ]
+    },
+    {
+      "id_suffix": "ocr-p22-2",
+      "page": 22,
+      "name": "Yoghurt",
+      "offerLabel": "3 for 2",
+      "bounds": [
+        0.5119,
+        0.06,
+        0.96,
+        0.4729
+      ]
+    },
+    {
+      "id_suffix": "ocr-p22-3",
+      "page": 22,
+      "name": "Grennsaksup",
+      "offerLabel": "3 for 2",
+      "bounds": [
+        0.04,
+        0.6326,
+        0.6252,
+        0.94
+      ]
+    },
+    {
+      "id_suffix": "ocr-p22-4",
+      "page": 22,
+      "name": "Pesto",
+      "offerLabel": "3 for 2",
+      "bounds": [
+        0.6332,
+        0.4809,
+        0.96,
+        0.94
+      ]
+    },
+    {
+      "id_suffix": "ocr-p22-5",
+      "page": 22,
+      "name": "Chocolate",
+      "offerLabel": "3 for 2",
+      "bounds": [
+        0.04,
+        0.06,
+        0.5244,
+        0.2768
+      ]
+    },
+    {
+      "id_suffix": "ocr-p23-1",
+      "page": 23,
+      "name": "SknSknSkr",
+      "offerLabel": "3 for 2",
+      "bounds": [
+        0.04,
+        0.7312,
+        0.96,
+        0.94
+      ]
+    },
+    {
+      "id_suffix": "ocr-p23-2",
+      "page": 23,
+      "name": "Radler",
+      "offerLabel": "3 for 2",
+      "bounds": [
+        0.04,
+        0.2518,
+        0.6103,
+        0.4746
+      ]
+    },
+    {
+      "id_suffix": "ocr-p23-3",
+      "page": 23,
+      "name": "3for2",
+      "offerLabel": "3 for 2",
+      "bounds": [
+        0.5105,
+        0.06,
+        0.96,
+        0.6577
+      ]
+    },
+    {
+      "id_suffix": "ocr-p23-4",
+      "page": 23,
+      "name": "Clausthaler/Munkholm",
+      "offerLabel": "3 for 2",
+      "bounds": [
+        0.04,
+        0.4826,
+        0.5012,
+        0.94
+      ]
+    },
+    {
+      "id_suffix": "ocr-p23-5",
+      "page": 23,
+      "name": "Tilbud 3 for 2",
+      "offerLabel": "3 for 2",
+      "bounds": [
+        0.04,
+        0.06,
+        0.96,
+        0.2438
+      ]
+    },
+    {
+      "id_suffix": "ocr-p24-1",
+      "page": 24,
+      "name": "Matcha",
+      "offerLabel": "3 for 2",
+      "bounds": [
+        0.04,
+        0.4851,
+        0.96,
+        0.6488
+      ]
+    },
+    {
+      "id_suffix": "ocr-p24-2",
+      "page": 24,
+      "name": "Farris/",
+      "offerLabel": "3 for 2",
+      "bounds": [
+        0.04,
+        0.6568,
+        0.96,
+        0.94
+      ]
+    },
+    {
+      "id_suffix": "ocr-p24-3",
+      "page": 24,
+      "name": "2-Pakk",
+      "offerLabel": "3 for 2",
+      "bounds": [
+        0.5644,
+        0.06,
+        0.9314,
+        0.5007
+      ]
+    },
+    {
+      "id_suffix": "ocr-p24-4",
+      "page": 24,
+      "name": "3for2",
+      "offerLabel": "3 for 2",
+      "bounds": [
+        0.7506,
+        0.06,
+        0.96,
+        0.5699
+      ]
+    },
+    {
+      "id_suffix": "ocr-p24-5",
+      "page": 24,
+      "name": "Tilbud 3 for 2",
+      "offerLabel": "3 for 2",
+      "bounds": [
+        0.04,
+        0.06,
+        0.5564,
+        0.3504
+      ]
+    },
+    {
+      "id_suffix": "ocr-p25-1",
+      "page": 25,
+      "name": "Neutral",
+      "offerLabel": "3 for 2",
+      "bounds": [
+        0.04,
+        0.4471,
+        0.96,
+        0.94
+      ]
+    },
+    {
+      "id_suffix": "ocr-p25-2",
+      "page": 25,
+      "name": "Svalls",
+      "offerLabel": "3 for 2",
+      "bounds": [
+        0.04,
+        0.2393,
+        0.4932,
+        0.94
+      ]
+    },
+    {
+      "id_suffix": "ocr-p25-3",
+      "page": 25,
+      "name": "Neutral",
+      "offerLabel": "3 for 2",
+      "bounds": [
+        0.5012,
+        0.06,
+        0.96,
+        0.416
+      ]
+    },
+    {
+      "id_suffix": "ocr-p25-4",
+      "page": 25,
+      "name": "Tilbud 3 for 2",
+      "offerLabel": "3 for 2",
+      "bounds": [
+        0.04,
+        0.06,
+        0.5244,
+        0.2313
+      ]
+    },
+    {
+      "id_suffix": "ocr-p26-1",
+      "page": 26,
+      "name": "Fever-Tree",
+      "offerLabel": "3 for 2",
+      "bounds": [
+        0.5724,
+        0.06,
+        0.96,
+        0.3793
+      ]
+    },
+    {
+      "id_suffix": "ocr-p26-2",
+      "page": 26,
+      "name": "Daveuust",
+      "offerLabel": "3 for 2",
+      "bounds": [
+        0.04,
+        0.4882,
+        0.96,
+        0.6938
+      ]
+    },
+    {
+      "id_suffix": "ocr-p26-3",
+      "page": 26,
+      "name": "Ellato",
+      "offerLabel": "3 for 2",
+      "bounds": [
+        0.04,
+        0.7018,
+        0.96,
+        0.94
+      ]
+    },
+    {
+      "id_suffix": "ocr-p26-4",
+      "page": 26,
+      "name": "ALi",
+      "offerLabel": "3 for 2",
+      "bounds": [
+        0.04,
+        0.2671,
+        0.96,
+        0.4802
+      ]
+    },
+    {
+      "id_suffix": "ocr-p26-5",
+      "page": 26,
+      "name": "Tilbud 3 for 2",
+      "offerLabel": "3 for 2",
+      "bounds": [
+        0.04,
+        0.06,
+        0.5644,
+        0.2521
+      ]
+    }
+  ]
+}

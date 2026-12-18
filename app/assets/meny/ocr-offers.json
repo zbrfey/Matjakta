@@ -1,0 +1,101 @@
+{
+  "catalogId": "MTZ7NTWP",
+  "offers": [
+    {
+      "id_suffix": "ocr-p01-1",
+      "page": 1,
+      "name": "Julen",
+      "offerLabel": "3 for 2",
+      "bounds": [
+        0.04,
+        0.06,
+        0.96,
+        0.707
+      ]
+    },
+    {
+      "id_suffix": "ocr-p01-2",
+      "page": 1,
+      "name": "Grandiosa",
+      "offerLabel": "-30%",
+      "bounds": [
+        0.5498,
+        0.7312,
+        0.727,
+        0.95
+      ]
+    },
+    {
+      "id_suffix": "ocr-p01-3",
+      "page": 1,
+      "name": "Salma",
+      "offerLabel": "-20%",
+      "bounds": [
+        0.278,
+        0.695,
+        0.5418,
+        0.95
+      ]
+    },
+    {
+      "id_suffix": "ocr-p03-1",
+      "page": 3,
+      "name": "Jacobsutvalgte",
+      "offerLabel": "3 for 2",
+      "bounds": [
+        0.04,
+        0.788,
+        0.96,
+        0.95
+      ]
+    },
+    {
+      "id_suffix": "ocr-p05-1",
+      "page": 5,
+      "name": "Fiskeloins r tykke,finfiskestykr",
+      "offerLabel": "-20%",
+      "bounds": [
+        0.728,
+        0.11,
+        0.96,
+        0.432
+      ]
+    },
+    {
+      "id_suffix": "ocr-p06-1",
+      "page": 6,
+      "name": "Vitrormatgaverbliraretsfavoritt undertreet",
+      "offerLabel": "3 for 2",
+      "bounds": [
+        0.04,
+        0.06,
+        0.96,
+        0.517
+      ]
+    },
+    {
+      "id_suffix": "ocr-p14-1",
+      "page": 14,
+      "name": "Taco Pa Menyen",
+      "offerLabel": "-40%",
+      "bounds": [
+        0.04,
+        0.05,
+        0.96,
+        0.95
+      ]
+    },
+    {
+      "id_suffix": "ocr-p15-1",
+      "page": 15,
+      "name": "Bennemiks / Kidneybenner",
+      "offerLabel": "-20%",
+      "bounds": [
+        0.04,
+        0.05,
+        0.96,
+        0.95
+      ]
+    }
+  ]
+}

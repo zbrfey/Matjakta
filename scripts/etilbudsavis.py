@@ -8,6 +8,8 @@ import re
 import requests
 from PIL import Image
 
+from detect_discount_hotspots import detect_discount_offers_for_chain
+
 API_KEY = "00jcirhrd4ic6d13phb3ggz99suzddlu"
 API_BASE = "https://api.etilbudsavis.dk/v2"
 
@@ -386,7 +388,8 @@ def fetch_chain_from_etilbudsavis(
         if r - l < 0.04 or b - t < 0.04:
             continue
         if (r - l) > 0.96 and (b - t) > 0.96:
-            continue
+            # Keep full-page offers clickable with clean margins instead of dropping them
+            l, t, r, b = 0.04, 0.05, 0.96, 0.95
 
         pricing = offer_data.get("pricing") or {}
         price = pricing.get("price")
@@ -438,6 +441,54 @@ def fetch_chain_from_etilbudsavis(
         if price is None:
             entry["offerLabel"] = "Se tilbud"
         offers_out.append(entry)
+
+    # Detect unpriced discount offers (-XX%, 3 for 2, full-page promos) omitted by eTilbudsavis /hotspots
+    ocr_detected = detect_discount_offers_for_chain(
+        chain_id,
+        target,
+        len(page_dims),
+        offers_out,
+        catalog_id=cid,
+        force=force,
+    )
+    for det in ocr_detected:
+        oid = f"{chain_id}-{det['id_suffix']}"
+        if oid in seen_ids:
+            continue
+        seen_ids.add(oid)
+        page_num = det["page"]
+        l, t, r, b = det["bounds"]
+        img_rel = f"assets/offers/{oid}.jpg"
+        img_path = app_dir / img_rel
+        if not img_path.exists() or catalog_changed or force:
+            if page_num not in page_images_cache:
+                page_images_cache[page_num] = Image.open(target / f"{page_num:02d}.jpg")
+            pim = page_images_cache[page_num]
+            pw, ph = pim.size
+            box = (round(l * pw), round(t * ph), round(r * pw), round(b * ph))
+            crop = pim.crop(box)
+            crop.thumbnail((420, 420), Image.Resampling.LANCZOS)
+            crop.save(img_path, quality=84)
+
+        label = det["offerLabel"]
+        heading = det["name"]
+        offers_out.append({
+            "id": oid,
+            "chain": chain_id,
+            "name": heading,
+            "brand": "",
+            "pack": "Se avis",
+            "price": None,
+            "unitPrice": "",
+            "category": classify_category(heading),
+            "page": page_num,
+            "ends": till_short,
+            "note": f"{label} i ukens kundeavis.",
+            "amount": "",
+            "offerLabel": label,
+            "bounds": [l, t, r, b],
+            "image": img_rel,
+        })
 
     for im in page_images_cache.values():
         im.close()

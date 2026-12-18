@@ -1,0 +1,101 @@
+{
+  "catalogId": "QZXk9l0O",
+  "offers": [
+    {
+      "id_suffix": "ocr-p01-1",
+      "page": 1,
+      "name": "Original",
+      "offerLabel": "-40%",
+      "bounds": [
+        0.04,
+        0.2289,
+        0.6078,
+        0.5911
+      ]
+    },
+    {
+      "id_suffix": "ocr-p01-2",
+      "page": 1,
+      "name": "4x0st",
+      "offerLabel": "-40%",
+      "bounds": [
+        0.6158,
+        0.2965,
+        0.96,
+        0.712
+      ]
+    },
+    {
+      "id_suffix": "ocr-p01-3",
+      "page": 1,
+      "name": "Fjordlandferdigretter",
+      "offerLabel": "-40%",
+      "bounds": [
+        0.04,
+        0.7,
+        0.522,
+        0.94
+      ]
+    },
+    {
+      "id_suffix": "ocr-p01-4",
+      "page": 1,
+      "name": "Matkroken",
+      "offerLabel": "-40%",
+      "bounds": [
+        0.04,
+        0.06,
+        0.96,
+        0.2574
+      ]
+    },
+    {
+      "id_suffix": "ocr-p02-1",
+      "page": 2,
+      "name": "Strimlet",
+      "offerLabel": "-30%",
+      "bounds": [
+        0.04,
+        0.06,
+        0.96,
+        0.342
+      ]
+    },
+    {
+      "id_suffix": "ocr-p03-1",
+      "page": 3,
+      "name": "Middagsredderen",
+      "offerLabel": "-40%",
+      "bounds": [
+        0.04,
+        0.05,
+        0.96,
+        0.95
+      ]
+    },
+    {
+      "id_suffix": "ocr-p05-1",
+      "page": 5,
+      "name": "Kupp",
+      "offerLabel": "-30%",
+      "bounds": [
+        0.04,
+        0.548,
+        0.96,
+        0.94
+      ]
+    },
+    {
+      "id_suffix": "ocr-p07-1",
+      "page": 7,
+      "name": "Medlemsrabatt",
+      "offerLabel": "-50%",
+      "bounds": [
+        0.04,
+        0.05,
+        0.96,
+        0.95
+      ]
+    }
+  ]
+}

@@ -1,0 +1,209 @@
+{
+  "catalogId": "wEX3z-tW",
+  "offers": [
+    {
+      "id_suffix": "ocr-p01-1",
+      "page": 1,
+      "name": "SPiS",
+      "offerLabel": "-40%",
+      "bounds": [
+        0.2946,
+        0.784,
+        0.652,
+        0.94
+      ]
+    },
+    {
+      "id_suffix": "ocr-p01-2",
+      "page": 1,
+      "name": "Ulgetkaebx",
+      "offerLabel": "-40%",
+      "bounds": [
+        0.04,
+        0.784,
+        0.2866,
+        0.94
+      ]
+    },
+    {
+      "id_suffix": "ocr-p01-3",
+      "page": 1,
+      "name": "Kulpp",
+      "offerLabel": "-40%",
+      "bounds": [
+        0.04,
+        0.06,
+        0.497,
+        0.399
+      ]
+    },
+    {
+      "id_suffix": "ocr-p03-1",
+      "page": 3,
+      "name": "25Varianter",
+      "offerLabel": "-30%",
+      "bounds": [
+        0.278,
+        0.518,
+        0.702,
+        0.722
+      ]
+    },
+    {
+      "id_suffix": "ocr-p04-1",
+      "page": 4,
+      "name": "Kupp",
+      "offerLabel": "-30%",
+      "bounds": [
+        0.04,
+        0.736,
+        0.348,
+        0.94
+      ]
+    },
+    {
+      "id_suffix": "ocr-p09-1",
+      "page": 9,
+      "name": "Raskemiddageriforjulstiden",
+      "offerLabel": "-40%",
+      "bounds": [
+        0.04,
+        0.06,
+        0.96,
+        0.5199
+      ]
+    },
+    {
+      "id_suffix": "ocr-p09-2",
+      "page": 9,
+      "name": "CodJul / GodJul",
+      "offerLabel": "-30%",
+      "bounds": [
+        0.403,
+        0.5279,
+        0.96,
+        0.7543
+      ]
+    },
+    {
+      "id_suffix": "ocr-p09-3",
+      "page": 9,
+      "name": "Smak",
+      "offerLabel": "-50%",
+      "bounds": [
+        0.463,
+        0.7623,
+        0.96,
+        0.94
+      ]
+    },
+    {
+      "id_suffix": "ocr-p16-1",
+      "page": 16,
+      "name": "ACtTIL JULEKOSEN",
+      "offerLabel": "-40%",
+      "bounds": [
+        0.04,
+        0.06,
+        0.96,
+        0.482
+      ]
+    },
+    {
+      "id_suffix": "ocr-p22-1",
+      "page": 22,
+      "name": "SPis",
+      "offerLabel": "-40%",
+      "bounds": [
+        0.04,
+        0.06,
+        0.96,
+        0.572
+      ]
+    },
+    {
+      "id_suffix": "ocr-p22-2",
+      "page": 22,
+      "name": "SPiS / Jamie",
+      "offerLabel": "-40%",
+      "bounds": [
+        0.04,
+        0.6376,
+        0.492,
+        0.94
+      ]
+    },
+    {
+      "id_suffix": "ocr-p23-1",
+      "page": 23,
+      "name": "Kenwood",
+      "offerLabel": "-20%",
+      "bounds": [
+        0.578,
+        0.628,
+        0.96,
+        0.94
+      ]
+    },
+    {
+      "id_suffix": "ocr-p24-1",
+      "page": 24,
+      "name": "Flerefarerogtetse",
+      "offerLabel": "-30%",
+      "bounds": [
+        0.04,
+        0.553,
+        0.502,
+        0.94
+      ]
+    },
+    {
+      "id_suffix": "ocr-p26-1",
+      "page": 26,
+      "name": "Julepuslespillfra Ravensburger",
+      "offerLabel": "-30%",
+      "bounds": [
+        0.4127,
+        0.583,
+        0.96,
+        0.94
+      ]
+    },
+    {
+      "id_suffix": "ocr-p26-2",
+      "page": 26,
+      "name": "Hugalumps",
+      "offerLabel": "-30%",
+      "bounds": [
+        0.04,
+        0.583,
+        0.4047,
+        0.94
+      ]
+    },
+    {
+      "id_suffix": "ocr-p28-1",
+      "page": 28,
+      "name": "Gjoretlego-Kupp",
+      "offerLabel": "-40%",
+      "bounds": [
+        0.04,
+        0.05,
+        0.96,
+        0.95
+      ]
+    },
+    {
+      "id_suffix": "ocr-p35-1",
+      "page": 35,
+      "name": "Minkake.No",
+      "offerLabel": "-30%",
+      "bounds": [
+        0.04,
+        0.05,
+        0.96,
+        0.95
+      ]
+    }
+  ]
+}

@@ -1,0 +1,257 @@
+{
+  "catalogId": "OoE6L5yn",
+  "offers": [
+    {
+      "id_suffix": "ocr-p01-1",
+      "page": 1,
+      "name": "Pålegg / Sjokolade / Godteri",
+      "offerLabel": "-30%",
+      "bounds": [
+        0.288,
+        0.598,
+        0.644,
+        0.94
+      ]
+    },
+    {
+      "id_suffix": "ocr-p01-2",
+      "page": 1,
+      "name": "Bacon",
+      "offerLabel": "-40%",
+      "bounds": [
+        0.652,
+        0.598,
+        0.96,
+        0.94
+      ]
+    },
+    {
+      "id_suffix": "ocr-p02-1",
+      "page": 2,
+      "name": "Castello",
+      "offerLabel": "-30%",
+      "bounds": [
+        0.04,
+        0.05,
+        0.96,
+        0.95
+      ]
+    },
+    {
+      "id_suffix": "ocr-p03-1",
+      "page": 3,
+      "name": "Alt til ostebordet",
+      "offerLabel": "-30%",
+      "bounds": [
+        0.04,
+        0.06,
+        0.96,
+        0.407
+      ]
+    },
+    {
+      "id_suffix": "ocr-p04-1",
+      "page": 4,
+      "name": "Alt til julebordet",
+      "offerLabel": "-30%",
+      "bounds": [
+        0.04,
+        0.06,
+        0.96,
+        0.682
+      ]
+    },
+    {
+      "id_suffix": "ocr-p05-1",
+      "page": 5,
+      "name": "Alkoholfri drikke",
+      "offerLabel": "-30%",
+      "bounds": [
+        0.04,
+        0.05,
+        0.96,
+        0.95
+      ]
+    },
+    {
+      "id_suffix": "ocr-p06-1",
+      "page": 6,
+      "name": "Maarud",
+      "offerLabel": "3 for 2",
+      "bounds": [
+        0.522,
+        0.494,
+        0.96,
+        0.8089
+      ]
+    },
+    {
+      "id_suffix": "ocr-p07-1",
+      "page": 7,
+      "name": "Epler, pærer",
+      "offerLabel": "-30%",
+      "bounds": [
+        0.04,
+        0.06,
+        0.96,
+        0.4007
+      ]
+    },
+    {
+      "id_suffix": "ocr-p07-2",
+      "page": 7,
+      "name": "Poteter / Grønnsaker",
+      "offerLabel": "-30%",
+      "bounds": [
+        0.658,
+        0.42,
+        0.96,
+        0.7267
+      ]
+    },
+    {
+      "id_suffix": "ocr-p08-1",
+      "page": 8,
+      "name": "TORO-sauser",
+      "offerLabel": "-30%",
+      "bounds": [
+        0.04,
+        0.468,
+        0.492,
+        0.6952
+      ]
+    },
+    {
+      "id_suffix": "ocr-p08-2",
+      "page": 8,
+      "name": "Gratinert",
+      "offerLabel": "-30%",
+      "bounds": [
+        0.04,
+        0.768,
+        0.96,
+        0.94
+      ]
+    },
+    {
+      "id_suffix": "ocr-p10-1",
+      "page": 10,
+      "name": "Kos",
+      "offerLabel": "3 for 2",
+      "bounds": [
+        0.04,
+        0.06,
+        0.96,
+        0.492
+      ]
+    },
+    {
+      "id_suffix": "ocr-p11-1",
+      "page": 11,
+      "name": "Alttiljuleoppvasken",
+      "offerLabel": "-30%",
+      "bounds": [
+        0.04,
+        0.05,
+        0.96,
+        0.95
+      ]
+    },
+    {
+      "id_suffix": "ocr-p14-1",
+      "page": 14,
+      "name": "Alkoholfri drikke",
+      "offerLabel": "-30%",
+      "bounds": [
+        0.04,
+        0.488,
+        0.96,
+        0.94
+      ]
+    },
+    {
+      "id_suffix": "ocr-p15-1",
+      "page": 15,
+      "name": "Jule",
+      "offerLabel": "3 for 2",
+      "bounds": [
+        0.04,
+        0.05,
+        0.96,
+        0.95
+      ]
+    },
+    {
+      "id_suffix": "ocr-p16-1",
+      "page": 16,
+      "name": "Etutvalgbrus",
+      "offerLabel": "3 for 2",
+      "bounds": [
+        0.04,
+        0.05,
+        0.96,
+        0.95
+      ]
+    },
+    {
+      "id_suffix": "ocr-p17-1",
+      "page": 17,
+      "name": "Etutvalgbrus",
+      "offerLabel": "3 for 2",
+      "bounds": [
+        0.04,
+        0.05,
+        0.96,
+        0.95
+      ]
+    },
+    {
+      "id_suffix": "ocr-p18-1",
+      "page": 18,
+      "name": "Snacksoggodteri",
+      "offerLabel": "3 for 2",
+      "bounds": [
+        0.04,
+        0.05,
+        0.96,
+        0.95
+      ]
+    },
+    {
+      "id_suffix": "ocr-p19-1",
+      "page": 19,
+      "name": "Etutvalgbrus",
+      "offerLabel": "3 for 2",
+      "bounds": [
+        0.04,
+        0.05,
+        0.96,
+        0.95
+      ]
+    },
+    {
+      "id_suffix": "ocr-p23-1",
+      "page": 23,
+      "name": "Gilde/Toro/Nora/ldun/Findus/Eldorado/Lerum/",
+      "offerLabel": "-30%",
+      "bounds": [
+        0.04,
+        0.05,
+        0.96,
+        0.95
+      ]
+    },
+    {
+      "id_suffix": "ocr-p24-1",
+      "page": 24,
+      "name": "Hennig-Olsen/Freia/Fjordland/TINE/Eldorado/Nora",
+      "offerLabel": "-30%",
+      "bounds": [
+        0.04,
+        0.05,
+        0.96,
+        0.95
+      ]
+    }
+  ]
+}

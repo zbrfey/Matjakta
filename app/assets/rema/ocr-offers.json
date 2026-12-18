@@ -1,0 +1,41 @@
+{
+  "catalogId": "qEC3ekF0",
+  "offers": [
+    {
+      "id_suffix": "ocr-p12-1",
+      "page": 12,
+      "name": "Pa Fersk Frukt",
+      "offerLabel": "-10%",
+      "bounds": [
+        0.04,
+        0.848,
+        0.96,
+        0.95
+      ]
+    },
+    {
+      "id_suffix": "ocr-p13-1",
+      "page": 13,
+      "name": "Pa Fersk Frukt",
+      "offerLabel": "-10%",
+      "bounds": [
+        0.04,
+        0.848,
+        0.96,
+        0.95
+      ]
+    },
+    {
+      "id_suffix": "ocr-p14-1",
+      "page": 14,
+      "name": "Pa Fersk Frukt",
+      "offerLabel": "-10%",
+      "bounds": [
+        0.04,
+        0.848,
+        0.96,
+        0.95
+      ]
+    }
+  ]
+}
