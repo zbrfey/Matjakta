@@ -1,0 +1,840 @@
+{
+  "flyer_id": "matkroken-marked-felles-felles-52-pdf",
+  "mode": "gemini",
+  "version": 1,
+  "offers": [
+    {
+      "page": 1,
+      "name": "Gilde Wiener-/Grillpølse",
+      "price": null,
+      "prePrice": null,
+      "pack": "520/600 g",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "-40%",
+      "category": "dinner",
+      "bounds": [
+        0.351,
+        0.018,
+        0.977,
+        0.308
+      ]
+    },
+    {
+      "page": 1,
+      "name": "Freia Store plater",
+      "price": null,
+      "prePrice": null,
+      "pack": "Fra 150 g",
+      "amount": "",
+      "unitPrice": "Fra 166,67 kr/kg",
+      "offerLabel": "3 for 100",
+      "category": "basics",
+      "bounds": [
+        0.027,
+        0.316,
+        0.501,
+        0.634
+      ]
+    },
+    {
+      "page": 1,
+      "name": "Coop Kaffe",
+      "price": null,
+      "prePrice": null,
+      "pack": "225 - 500 g",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "-40%",
+      "category": "basics",
+      "bounds": [
+        0.545,
+        0.323,
+        0.974,
+        0.626
+      ]
+    },
+    {
+      "page": 1,
+      "name": "Diplom-Is Royal",
+      "price": null,
+      "prePrice": null,
+      "pack": "0,9 l boks",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "-40%",
+      "category": "other",
+      "bounds": [
+        0.045,
+        0.725,
+        0.529,
+        0.936
+      ]
+    },
+    {
+      "page": 1,
+      "name": "Klementiner",
+      "price": 19.9,
+      "prePrice": null,
+      "pack": "Pr kg",
+      "amount": "kr/kg",
+      "unitPrice": "",
+      "offerLabel": "",
+      "category": "produce",
+      "bounds": [
+        0.545,
+        0.731,
+        0.977,
+        0.933
+      ]
+    },
+    {
+      "page": 2,
+      "name": "Marinert Kalkunbryst",
+      "price": 179.0,
+      "prePrice": 259.9,
+      "pack": "Pr. kg",
+      "amount": "kr/kg",
+      "unitPrice": "",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.068,
+        0.036,
+        0.467,
+        0.381
+      ]
+    },
+    {
+      "page": 2,
+      "name": "Coop Kjøttfavoritter",
+      "price": null,
+      "prePrice": null,
+      "pack": "320 - 450 g",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "-30%",
+      "category": "dinner",
+      "bounds": [
+        0.503,
+        0.042,
+        0.959,
+        0.409
+      ]
+    },
+    {
+      "page": 2,
+      "name": "Norsk Kålrot",
+      "price": 14.9,
+      "prePrice": null,
+      "pack": "Pr kg",
+      "amount": "kr/kg",
+      "unitPrice": "",
+      "offerLabel": "",
+      "category": "produce",
+      "bounds": [
+        0.622,
+        0.435,
+        0.966,
+        0.699
+      ]
+    },
+    {
+      "page": 2,
+      "name": "Coop Fettuccine",
+      "price": 26.9,
+      "prePrice": 36.9,
+      "pack": "300 g",
+      "amount": "kr/pk",
+      "unitPrice": "89,67 kr/kg",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.062,
+        0.621,
+        0.495,
+        0.964
+      ]
+    },
+    {
+      "page": 2,
+      "name": "Norsk Rosenkål",
+      "price": 29.9,
+      "prePrice": null,
+      "pack": "400 g",
+      "amount": "kr/pk",
+      "unitPrice": "",
+      "offerLabel": "",
+      "category": "produce",
+      "bounds": [
+        0.624,
+        0.711,
+        0.961,
+        0.946
+      ]
+    },
+    {
+      "page": 3,
+      "name": "Gilde Wiener-/Grillpølse",
+      "price": null,
+      "prePrice": null,
+      "pack": "520/600 g",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "-40%",
+      "category": "dinner",
+      "bounds": [
+        0.138,
+        0.263,
+        0.885,
+        0.897
+      ]
+    },
+    {
+      "page": 4,
+      "name": "Coop Sprø Chips",
+      "price": 19.9,
+      "prePrice": 29.9,
+      "pack": "140 g",
+      "amount": "kr/pk",
+      "unitPrice": "",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.203,
+        0.27,
+        0.574,
+        0.532
+      ]
+    },
+    {
+      "page": 4,
+      "name": "Coop Pasta Fresca",
+      "price": 29.9,
+      "prePrice": 35.9,
+      "pack": "250 g",
+      "amount": "kr/pk",
+      "unitPrice": "",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.577,
+        0.258,
+        0.97,
+        0.513
+      ]
+    },
+    {
+      "page": 4,
+      "name": "Coop Pasta Fresca Fettuccine",
+      "price": 26.9,
+      "prePrice": 36.9,
+      "pack": "300 g",
+      "amount": "kr/pk",
+      "unitPrice": "",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.088,
+        0.486,
+        0.329,
+        0.75
+      ]
+    },
+    {
+      "page": 4,
+      "name": "Prior Frokostegg",
+      "price": 59.9,
+      "prePrice": 77.9,
+      "pack": "12 stk",
+      "amount": "kr/pk",
+      "unitPrice": "",
+      "offerLabel": "",
+      "category": "basics",
+      "bounds": [
+        0.381,
+        0.573,
+        0.946,
+        0.792
+      ]
+    },
+    {
+      "page": 4,
+      "name": "Coop Kyllingfilet",
+      "price": 27.9,
+      "prePrice": 31.9,
+      "pack": "300 g",
+      "amount": "kr/pk",
+      "unitPrice": "",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.114,
+        0.773,
+        0.41,
+        0.959
+      ]
+    },
+    {
+      "page": 4,
+      "name": "Stabburet Makrell i tomat",
+      "price": 30.9,
+      "prePrice": 44.9,
+      "pack": "170 g",
+      "amount": "kr/pk",
+      "unitPrice": "",
+      "offerLabel": "",
+      "category": "basics",
+      "bounds": [
+        0.529,
+        0.8,
+        0.856,
+        0.96
+      ]
+    },
+    {
+      "page": 5,
+      "name": "Coop Superbrød",
+      "price": 29.9,
+      "prePrice": 51.9,
+      "pack": "750 g",
+      "amount": "kr/stk",
+      "unitPrice": "Pr kg 39,87",
+      "offerLabel": "",
+      "category": "basics",
+      "bounds": [
+        0.062,
+        0.058,
+        0.514,
+        0.477
+      ]
+    },
+    {
+      "page": 5,
+      "name": "Smak* Juice / Limonade",
+      "price": null,
+      "prePrice": null,
+      "pack": "1 l",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "-30%",
+      "category": "other",
+      "bounds": [
+        0.521,
+        0.051,
+        0.929,
+        0.461
+      ]
+    },
+    {
+      "page": 5,
+      "name": "Coop Pålegg og Salater",
+      "price": null,
+      "prePrice": null,
+      "pack": "100 - 180 g",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "3 for 2",
+      "category": "dinner",
+      "bounds": [
+        0.114,
+        0.609,
+        0.921,
+        0.936
+      ]
+    },
+    {
+      "page": 6,
+      "name": "Coca-Cola Original/Zero 10 pk bokser",
+      "price": 89.9,
+      "prePrice": 119.9,
+      "pack": "10 x 0,33 l",
+      "amount": "kr/pk",
+      "unitPrice": "Pr l 27,24",
+      "offerLabel": "",
+      "category": "basics",
+      "bounds": [
+        0.051,
+        0.018,
+        0.953,
+        0.401
+      ]
+    },
+    {
+      "page": 6,
+      "name": "Freia store plater",
+      "price": null,
+      "prePrice": null,
+      "pack": "Fra 150 g",
+      "amount": "",
+      "unitPrice": "Fra 166,67/kg. 1 stk 64,90",
+      "offerLabel": "3 for 100",
+      "category": "basics",
+      "bounds": [
+        0.078,
+        0.549,
+        0.595,
+        0.928
+      ]
+    },
+    {
+      "page": 6,
+      "name": "Maarud Potetgull",
+      "price": 34.9,
+      "prePrice": 55.9,
+      "pack": "Fra 200 g",
+      "amount": "kr/pk",
+      "unitPrice": "Pr kg fra 139,60",
+      "offerLabel": "",
+      "category": "basics",
+      "bounds": [
+        0.594,
+        0.347,
+        0.977,
+        0.951
+      ]
+    },
+    {
+      "page": 8,
+      "name": "Klementiner",
+      "price": 19.9,
+      "prePrice": null,
+      "pack": "Pr. kg",
+      "amount": "kr/kg",
+      "unitPrice": "",
+      "offerLabel": "",
+      "category": "produce",
+      "bounds": [
+        0.442,
+        0.146,
+        0.915,
+        0.424
+      ]
+    },
+    {
+      "page": 8,
+      "name": "Sødmetomater",
+      "price": 39.9,
+      "prePrice": null,
+      "pack": "300 g",
+      "amount": "kr/pk",
+      "unitPrice": "Pr kg 133",
+      "offerLabel": "",
+      "category": "produce",
+      "bounds": [
+        0.045,
+        0.461,
+        0.319,
+        0.847
+      ]
+    },
+    {
+      "page": 8,
+      "name": "Gulrøtter, Brokkoli og Blomkål",
+      "price": null,
+      "prePrice": null,
+      "pack": "Pr stk",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "2 for 45",
+      "category": "produce",
+      "bounds": [
+        0.331,
+        0.412,
+        0.654,
+        0.853
+      ]
+    },
+    {
+      "page": 8,
+      "name": "Norske Mandelpoteter",
+      "price": 29.9,
+      "prePrice": null,
+      "pack": "1.5 kg",
+      "amount": "kr/pk",
+      "unitPrice": "Pr kg 19,93",
+      "offerLabel": "",
+      "category": "produce",
+      "bounds": [
+        0.654,
+        0.458,
+        0.959,
+        0.831
+      ]
+    },
+    {
+      "page": 11,
+      "name": "Lavere medlemspriser på en mengde hverdagsvarer",
+      "price": null,
+      "prePrice": null,
+      "pack": "Se avis",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "Medlemspriser",
+      "category": "other",
+      "bounds": [
+        0.187,
+        0.447,
+        0.81,
+        0.586
+      ]
+    },
+    {
+      "page": 12,
+      "name": "Coop Medlemspris -15% på utvalgte Coop-produkter",
+      "price": null,
+      "prePrice": null,
+      "pack": "Se avis",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "-15%",
+      "category": "basics",
+      "bounds": [
+        0.094,
+        0.075,
+        0.915,
+        0.934
+      ]
+    },
+    {
+      "page": 13,
+      "name": "Coop Kamfer Drops",
+      "price": null,
+      "prePrice": null,
+      "pack": "Se avis",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "-10%",
+      "category": "other",
+      "bounds": [
+        0.218,
+        0.063,
+        0.471,
+        0.307
+      ]
+    },
+    {
+      "page": 13,
+      "name": "Coop Crunchy Peanut Butter",
+      "price": null,
+      "prePrice": null,
+      "pack": "350 g",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "-10%",
+      "category": "basics",
+      "bounds": [
+        0.451,
+        0.106,
+        0.725,
+        0.396
+      ]
+    },
+    {
+      "page": 13,
+      "name": "Coop Kremtopp",
+      "price": null,
+      "prePrice": null,
+      "pack": "250 g",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "-10%",
+      "category": "basics",
+      "bounds": [
+        0.689,
+        0.121,
+        0.893,
+        0.497
+      ]
+    },
+    {
+      "page": 13,
+      "name": "Coop Raspberries",
+      "price": null,
+      "prePrice": null,
+      "pack": "300 g",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "-10%",
+      "category": "produce",
+      "bounds": [
+        0.043,
+        0.284,
+        0.395,
+        0.589
+      ]
+    },
+    {
+      "page": 13,
+      "name": "Coop Wafers Vanilla",
+      "price": null,
+      "prePrice": null,
+      "pack": "175 g",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "-10%",
+      "category": "other",
+      "bounds": [
+        0.724,
+        0.394,
+        0.946,
+        0.663
+      ]
+    },
+    {
+      "page": 13,
+      "name": "Coop Dark Chocolate",
+      "price": null,
+      "prePrice": null,
+      "pack": "100 g",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "-10%",
+      "category": "other",
+      "bounds": [
+        0.159,
+        0.587,
+        0.513,
+        0.737
+      ]
+    },
+    {
+      "page": 13,
+      "name": "Coop Svenske Kanelbullar",
+      "price": null,
+      "prePrice": null,
+      "pack": "420 g",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "-10%",
+      "category": "other",
+      "bounds": [
+        0.518,
+        0.626,
+        0.96,
+        0.933
+      ]
+    },
+    {
+      "page": 13,
+      "name": "Coop Sweet & Salty Nut Mix",
+      "price": null,
+      "prePrice": null,
+      "pack": "175 g",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "-10%",
+      "category": "basics",
+      "bounds": [
+        0.061,
+        0.666,
+        0.329,
+        0.933
+      ]
+    },
+    {
+      "page": 13,
+      "name": "Coop Pear",
+      "price": null,
+      "prePrice": null,
+      "pack": "820/460 g",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "-10%",
+      "category": "produce",
+      "bounds": [
+        0.331,
+        0.766,
+        0.532,
+        0.953
+      ]
+    },
+    {
+      "page": 16,
+      "name": "Fersk Norsk Tynnribbe",
+      "price": 99.0,
+      "prePrice": 109.0,
+      "pack": "Pr. kg",
+      "amount": "kr/kg",
+      "unitPrice": "",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.112,
+        0.311,
+        0.921,
+        0.892
+      ]
+    },
+    {
+      "page": 1,
+      "name": "Kupp",
+      "price": null,
+      "prePrice": null,
+      "pack": "Se avis",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "-40%",
+      "category": "other",
+      "bounds": [
+        0.04,
+        0.2943,
+        0.96,
+        0.5292
+      ]
+    },
+    {
+      "page": 1,
+      "name": "Kesjokolade",
+      "price": null,
+      "prePrice": null,
+      "pack": "Se avis",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "-40%",
+      "category": "other",
+      "bounds": [
+        0.04,
+        0.5172,
+        0.565,
+        0.94
+      ]
+    },
+    {
+      "page": 1,
+      "name": "Matkroken",
+      "price": null,
+      "prePrice": null,
+      "pack": "Se avis",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "-40%",
+      "category": "other",
+      "bounds": [
+        0.04,
+        0.06,
+        0.96,
+        0.2863
+      ]
+    },
+    {
+      "page": 2,
+      "name": "Ytrefilet",
+      "price": null,
+      "prePrice": null,
+      "pack": "Se avis",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "-30%",
+      "category": "dinner",
+      "bounds": [
+        0.04,
+        0.06,
+        0.96,
+        0.2948
+      ]
+    },
+    {
+      "page": 3,
+      "name": "Lei av julemat",
+      "price": null,
+      "prePrice": null,
+      "pack": "Se avis",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "-40%",
+      "category": "other",
+      "bounds": [
+        0.04,
+        0.05,
+        0.96,
+        0.95
+      ]
+    },
+    {
+      "page": 5,
+      "name": "Kupp",
+      "price": null,
+      "prePrice": null,
+      "pack": "Se avis",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "-30%",
+      "category": "other",
+      "bounds": [
+        0.04,
+        0.06,
+        0.96,
+        0.1995
+      ]
+    },
+    {
+      "page": 7,
+      "name": "Medlemsrabatt",
+      "price": null,
+      "prePrice": null,
+      "pack": "Se avis",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "-50%",
+      "category": "other",
+      "bounds": [
+        0.04,
+        0.05,
+        0.96,
+        0.95
+      ]
+    },
+    {
+      "page": 10,
+      "name": "Tilbudetgjelderfra30.novembertil03.januar",
+      "price": null,
+      "prePrice": null,
+      "pack": "Se avis",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "-30%",
+      "category": "other",
+      "bounds": [
+        0.04,
+        0.05,
+        0.96,
+        0.95
+      ]
+    },
+    {
+      "page": 12,
+      "name": "Knekkebrød",
+      "price": null,
+      "prePrice": null,
+      "pack": "Se avis",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "-15%",
+      "category": "basics",
+      "bounds": [
+        0.04,
+        0.05,
+        0.96,
+        0.95
+      ]
+    },
+    {
+      "page": 13,
+      "name": "Kamfer",
+      "price": null,
+      "prePrice": null,
+      "pack": "Se avis",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "-10%",
+      "category": "other",
+      "bounds": [
+        0.04,
+        0.05,
+        0.96,
+        0.95
+      ]
+    }
+  ]
+}

@@ -1,8 +1,8 @@
 """Run the complete weekly flyer refresh and build pipeline for Matjakta.
 
 Steps:
-  1. Refresh the 5 core chains (REMA 1000, KIWI, Extra, MENY, SPAR) from eTilbudsavis
-  2. Refresh the 4 extra chains (Obs, Bunnpris, Joker, Matkroken) from eTilbudsavis
+  1. Refresh the 5 core chains (REMA 1000, KIWI, Extra, MENY, SPAR) directly + standalone hotspots
+  2. Refresh the 4 extra chains (Obs, Bunnpris, Joker, Matkroken) directly + standalone hotspots
   3. Refresh the 6 regional editions (Extra Vest/Midt/Nord, KIWI/SPAR Nord, Helgø MENY)
   4. Match offers against Oda.com (non-fatal if Oda API is temporarily unavailable)
   5. Build the deployable static site into dist/

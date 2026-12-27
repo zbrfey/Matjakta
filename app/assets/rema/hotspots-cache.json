@@ -1,0 +1,806 @@
+{
+  "flyer_id": "rema-k_sxCt1R",
+  "mode": "gemini",
+  "version": 1,
+  "offers": [
+    {
+      "page": 1,
+      "name": "Klementiner",
+      "price": 19.9,
+      "prePrice": null,
+      "pack": "Pr. kg",
+      "amount": "kr/kg",
+      "unitPrice": "19,90 pr kg",
+      "offerLabel": "",
+      "category": "produce",
+      "bounds": [
+        0.176,
+        0.201,
+        0.943,
+        0.561
+      ]
+    },
+    {
+      "page": 1,
+      "name": "Grandiosa Original",
+      "price": 29.9,
+      "prePrice": 39.9,
+      "pack": "575 g",
+      "amount": "kr/pk",
+      "unitPrice": "52,00 pr kg",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.1,
+        0.583,
+        0.487,
+        0.942
+      ]
+    },
+    {
+      "page": 1,
+      "name": "Frokostkaffe Friele",
+      "price": 39.9,
+      "prePrice": null,
+      "pack": "250 g",
+      "amount": "kr/pk",
+      "unitPrice": "159,60 pr kg",
+      "offerLabel": "",
+      "category": "basics",
+      "bounds": [
+        0.619,
+        0.596,
+        0.932,
+        0.944
+      ]
+    },
+    {
+      "page": 2,
+      "name": "Hel kalkun",
+      "price": 79.0,
+      "prePrice": null,
+      "pack": "Pr. kg",
+      "amount": "kr/kg",
+      "unitPrice": "",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.095,
+        0.138,
+        0.495,
+        0.412
+      ]
+    },
+    {
+      "page": 2,
+      "name": "Kalkunbryst",
+      "price": 219.9,
+      "prePrice": null,
+      "pack": "Pr. kg",
+      "amount": "kr/kg",
+      "unitPrice": "",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.525,
+        0.138,
+        0.943,
+        0.412
+      ]
+    },
+    {
+      "page": 2,
+      "name": "Kalkun sousvide",
+      "price": 299.0,
+      "prePrice": null,
+      "pack": "Pr. kg",
+      "amount": "kr/kg",
+      "unitPrice": "",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.052,
+        0.408,
+        0.491,
+        0.651
+      ]
+    },
+    {
+      "page": 2,
+      "name": "Hel kalkun",
+      "price": 89.0,
+      "prePrice": null,
+      "pack": "Pr. kg",
+      "amount": "kr/kg",
+      "unitPrice": "",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.507,
+        0.408,
+        0.943,
+        0.651
+      ]
+    },
+    {
+      "page": 2,
+      "name": "Stange sauser",
+      "price": 29.9,
+      "prePrice": 35.0,
+      "pack": "250 ml",
+      "amount": "kr/stk",
+      "unitPrice": "119,60 kr/l",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.065,
+        0.649,
+        0.94,
+        0.923
+      ]
+    },
+    {
+      "page": 3,
+      "name": "Andebryst",
+      "price": 399.0,
+      "prePrice": null,
+      "pack": "Pr. kg",
+      "amount": "kr/kg",
+      "unitPrice": "",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.085,
+        0.107,
+        0.488,
+        0.381
+      ]
+    },
+    {
+      "page": 3,
+      "name": "Kalkunfilet",
+      "price": 199.0,
+      "prePrice": null,
+      "pack": "1,8 kg",
+      "amount": "kr/pk",
+      "unitPrice": "",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.51,
+        0.144,
+        0.938,
+        0.381
+      ]
+    },
+    {
+      "page": 3,
+      "name": "Fersk hel kalkun",
+      "price": 149.0,
+      "prePrice": null,
+      "pack": "Pr. kg",
+      "amount": "kr/kg",
+      "unitPrice": "",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.062,
+        0.402,
+        0.488,
+        0.624
+      ]
+    },
+    {
+      "page": 3,
+      "name": "Kalkunfilet",
+      "price": 319.0,
+      "prePrice": null,
+      "pack": "Pr. kg",
+      "amount": "kr/kg",
+      "unitPrice": "",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.517,
+        0.421,
+        0.938,
+        0.624
+      ]
+    },
+    {
+      "page": 3,
+      "name": "Hel and",
+      "price": 179.0,
+      "prePrice": null,
+      "pack": "Pr. kg",
+      "amount": "kr/kg",
+      "unitPrice": "",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.103,
+        0.662,
+        0.337,
+        0.825
+      ]
+    },
+    {
+      "page": 3,
+      "name": "Kalkunfilet m/krydder",
+      "price": 329.0,
+      "prePrice": null,
+      "pack": "Pr. kg",
+      "amount": "kr/kg",
+      "unitPrice": "",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.373,
+        0.662,
+        0.637,
+        0.825
+      ]
+    },
+    {
+      "page": 3,
+      "name": "Kalkunfilet",
+      "price": 299.0,
+      "prePrice": null,
+      "pack": "Pr. kg",
+      "amount": "kr/kg",
+      "unitPrice": "",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.668,
+        0.662,
+        0.937,
+        0.825
+      ]
+    },
+    {
+      "page": 4,
+      "name": "Sjokolade Storplater",
+      "price": 29.9,
+      "prePrice": 49.9,
+      "pack": "150-200 g",
+      "amount": "kr/stk",
+      "unitPrice": "149,50-199,33 pr. kg",
+      "offerLabel": "",
+      "category": "other",
+      "bounds": [
+        0.114,
+        0.133,
+        0.915,
+        0.532
+      ]
+    },
+    {
+      "page": 4,
+      "name": "Frokostkaffe Friele",
+      "price": 77.9,
+      "prePrice": null,
+      "pack": "500 g",
+      "amount": "kr/stk",
+      "unitPrice": "155,80 pr. kg",
+      "offerLabel": "",
+      "category": "basics",
+      "bounds": [
+        0.049,
+        0.587,
+        0.483,
+        0.908
+      ]
+    },
+    {
+      "page": 4,
+      "name": "Toalettpapir",
+      "price": 79.9,
+      "prePrice": 119.0,
+      "pack": "24pk",
+      "amount": "kr/stk",
+      "unitPrice": "17,45 pr. 100 m",
+      "offerLabel": "",
+      "category": "basics",
+      "bounds": [
+        0.508,
+        0.573,
+        0.946,
+        0.908
+      ]
+    },
+    {
+      "page": 6,
+      "name": "Royal Iskrem",
+      "price": 69.9,
+      "prePrice": 84.9,
+      "pack": "900 ml",
+      "amount": "kr/stk",
+      "unitPrice": "77,67 kr/l",
+      "offerLabel": "",
+      "category": "other",
+      "bounds": [
+        0.107,
+        0.018,
+        0.921,
+        0.574
+      ]
+    },
+    {
+      "page": 6,
+      "name": "Candyking Smågodt",
+      "price": 59.9,
+      "prePrice": null,
+      "pack": "1 stk",
+      "amount": "kr/stk",
+      "unitPrice": "59,90 pr. kopp",
+      "offerLabel": "",
+      "category": "other",
+      "bounds": [
+        0.056,
+        0.573,
+        0.483,
+        0.928
+      ]
+    },
+    {
+      "page": 6,
+      "name": "Bondens Potetchips",
+      "price": 49.0,
+      "prePrice": null,
+      "pack": "2x180 g",
+      "amount": "kr/pk",
+      "unitPrice": "136,11 kr/kg",
+      "offerLabel": "2 for",
+      "category": "other",
+      "bounds": [
+        0.521,
+        0.56,
+        0.929,
+        0.928
+      ]
+    },
+    {
+      "page": 9,
+      "name": "Stangselleri",
+      "price": 19.9,
+      "prePrice": null,
+      "pack": "1 kg",
+      "amount": "kr/pk",
+      "unitPrice": "19,90 pr. kg",
+      "offerLabel": "",
+      "category": "produce",
+      "bounds": [
+        0.162,
+        0.133,
+        0.498,
+        0.468
+      ]
+    },
+    {
+      "page": 9,
+      "name": "Røde Druer",
+      "price": 34.9,
+      "prePrice": null,
+      "pack": "500 g",
+      "amount": "kr/pk",
+      "unitPrice": "69,80 pr. kg",
+      "offerLabel": "",
+      "category": "produce",
+      "bounds": [
+        0.527,
+        0.165,
+        0.966,
+        0.469
+      ]
+    },
+    {
+      "page": 9,
+      "name": "Rosenkål",
+      "price": 19.9,
+      "prePrice": null,
+      "pack": "500 g",
+      "amount": "kr/pk",
+      "unitPrice": "49,75 pr. kg",
+      "offerLabel": "",
+      "category": "produce",
+      "bounds": [
+        0.344,
+        0.501,
+        0.685,
+        0.852
+      ]
+    },
+    {
+      "page": 10,
+      "name": "Fersk juice",
+      "price": 29.9,
+      "prePrice": null,
+      "pack": "1 l",
+      "amount": "kr/stk",
+      "unitPrice": "29,90 pr. l",
+      "offerLabel": "",
+      "category": "produce",
+      "bounds": [
+        0.359,
+        0.113,
+        0.917,
+        0.368
+      ]
+    },
+    {
+      "page": 10,
+      "name": "Pasjonsfrukt",
+      "price": 29.9,
+      "prePrice": null,
+      "pack": "150 g",
+      "amount": "kr/pk",
+      "unitPrice": "199,33 pr. kg",
+      "offerLabel": "",
+      "category": "produce",
+      "bounds": [
+        0.052,
+        0.42,
+        0.467,
+        0.731
+      ]
+    },
+    {
+      "page": 10,
+      "name": "Tomat små mix",
+      "price": 29.9,
+      "prePrice": null,
+      "pack": "250 g",
+      "amount": "kr/pk",
+      "unitPrice": "119,60 pr. kg",
+      "offerLabel": "",
+      "category": "produce",
+      "bounds": [
+        0.622,
+        0.392,
+        0.936,
+        0.558
+      ]
+    },
+    {
+      "page": 10,
+      "name": "Champignon",
+      "price": 49.9,
+      "prePrice": null,
+      "pack": "Pr. kg",
+      "amount": "kr/kg",
+      "unitPrice": "49,90 pr. kg",
+      "offerLabel": "",
+      "category": "produce",
+      "bounds": [
+        0.573,
+        0.571,
+        0.936,
+        0.736
+      ]
+    },
+    {
+      "page": 11,
+      "name": "Fløtegratinerte poteter",
+      "price": 39.9,
+      "prePrice": null,
+      "pack": "1,2 kg",
+      "amount": "kr/pk",
+      "unitPrice": "33,25 pr. kg",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.16,
+        0.128,
+        0.836,
+        0.461
+      ]
+    },
+    {
+      "page": 11,
+      "name": "Kålrotstappe",
+      "price": 27.9,
+      "prePrice": null,
+      "pack": "500 g",
+      "amount": "kr/pk",
+      "unitPrice": "55,80 pr. kg",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.107,
+        0.492,
+        0.309,
+        0.63
+      ]
+    },
+    {
+      "page": 11,
+      "name": "Ertestuing",
+      "price": 29.9,
+      "prePrice": null,
+      "pack": "600 g",
+      "amount": "kr/pk",
+      "unitPrice": "49,83 pr. kg",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.41,
+        0.492,
+        0.613,
+        0.63
+      ]
+    },
+    {
+      "page": 11,
+      "name": "Kålrotstappe",
+      "price": 39.9,
+      "prePrice": null,
+      "pack": "1 kg",
+      "amount": "kr/pk",
+      "unitPrice": "39,90 pr. kg",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.665,
+        0.492,
+        0.868,
+        0.63
+      ]
+    },
+    {
+      "page": 11,
+      "name": "Mandelpotet",
+      "price": 29.9,
+      "prePrice": null,
+      "pack": "Pr. kg",
+      "amount": "kr/kg",
+      "unitPrice": "29,90 pr. kg",
+      "offerLabel": "",
+      "category": "produce",
+      "bounds": [
+        0.356,
+        0.648,
+        0.641,
+        0.832
+      ]
+    },
+    {
+      "page": 12,
+      "name": "Flergrenet Julestjerne",
+      "price": 49.9,
+      "prePrice": null,
+      "pack": "1 stk",
+      "amount": "kr/stk",
+      "unitPrice": "",
+      "offerLabel": "",
+      "category": "produce",
+      "bounds": [
+        0.172,
+        0.036,
+        0.936,
+        0.461
+      ]
+    },
+    {
+      "page": 12,
+      "name": "Tulipan",
+      "price": 199.0,
+      "prePrice": null,
+      "pack": "18 pk",
+      "amount": "kr/stk",
+      "unitPrice": "",
+      "offerLabel": "",
+      "category": "produce",
+      "bounds": [
+        0.095,
+        0.496,
+        0.934,
+        0.919
+      ]
+    },
+    {
+      "page": 13,
+      "name": "Kyllingfilet",
+      "price": 109.9,
+      "prePrice": 138.0,
+      "pack": "750 g",
+      "amount": "kr/pk",
+      "unitPrice": "146,53 kr/kg",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.077,
+        0.138,
+        0.508,
+        0.36
+      ]
+    },
+    {
+      "page": 13,
+      "name": "Kylling lårfilet",
+      "price": 109.9,
+      "prePrice": null,
+      "pack": "600 g",
+      "amount": "kr/pk",
+      "unitPrice": "183,17 kr/kg",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.529,
+        0.178,
+        0.975,
+        0.375
+      ]
+    },
+    {
+      "page": 13,
+      "name": "Utvalgte kjøttprodukter",
+      "price": 59.9,
+      "prePrice": null,
+      "pack": "550-600 g",
+      "amount": "kr/stk",
+      "unitPrice": "99,83-108,91 kr/kg",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.057,
+        0.334,
+        0.508,
+        0.638
+      ]
+    },
+    {
+      "page": 13,
+      "name": "Utvalgte kyllingprodukter",
+      "price": 59.9,
+      "prePrice": 78.9,
+      "pack": "700-800 g",
+      "amount": "kr/stk",
+      "unitPrice": "74,88-85,57 kr/kg",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.52,
+        0.41,
+        0.966,
+        0.631
+      ]
+    },
+    {
+      "page": 13,
+      "name": "Hjertefiskekaker",
+      "price": 59.9,
+      "prePrice": null,
+      "pack": "700 g",
+      "amount": "kr/pk",
+      "unitPrice": "85,57 kr/kg",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.12,
+        0.643,
+        0.508,
+        0.927
+      ]
+    },
+    {
+      "page": 13,
+      "name": "Laksefilet fersk",
+      "price": 149.9,
+      "prePrice": null,
+      "pack": "650 g",
+      "amount": "kr/pk",
+      "unitPrice": "230,62 kr/kg",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.626,
+        0.638,
+        0.969,
+        0.92
+      ]
+    },
+    {
+      "page": 15,
+      "name": "Tapas/Ferdigretter",
+      "price": null,
+      "prePrice": null,
+      "pack": "80-150 g",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "3 for 2",
+      "category": "dinner",
+      "bounds": [
+        0.252,
+        0.188,
+        0.959,
+        0.574
+      ]
+    },
+    {
+      "page": 15,
+      "name": "Spekepølser",
+      "price": 49.9,
+      "prePrice": 64.9,
+      "pack": "220 g",
+      "amount": "kr/pk",
+      "unitPrice": "226,82 kr/kg",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.076,
+        0.603,
+        0.335,
+        0.922
+      ]
+    },
+    {
+      "page": 15,
+      "name": "Serrano Gran Reserva",
+      "price": 59.9,
+      "prePrice": null,
+      "pack": "80 g",
+      "amount": "kr/pk",
+      "unitPrice": "748,75 kr/kg",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.342,
+        0.64,
+        0.654,
+        0.922
+      ]
+    },
+    {
+      "page": 15,
+      "name": "Strynskinke",
+      "price": 99.0,
+      "prePrice": null,
+      "pack": "150 g",
+      "amount": "kr/pk",
+      "unitPrice": "366,00-660,00 kr/kg",
+      "offerLabel": "2 for",
+      "category": "dinner",
+      "bounds": [
+        0.663,
+        0.569,
+        0.946,
+        0.919
+      ]
+    },
+    {
+      "page": 10,
+      "name": "Pa Fersk Frukt",
+      "price": null,
+      "prePrice": null,
+      "pack": "Se avis",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "-10%",
+      "category": "produce",
+      "bounds": [
+        0.04,
+        0.744,
+        0.96,
+        0.95
+      ]
+    },
+    {
+      "page": 11,
+      "name": "Pa Fersk Frukt",
+      "price": null,
+      "prePrice": null,
+      "pack": "Se avis",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "-10%",
+      "category": "produce",
+      "bounds": [
+        0.04,
+        0.8322,
+        0.96,
+        0.95
+      ]
+    }
+  ]
+}

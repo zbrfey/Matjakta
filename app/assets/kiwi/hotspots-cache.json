@@ -1,0 +1,1044 @@
+{
+  "flyer_id": "kiwi-c521dcbe52c264c0",
+  "mode": "gemini",
+  "version": 1,
+  "offers": [
+    {
+      "page": 1,
+      "name": "Trumf-bonus på ALL fersk frukt og grønt med KIWI PLUSS",
+      "price": null,
+      "prePrice": null,
+      "pack": "Se avis",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "15%",
+      "category": "produce",
+      "bounds": [
+        0.498,
+        0.038,
+        0.987,
+        0.197
+      ]
+    },
+    {
+      "page": 1,
+      "name": "Hel kalkun",
+      "price": 79.0,
+      "prePrice": null,
+      "pack": "3,9-6,9 kg",
+      "amount": "kr/kg",
+      "unitPrice": "",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.018,
+        0.307,
+        0.527,
+        0.593
+      ]
+    },
+    {
+      "page": 1,
+      "name": "Kalkunbryst",
+      "price": 179.0,
+      "prePrice": null,
+      "pack": "Ca. 1,6 kg",
+      "amount": "kr/kg",
+      "unitPrice": "",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.017,
+        0.598,
+        0.516,
+        0.928
+      ]
+    },
+    {
+      "page": 1,
+      "name": "Pinnekjøtt",
+      "price": 249.0,
+      "prePrice": 359.0,
+      "pack": "Ca. 1,5 kg",
+      "amount": "kr/kg",
+      "unitPrice": "",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.558,
+        0.585,
+        0.953,
+        0.927
+      ]
+    },
+    {
+      "page": 2,
+      "name": "Rib Eye",
+      "price": 399.0,
+      "prePrice": null,
+      "pack": "Pr. kg",
+      "amount": "kr/kg",
+      "unitPrice": "",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.025,
+        0.266,
+        0.314,
+        0.602
+      ]
+    },
+    {
+      "page": 2,
+      "name": "Sirloin Steak",
+      "price": 359.0,
+      "prePrice": null,
+      "pack": "Pr. kg",
+      "amount": "kr/kg",
+      "unitPrice": "",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.357,
+        0.267,
+        0.644,
+        0.602
+      ]
+    },
+    {
+      "page": 2,
+      "name": "Striploin",
+      "price": 399.0,
+      "prePrice": null,
+      "pack": "Pr. kg",
+      "amount": "kr/kg",
+      "unitPrice": "",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.686,
+        0.266,
+        0.974,
+        0.602
+      ]
+    },
+    {
+      "page": 2,
+      "name": "Picanha",
+      "price": 299.0,
+      "prePrice": null,
+      "pack": "Pr. kg",
+      "amount": "kr/kg",
+      "unitPrice": "",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.025,
+        0.62,
+        0.314,
+        0.953
+      ]
+    },
+    {
+      "page": 2,
+      "name": "Flank Steak",
+      "price": 299.0,
+      "prePrice": null,
+      "pack": "Pr. kg",
+      "amount": "kr/kg",
+      "unitPrice": "",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.332,
+        0.62,
+        0.643,
+        0.953
+      ]
+    },
+    {
+      "page": 2,
+      "name": "Skirt Steak",
+      "price": 299.0,
+      "prePrice": null,
+      "pack": "Pr. kg",
+      "amount": "kr/kg",
+      "unitPrice": "",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.67,
+        0.62,
+        0.995,
+        0.953
+      ]
+    },
+    {
+      "page": 4,
+      "name": "Pinnekjøtt Røkt",
+      "price": 279.0,
+      "prePrice": 369.0,
+      "pack": "Pr. kg",
+      "amount": "kr/kg",
+      "unitPrice": "",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.027,
+        0.311,
+        0.294,
+        0.642
+      ]
+    },
+    {
+      "page": 4,
+      "name": "Pinnekjøtt Urøkt",
+      "price": 349.0,
+      "prePrice": null,
+      "pack": "Pr. kg",
+      "amount": "kr/kg",
+      "unitPrice": "",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.325,
+        0.311,
+        0.658,
+        0.642
+      ]
+    },
+    {
+      "page": 4,
+      "name": "Stranda Pinnekjøtt",
+      "price": 399.0,
+      "prePrice": null,
+      "pack": "Pr. kg",
+      "amount": "kr/kg",
+      "unitPrice": "",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.671,
+        0.311,
+        0.965,
+        0.642
+      ]
+    },
+    {
+      "page": 4,
+      "name": "Pinnekjøtt",
+      "price": null,
+      "prePrice": null,
+      "pack": "Pr. kg",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "Se tilbud",
+      "category": "dinner",
+      "bounds": [
+        0.027,
+        0.642,
+        0.323,
+        0.955
+      ]
+    },
+    {
+      "page": 4,
+      "name": "Pinnekjøtt/-steik",
+      "price": null,
+      "prePrice": null,
+      "pack": "Pr. kg",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "Se tilbud",
+      "category": "dinner",
+      "bounds": [
+        0.327,
+        0.642,
+        0.658,
+        0.955
+      ]
+    },
+    {
+      "page": 4,
+      "name": "Pinnekjøtt/-bog",
+      "price": null,
+      "prePrice": null,
+      "pack": "Pr. kg",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "Se tilbud",
+      "category": "dinner",
+      "bounds": [
+        0.671,
+        0.642,
+        0.972,
+        0.955
+      ]
+    },
+    {
+      "page": 5,
+      "name": "Lutefisk",
+      "price": 229.0,
+      "prePrice": null,
+      "pack": "Ca. 1,25 kg, midtstykke, Lerøy",
+      "amount": "kr/kg",
+      "unitPrice": "",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.023,
+        0.172,
+        0.335,
+        0.584
+      ]
+    },
+    {
+      "page": 5,
+      "name": "Lutefisk Helside",
+      "price": 159.0,
+      "prePrice": null,
+      "pack": "Ca. 1,2 kg, Fiskemannen",
+      "amount": "kr/kg",
+      "unitPrice": "",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.335,
+        0.2,
+        0.65,
+        0.594
+      ]
+    },
+    {
+      "page": 5,
+      "name": "Lutefisk i Stykker",
+      "price": 99.0,
+      "prePrice": null,
+      "pack": "Ca. 800 g, First Price",
+      "amount": "kr/kg",
+      "unitPrice": "",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.652,
+        0.257,
+        0.966,
+        0.592
+      ]
+    },
+    {
+      "page": 5,
+      "name": "Bacon Ternet",
+      "price": 49.9,
+      "prePrice": null,
+      "pack": "2 x 125 g, bog, Folkets",
+      "amount": "kr/pk",
+      "unitPrice": "199,60 kr/kg",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.048,
+        0.611,
+        0.532,
+        0.935
+      ]
+    },
+    {
+      "page": 5,
+      "name": "Lutefiskbacon",
+      "price": 25.9,
+      "prePrice": null,
+      "pack": "250 g, biter, First Price",
+      "amount": "kr/pk",
+      "unitPrice": "103,60 kr/kg",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.563,
+        0.587,
+        0.946,
+        0.935
+      ]
+    },
+    {
+      "page": 6,
+      "name": "Mandelpoteter",
+      "price": 19.7,
+      "prePrice": 59.9,
+      "pack": "2 kg",
+      "amount": "kr/pk",
+      "unitPrice": "pr. kg 9,85",
+      "offerLabel": "",
+      "category": "produce",
+      "bounds": [
+        0.035,
+        0.247,
+        0.432,
+        0.58
+      ]
+    },
+    {
+      "page": 6,
+      "name": "Poteter",
+      "price": 19.9,
+      "prePrice": 29.9,
+      "pack": "900 g",
+      "amount": "kr/pk",
+      "unitPrice": "pr. kg 22,11",
+      "offerLabel": "",
+      "category": "produce",
+      "bounds": [
+        0.516,
+        0.285,
+        0.976,
+        0.579
+      ]
+    },
+    {
+      "page": 6,
+      "name": "Rødbeter",
+      "price": 27.9,
+      "prePrice": 29.9,
+      "pack": "500 g",
+      "amount": "kr/pk",
+      "unitPrice": "pr. kg 55,80",
+      "offerLabel": "",
+      "category": "produce",
+      "bounds": [
+        0.037,
+        0.616,
+        0.311,
+        0.928
+      ]
+    },
+    {
+      "page": 6,
+      "name": "Betemiks",
+      "price": 27.9,
+      "prePrice": 39.9,
+      "pack": "550 g",
+      "amount": "kr/pk",
+      "unitPrice": "pr. kg 50,73",
+      "offerLabel": "",
+      "category": "produce",
+      "bounds": [
+        0.346,
+        0.623,
+        0.649,
+        0.924
+      ]
+    },
+    {
+      "page": 6,
+      "name": "Rotmiks",
+      "price": 27.9,
+      "prePrice": 29.9,
+      "pack": "1 kg",
+      "amount": "kr/pk",
+      "unitPrice": "",
+      "offerLabel": "",
+      "category": "produce",
+      "bounds": [
+        0.659,
+        0.663,
+        0.987,
+        0.924
+      ]
+    },
+    {
+      "page": 7,
+      "name": "Rød/grønn spisskål",
+      "price": 16.9,
+      "prePrice": 19.9,
+      "pack": "Pr. stk",
+      "amount": "kr/stk",
+      "unitPrice": "",
+      "offerLabel": "",
+      "category": "produce",
+      "bounds": [
+        0.03,
+        0.247,
+        0.495,
+        0.584
+      ]
+    },
+    {
+      "page": 7,
+      "name": "Kålrot",
+      "price": 8.9,
+      "prePrice": 19.9,
+      "pack": "Pr. kg",
+      "amount": "kr/kg",
+      "unitPrice": "",
+      "offerLabel": "",
+      "category": "produce",
+      "bounds": [
+        0.501,
+        0.261,
+        0.976,
+        0.584
+      ]
+    },
+    {
+      "page": 7,
+      "name": "Kinakål",
+      "price": 19.9,
+      "prePrice": 34.9,
+      "pack": "Pr. stk",
+      "amount": "kr/stk",
+      "unitPrice": "",
+      "offerLabel": "",
+      "category": "produce",
+      "bounds": [
+        0.027,
+        0.586,
+        0.294,
+        0.928
+      ]
+    },
+    {
+      "page": 7,
+      "name": "Purre",
+      "price": 27.9,
+      "prePrice": 29.9,
+      "pack": "Pr. kg",
+      "amount": "kr/kg",
+      "unitPrice": "",
+      "offerLabel": "",
+      "category": "produce",
+      "bounds": [
+        0.304,
+        0.586,
+        0.697,
+        0.928
+      ]
+    },
+    {
+      "page": 7,
+      "name": "Gulrot",
+      "price": 19.9,
+      "prePrice": 34.9,
+      "pack": "750 g",
+      "amount": "kr/pk",
+      "unitPrice": "26,53 kr/kg",
+      "offerLabel": "",
+      "category": "produce",
+      "bounds": [
+        0.7,
+        0.586,
+        0.976,
+        0.928
+      ]
+    },
+    {
+      "page": 8,
+      "name": "Rødkål",
+      "price": 9.9,
+      "prePrice": 24.9,
+      "pack": "Pr. kg",
+      "amount": "kr/kg",
+      "unitPrice": "",
+      "offerLabel": "",
+      "category": "produce",
+      "bounds": [
+        0.045,
+        0.262,
+        0.461,
+        0.577
+      ]
+    },
+    {
+      "page": 8,
+      "name": "Hodekål",
+      "price": 9.9,
+      "prePrice": 16.9,
+      "pack": "Pr. kg",
+      "amount": "kr/kg",
+      "unitPrice": "",
+      "offerLabel": "",
+      "category": "produce",
+      "bounds": [
+        0.501,
+        0.262,
+        0.966,
+        0.578
+      ]
+    },
+    {
+      "page": 8,
+      "name": "Rosenkål",
+      "price": 19.9,
+      "prePrice": 46.9,
+      "pack": "400 g",
+      "amount": "kr/pk",
+      "unitPrice": "49,75 kr/kg",
+      "offerLabel": "",
+      "category": "produce",
+      "bounds": [
+        0.116,
+        0.602,
+        0.417,
+        0.921
+      ]
+    },
+    {
+      "page": 8,
+      "name": "Rødløk",
+      "price": 16.9,
+      "prePrice": 19.9,
+      "pack": "2 stk.",
+      "amount": "kr/stk",
+      "unitPrice": "8,45 kr/stk",
+      "offerLabel": "",
+      "category": "produce",
+      "bounds": [
+        0.513,
+        0.591,
+        0.874,
+        0.921
+      ]
+    },
+    {
+      "page": 9,
+      "name": "Trumf-bonus på ALL fersk frukt og grønt med KIWI PLUSS",
+      "price": null,
+      "prePrice": null,
+      "pack": "Se avis",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "15%",
+      "category": "produce",
+      "bounds": [
+        0.353,
+        0.038,
+        0.911,
+        0.14
+      ]
+    },
+    {
+      "page": 9,
+      "name": "Klementiner",
+      "price": 19.9,
+      "prePrice": null,
+      "pack": "Pr. kg",
+      "amount": "kr/kg",
+      "unitPrice": "",
+      "offerLabel": "",
+      "category": "produce",
+      "bounds": [
+        0.0,
+        0.216,
+        0.585,
+        0.584
+      ]
+    },
+    {
+      "page": 9,
+      "name": "Klementiner",
+      "price": 14.9,
+      "prePrice": null,
+      "pack": "1 kg",
+      "amount": "kr/pk",
+      "unitPrice": "",
+      "offerLabel": "",
+      "category": "produce",
+      "bounds": [
+        0.534,
+        0.237,
+        0.987,
+        0.584
+      ]
+    },
+    {
+      "page": 9,
+      "name": "Sprø salat/blanding",
+      "price": 19.9,
+      "prePrice": null,
+      "pack": "80 g",
+      "amount": "kr/pk",
+      "unitPrice": "248,75 kr/kg",
+      "offerLabel": "",
+      "category": "produce",
+      "bounds": [
+        0.027,
+        0.572,
+        0.482,
+        0.931
+      ]
+    },
+    {
+      "page": 9,
+      "name": "Urter",
+      "price": 19.9,
+      "prePrice": null,
+      "pack": "Pr. stk.",
+      "amount": "kr/stk",
+      "unitPrice": "",
+      "offerLabel": "",
+      "category": "produce",
+      "bounds": [
+        0.534,
+        0.573,
+        0.976,
+        0.928
+      ]
+    },
+    {
+      "page": 10,
+      "name": "Trumf-bonus på ALL fersk frukt og grønt",
+      "price": null,
+      "prePrice": null,
+      "pack": "Se avis",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "15%",
+      "category": "produce",
+      "bounds": [
+        0.355,
+        0.038,
+        0.915,
+        0.172
+      ]
+    },
+    {
+      "page": 10,
+      "name": "Mandelpoteter",
+      "price": 29.9,
+      "prePrice": null,
+      "pack": "1 kg",
+      "amount": "kr/pk",
+      "unitPrice": "",
+      "offerLabel": "",
+      "category": "produce",
+      "bounds": [
+        0.03,
+        0.279,
+        0.321,
+        0.584
+      ]
+    },
+    {
+      "page": 10,
+      "name": "Fløtepoteter med hvitløk",
+      "price": 39.9,
+      "prePrice": null,
+      "pack": "1,2 kg",
+      "amount": "kr/pk",
+      "unitPrice": "33,25 kr/kg",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.335,
+        0.278,
+        0.629,
+        0.584
+      ]
+    },
+    {
+      "page": 10,
+      "name": "Fløtepoteter med hvitløk",
+      "price": 27.9,
+      "prePrice": null,
+      "pack": "500 g",
+      "amount": "kr/pk",
+      "unitPrice": "55,80 kr/kg",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.655,
+        0.314,
+        0.943,
+        0.583
+      ]
+    },
+    {
+      "page": 10,
+      "name": "Ertestuing",
+      "price": 19.9,
+      "prePrice": null,
+      "pack": "400 g",
+      "amount": "kr/pk",
+      "unitPrice": "49,75 kr/kg",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.03,
+        0.637,
+        0.325,
+        0.932
+      ]
+    },
+    {
+      "page": 10,
+      "name": "Kålrotstappe",
+      "price": 39.9,
+      "prePrice": null,
+      "pack": "1 kg",
+      "amount": "kr/pk",
+      "unitPrice": "",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.342,
+        0.619,
+        0.631,
+        0.932
+      ]
+    },
+    {
+      "page": 10,
+      "name": "Kålrotstappe",
+      "price": 21.9,
+      "prePrice": null,
+      "pack": "400 g",
+      "amount": "kr/pk",
+      "unitPrice": "54,75 kr/kg",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.656,
+        0.673,
+        0.946,
+        0.932
+      ]
+    },
+    {
+      "page": 12,
+      "name": "Evergood Kaffe",
+      "price": 77.9,
+      "prePrice": 129.0,
+      "pack": "500 g",
+      "amount": "kr/pk",
+      "unitPrice": "155,80 kr/kg",
+      "offerLabel": "",
+      "category": "basics",
+      "bounds": [
+        0.138,
+        0.216,
+        0.86,
+        0.59
+      ]
+    },
+    {
+      "page": 12,
+      "name": "Evergood Kaffe",
+      "price": 39.9,
+      "prePrice": 69.9,
+      "pack": "250 g",
+      "amount": "kr/pk",
+      "unitPrice": "159,60 kr/kg",
+      "offerLabel": "",
+      "category": "basics",
+      "bounds": [
+        0.173,
+        0.562,
+        0.833,
+        0.928
+      ]
+    },
+    {
+      "page": 13,
+      "name": "Pizza Grandiosa",
+      "price": 29.9,
+      "prePrice": null,
+      "pack": "575 g",
+      "amount": "kr/pk",
+      "unitPrice": "pr. kg 52,00",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.026,
+        0.287,
+        0.477,
+        0.617
+      ]
+    },
+    {
+      "page": 13,
+      "name": "Coca-Cola Zero",
+      "price": 89.0,
+      "prePrice": null,
+      "pack": "6 x 1,5 liter",
+      "amount": "kr/pk",
+      "unitPrice": "pr. l 9,89",
+      "offerLabel": "",
+      "category": "basics",
+      "bounds": [
+        0.508,
+        0.287,
+        0.959,
+        0.617
+      ]
+    },
+    {
+      "page": 13,
+      "name": "Stratos sjokolade",
+      "price": 29.9,
+      "prePrice": 46.9,
+      "pack": "150 - 185 g",
+      "amount": "kr/pk",
+      "unitPrice": "pr. kg 161,62-199,33",
+      "offerLabel": "",
+      "category": "basics",
+      "bounds": [
+        0.026,
+        0.661,
+        0.439,
+        0.927
+      ]
+    },
+    {
+      "page": 13,
+      "name": "Freia sjokolade",
+      "price": 29.9,
+      "prePrice": 49.9,
+      "pack": "150 - 200 g",
+      "amount": "kr/pk",
+      "unitPrice": "pr. kg 149,50-199,33",
+      "offerLabel": "",
+      "category": "basics",
+      "bounds": [
+        0.449,
+        0.663,
+        0.959,
+        0.927
+      ]
+    },
+    {
+      "page": 15,
+      "name": "Clausthaler",
+      "price": 7.9,
+      "prePrice": null,
+      "pack": "0,33 liter",
+      "amount": "kr/stk",
+      "unitPrice": "pr. l 23,94",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.031,
+        0.283,
+        0.321,
+        0.574
+      ]
+    },
+    {
+      "page": 15,
+      "name": "Santa Clausthaler",
+      "price": 7.9,
+      "prePrice": null,
+      "pack": "0,33 liter",
+      "amount": "kr/stk",
+      "unitPrice": "pr. l 23,94",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.335,
+        0.283,
+        0.626,
+        0.574
+      ]
+    },
+    {
+      "page": 15,
+      "name": "Munkholm",
+      "price": 7.9,
+      "prePrice": null,
+      "pack": "0,33 liter",
+      "amount": "kr/stk",
+      "unitPrice": "pr. l 23,94",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.651,
+        0.283,
+        0.942,
+        0.574
+      ]
+    },
+    {
+      "page": 15,
+      "name": "Clausthaler",
+      "price": 7.9,
+      "prePrice": null,
+      "pack": "0,33 liter",
+      "amount": "kr/stk",
+      "unitPrice": "pr. l 23,94",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.021,
+        0.587,
+        0.355,
+        0.951
+      ]
+    },
+    {
+      "page": 15,
+      "name": "Vørterøl",
+      "price": 7.9,
+      "prePrice": null,
+      "pack": "0,33 liter",
+      "amount": "kr/stk",
+      "unitPrice": "pr. l 23,94",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.36,
+        0.587,
+        0.642,
+        0.948
+      ]
+    },
+    {
+      "page": 15,
+      "name": "Munkholm Juleøl",
+      "price": 7.9,
+      "prePrice": null,
+      "pack": "0,33 liter",
+      "amount": "kr/stk",
+      "unitPrice": "pr. l 23,94",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.651,
+        0.587,
+        0.95,
+        0.948
+      ]
+    },
+    {
+      "page": 16,
+      "name": "Bind-Og",
+      "price": null,
+      "prePrice": null,
+      "pack": "Se avis",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "-50%",
+      "category": "other",
+      "bounds": [
+        0.04,
+        0.4643,
+        0.96,
+        0.94
+      ]
+    },
+    {
+      "page": 16,
+      "name": "Trumf-Bonus",
+      "price": null,
+      "prePrice": null,
+      "pack": "Se avis",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "-50%",
+      "category": "other",
+      "bounds": [
+        0.04,
+        0.06,
+        0.96,
+        0.4563
+      ]
+    }
+  ]
+}

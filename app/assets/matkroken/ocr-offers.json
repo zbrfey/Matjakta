@@ -1,44 +1,32 @@
 {
-  "catalogId": "QZXk9l0O",
+  "catalogId": "matkroken-marked-felles-felles-52-pdf",
   "offers": [
     {
       "id_suffix": "ocr-p01-1",
       "page": 1,
-      "name": "Original",
+      "name": "Kupp",
       "offerLabel": "-40%",
       "bounds": [
         0.04,
-        0.2289,
-        0.6078,
-        0.5911
+        0.2943,
+        0.96,
+        0.5292
       ]
     },
     {
       "id_suffix": "ocr-p01-2",
       "page": 1,
-      "name": "4x0st",
-      "offerLabel": "-40%",
-      "bounds": [
-        0.6158,
-        0.2965,
-        0.96,
-        0.712
-      ]
-    },
-    {
-      "id_suffix": "ocr-p01-3",
-      "page": 1,
-      "name": "Fjordlandferdigretter",
+      "name": "Kesjokolade",
       "offerLabel": "-40%",
       "bounds": [
         0.04,
-        0.7,
-        0.522,
+        0.5172,
+        0.565,
         0.94
       ]
     },
     {
-      "id_suffix": "ocr-p01-4",
+      "id_suffix": "ocr-p01-3",
       "page": 1,
       "name": "Matkroken",
       "offerLabel": "-40%",
@@ -46,25 +34,25 @@
         0.04,
         0.06,
         0.96,
-        0.2574
+        0.2863
       ]
     },
     {
       "id_suffix": "ocr-p02-1",
       "page": 2,
-      "name": "Strimlet",
+      "name": "Ytrefilet",
       "offerLabel": "-30%",
       "bounds": [
         0.04,
         0.06,
         0.96,
-        0.342
+        0.2948
       ]
     },
     {
       "id_suffix": "ocr-p03-1",
       "page": 3,
-      "name": "Middagsredderen",
+      "name": "Lei av julemat",
       "offerLabel": "-40%",
       "bounds": [
         0.04,
@@ -80,9 +68,9 @@
       "offerLabel": "-30%",
       "bounds": [
         0.04,
-        0.548,
+        0.06,
         0.96,
-        0.94
+        0.1995
       ]
     },
     {
@@ -90,6 +78,42 @@
       "page": 7,
       "name": "Medlemsrabatt",
       "offerLabel": "-50%",
+      "bounds": [
+        0.04,
+        0.05,
+        0.96,
+        0.95
+      ]
+    },
+    {
+      "id_suffix": "ocr-p10-1",
+      "page": 10,
+      "name": "Tilbudetgjelderfra30.novembertil03.januar",
+      "offerLabel": "-30%",
+      "bounds": [
+        0.04,
+        0.05,
+        0.96,
+        0.95
+      ]
+    },
+    {
+      "id_suffix": "ocr-p12-1",
+      "page": 12,
+      "name": "Knekkebrød",
+      "offerLabel": "-15%",
+      "bounds": [
+        0.04,
+        0.05,
+        0.96,
+        0.95
+      ]
+    },
+    {
+      "id_suffix": "ocr-p13-1",
+      "page": 13,
+      "name": "Kamfer",
+      "offerLabel": "-10%",
       "bounds": [
         0.04,
         0.05,

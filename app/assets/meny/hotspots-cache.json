@@ -1,0 +1,1027 @@
+{
+  "flyer_id": "meny-ea256afe-ded4-49",
+  "mode": "gemini",
+  "version": 1,
+  "offers": [
+    {
+      "page": 1,
+      "name": "Fersk Norsk Angusbiff",
+      "price": null,
+      "prePrice": null,
+      "pack": "Se avis",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "-30%",
+      "category": "dinner",
+      "bounds": [
+        0.608,
+        0.425,
+        0.963,
+        0.622
+      ]
+    },
+    {
+      "page": 1,
+      "name": "Taco-produkter, Stort utvalg",
+      "price": null,
+      "prePrice": null,
+      "pack": "Se avis",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "40% Trumf-bonus",
+      "category": "basics",
+      "bounds": [
+        0.029,
+        0.638,
+        0.34,
+        0.937
+      ]
+    },
+    {
+      "page": 1,
+      "name": "Jacobs Utvalgte Plukk & Miks",
+      "price": null,
+      "prePrice": null,
+      "pack": "Se avis",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "3 for 2",
+      "category": "other",
+      "bounds": [
+        0.342,
+        0.638,
+        0.663,
+        0.94
+      ]
+    },
+    {
+      "page": 1,
+      "name": "Ristorante Pizza",
+      "price": null,
+      "prePrice": null,
+      "pack": "320g-370g",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "-30%",
+      "category": "dinner",
+      "bounds": [
+        0.665,
+        0.638,
+        0.976,
+        0.94
+      ]
+    },
+    {
+      "page": 4,
+      "name": "Kålrotstappe",
+      "price": 39.9,
+      "prePrice": null,
+      "pack": "1 kg",
+      "amount": "kr/pk",
+      "unitPrice": "",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.03,
+        0.488,
+        0.407,
+        0.722
+      ]
+    },
+    {
+      "page": 4,
+      "name": "Bjertnæs & Hoel Poteter",
+      "price": 29.9,
+      "prePrice": null,
+      "pack": "500-1500g",
+      "amount": "kr/pk",
+      "unitPrice": "19,93-59,80 kr/kg",
+      "offerLabel": "",
+      "category": "produce",
+      "bounds": [
+        0.439,
+        0.489,
+        0.92,
+        0.722
+      ]
+    },
+    {
+      "page": 4,
+      "name": "Musserende drikke",
+      "price": 69.9,
+      "prePrice": 79.9,
+      "pack": "Fl",
+      "amount": "kr/pk",
+      "unitPrice": "93,20 kr/L",
+      "offerLabel": "",
+      "category": "other",
+      "bounds": [
+        0.03,
+        0.738,
+        0.921,
+        0.971
+      ]
+    },
+    {
+      "page": 5,
+      "name": "Canadisk fersk hummer",
+      "price": 299.0,
+      "prePrice": 349.0,
+      "pack": "1 stk",
+      "amount": "kr/stk",
+      "unitPrice": "",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.65,
+        0.25,
+        0.962,
+        0.449
+      ]
+    },
+    {
+      "page": 5,
+      "name": "Lutefisk av skrei",
+      "price": 269.0,
+      "prePrice": 349.0,
+      "pack": "Pr. kg",
+      "amount": "kr/kg",
+      "unitPrice": "",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.023,
+        0.556,
+        0.469,
+        0.725
+      ]
+    },
+    {
+      "page": 5,
+      "name": "Fiskeloins",
+      "price": null,
+      "prePrice": null,
+      "pack": "180-650 g",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "-20%",
+      "category": "dinner",
+      "bounds": [
+        0.528,
+        0.556,
+        0.962,
+        0.722
+      ]
+    },
+    {
+      "page": 5,
+      "name": "Garnviks laks",
+      "price": 129.0,
+      "prePrice": 165.0,
+      "pack": "200 g",
+      "amount": "kr/pk",
+      "unitPrice": "645,00 kr/kg",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.038,
+        0.794,
+        0.469,
+        0.971
+      ]
+    },
+    {
+      "page": 5,
+      "name": "Kremet fiskesuppe",
+      "price": 84.0,
+      "prePrice": null,
+      "pack": "ca 4 dl",
+      "amount": "kr/stk",
+      "unitPrice": "210,00 kr/L",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.523,
+        0.794,
+        0.964,
+        0.972
+      ]
+    },
+    {
+      "page": 7,
+      "name": "Jacobs Utvalgte",
+      "price": null,
+      "prePrice": null,
+      "pack": "Se avis",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "3 for 2",
+      "category": "dinner",
+      "bounds": [
+        0.107,
+        0.237,
+        0.962,
+        0.943
+      ]
+    },
+    {
+      "page": 8,
+      "name": "Nystekt Grovt Solsikkebrød",
+      "price": 35.0,
+      "prePrice": 49.9,
+      "pack": "700 g",
+      "amount": "kr/stk",
+      "unitPrice": "50,00 kr/kg",
+      "offerLabel": "",
+      "category": "basics",
+      "bounds": [
+        0.0,
+        0.184,
+        1.0,
+        0.421
+      ]
+    },
+    {
+      "page": 8,
+      "name": "Vacherin Mont d'Or",
+      "price": 199.0,
+      "prePrice": 279.0,
+      "pack": "400 g",
+      "amount": "kr/stk",
+      "unitPrice": "497,50 kr/kg",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.012,
+        0.435,
+        0.335,
+        0.696
+      ]
+    },
+    {
+      "page": 8,
+      "name": "Nyskåret Roastbiff",
+      "price": 51.9,
+      "prePrice": null,
+      "pack": "Pr. hg",
+      "amount": "kr/hg",
+      "unitPrice": "519,00 kr/kg",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.342,
+        0.435,
+        0.649,
+        0.696
+      ]
+    },
+    {
+      "page": 8,
+      "name": "Nypresset Appelsinjuice",
+      "price": 89.0,
+      "prePrice": null,
+      "pack": "1 l",
+      "amount": "kr/stk",
+      "unitPrice": "",
+      "offerLabel": "",
+      "category": "basics",
+      "bounds": [
+        0.655,
+        0.435,
+        0.967,
+        0.698
+      ]
+    },
+    {
+      "page": 8,
+      "name": "Egg Frittgående",
+      "price": 49.9,
+      "prePrice": null,
+      "pack": "15 stk",
+      "amount": "kr/pk",
+      "unitPrice": "3,33 kr/stk",
+      "offerLabel": "",
+      "category": "basics",
+      "bounds": [
+        0.023,
+        0.715,
+        0.335,
+        0.974
+      ]
+    },
+    {
+      "page": 8,
+      "name": "Tynnskåret Spekeskinke",
+      "price": 34.9,
+      "prePrice": null,
+      "pack": "40-80 g",
+      "amount": "kr/pk",
+      "unitPrice": "436,25-872,50 kr/kg",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.342,
+        0.715,
+        0.65,
+        0.973
+      ]
+    },
+    {
+      "page": 8,
+      "name": "Cevita Juice",
+      "price": null,
+      "prePrice": null,
+      "pack": "1 l",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "3 for 2",
+      "category": "produce",
+      "bounds": [
+        0.655,
+        0.715,
+        0.967,
+        0.974
+      ]
+    },
+    {
+      "page": 9,
+      "name": "Conference pærer/epler",
+      "price": 29.9,
+      "prePrice": null,
+      "pack": "Pr. kg",
+      "amount": "kr/kg",
+      "unitPrice": "",
+      "offerLabel": "",
+      "category": "produce",
+      "bounds": [
+        0.044,
+        0.146,
+        0.966,
+        0.46
+      ]
+    },
+    {
+      "page": 9,
+      "name": "Eplemost",
+      "price": 129.0,
+      "prePrice": null,
+      "pack": "3 l",
+      "amount": "kr/stk",
+      "unitPrice": "43,00 kr/l",
+      "offerLabel": "",
+      "category": "produce",
+      "bounds": [
+        0.033,
+        0.525,
+        0.468,
+        0.715
+      ]
+    },
+    {
+      "page": 9,
+      "name": "Cevita Blåbær",
+      "price": 59.9,
+      "prePrice": null,
+      "pack": "400 g",
+      "amount": "kr/pk",
+      "unitPrice": "149,75 kr/kg",
+      "offerLabel": "",
+      "category": "produce",
+      "bounds": [
+        0.524,
+        0.525,
+        0.962,
+        0.715
+      ]
+    },
+    {
+      "page": 9,
+      "name": "Cevita klementiner",
+      "price": 19.9,
+      "prePrice": null,
+      "pack": "Pr. kg",
+      "amount": "kr/kg",
+      "unitPrice": "",
+      "offerLabel": "",
+      "category": "produce",
+      "bounds": [
+        0.019,
+        0.763,
+        0.468,
+        0.94
+      ]
+    },
+    {
+      "page": 9,
+      "name": "Nøtter",
+      "price": 29.9,
+      "prePrice": 44.9,
+      "pack": "160 g",
+      "amount": "kr/stk",
+      "unitPrice": "186,88 kr/kg",
+      "offerLabel": "",
+      "category": "produce",
+      "bounds": [
+        0.524,
+        0.763,
+        0.962,
+        0.946
+      ]
+    },
+    {
+      "page": 10,
+      "name": "Premium fløteis",
+      "price": 69.9,
+      "prePrice": 99.0,
+      "pack": "0,8-0,85 l",
+      "amount": "kr/stk",
+      "unitPrice": "82,24-87,38/l",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.016,
+        0.18,
+        0.464,
+        0.429
+      ]
+    },
+    {
+      "page": 10,
+      "name": "Håndbundet gavebukett nyttår",
+      "price": 299.0,
+      "prePrice": null,
+      "pack": "1 stk",
+      "amount": "kr/stk",
+      "unitPrice": "",
+      "offerLabel": "",
+      "category": "produce",
+      "bounds": [
+        0.521,
+        0.182,
+        0.963,
+        0.429
+      ]
+    },
+    {
+      "page": 10,
+      "name": "Nystekt skolebolle",
+      "price": 25.9,
+      "prePrice": null,
+      "pack": "1 stk",
+      "amount": "kr/stk",
+      "unitPrice": "",
+      "offerLabel": "",
+      "category": "basics",
+      "bounds": [
+        0.031,
+        0.57,
+        0.467,
+        0.706
+      ]
+    },
+    {
+      "page": 10,
+      "name": "Frosne fristelser",
+      "price": 99.0,
+      "prePrice": 149.0,
+      "pack": "160 g",
+      "amount": "kr/pk",
+      "unitPrice": "618,75/kg",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.527,
+        0.57,
+        0.962,
+        0.706
+      ]
+    },
+    {
+      "page": 10,
+      "name": "Sjokoladeplater",
+      "price": 34.9,
+      "prePrice": 49.9,
+      "pack": "150-200 g",
+      "amount": "kr/stk",
+      "unitPrice": "174,50-232,67/kg",
+      "offerLabel": "",
+      "category": "basics",
+      "bounds": [
+        0.031,
+        0.736,
+        0.464,
+        0.941
+      ]
+    },
+    {
+      "page": 10,
+      "name": "Sjokoladeplater",
+      "price": 34.9,
+      "prePrice": 49.9,
+      "pack": "150-185 g",
+      "amount": "kr/stk",
+      "unitPrice": "188,65-232,67/kg",
+      "offerLabel": "",
+      "category": "basics",
+      "bounds": [
+        0.527,
+        0.736,
+        0.962,
+        0.941
+      ]
+    },
+    {
+      "page": 11,
+      "name": "Kyllingbryst/kjøttkaker",
+      "price": 79.9,
+      "prePrice": 99.0,
+      "pack": "490-605g",
+      "amount": "kr/pk",
+      "unitPrice": "132,07-163,06/kg",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.04,
+        0.17,
+        0.337,
+        0.423
+      ]
+    },
+    {
+      "page": 11,
+      "name": "Kjøttboller",
+      "price": 79.9,
+      "prePrice": 98.0,
+      "pack": "400g",
+      "amount": "kr/pk",
+      "unitPrice": "199,75/kg",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.352,
+        0.172,
+        0.649,
+        0.423
+      ]
+    },
+    {
+      "page": 11,
+      "name": "Wienerpølser",
+      "price": 69.9,
+      "prePrice": 98.0,
+      "pack": "520g",
+      "amount": "kr/pk",
+      "unitPrice": "134,42/kg",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.663,
+        0.17,
+        0.962,
+        0.423
+      ]
+    },
+    {
+      "page": 11,
+      "name": "French fries/Totenflak/Potetsticks",
+      "price": 29.9,
+      "prePrice": 45.9,
+      "pack": "90-215g",
+      "amount": "kr/pk",
+      "unitPrice": "139,07-332,22/kg",
+      "offerLabel": "",
+      "category": "other",
+      "bounds": [
+        0.04,
+        0.441,
+        0.336,
+        0.674
+      ]
+    },
+    {
+      "page": 11,
+      "name": "Kremfløte",
+      "price": 49.9,
+      "prePrice": 66.9,
+      "pack": "0,75l",
+      "amount": "kr/stk",
+      "unitPrice": "66,53/l",
+      "offerLabel": "",
+      "category": "basics",
+      "bounds": [
+        0.381,
+        0.449,
+        0.648,
+        0.673
+      ]
+    },
+    {
+      "page": 11,
+      "name": "Gräddost",
+      "price": 119.0,
+      "prePrice": 159.0,
+      "pack": "ca 830g",
+      "amount": "kr/kg",
+      "unitPrice": "",
+      "offerLabel": "",
+      "category": "basics",
+      "bounds": [
+        0.664,
+        0.45,
+        0.963,
+        0.675
+      ]
+    },
+    {
+      "page": 11,
+      "name": "Fripa",
+      "price": 19.9,
+      "prePrice": 24.9,
+      "pack": "0,33l",
+      "amount": "kr/stk",
+      "unitPrice": "60,30/l",
+      "offerLabel": "",
+      "category": "other",
+      "bounds": [
+        0.038,
+        0.719,
+        0.334,
+        0.976
+      ]
+    },
+    {
+      "page": 11,
+      "name": "Coca-Cola Zero",
+      "price": 119.0,
+      "prePrice": 129.0,
+      "pack": "8x1,5l",
+      "amount": "kr/pk",
+      "unitPrice": "9,92/l",
+      "offerLabel": "",
+      "category": "other",
+      "bounds": [
+        0.352,
+        0.719,
+        0.962,
+        0.977
+      ]
+    },
+    {
+      "page": 12,
+      "name": "Brie de Paris",
+      "price": 99.0,
+      "prePrice": null,
+      "pack": "500 g",
+      "amount": "kr/stk",
+      "unitPrice": "198,00 kr/kg",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.041,
+        0.178,
+        0.335,
+        0.374
+      ]
+    },
+    {
+      "page": 12,
+      "name": "Wienerpølser",
+      "price": 69.9,
+      "prePrice": null,
+      "pack": "770 g",
+      "amount": "kr/pk",
+      "unitPrice": "90,78/kg",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.349,
+        0.178,
+        0.649,
+        0.374
+      ]
+    },
+    {
+      "page": 12,
+      "name": "Oatly",
+      "price": null,
+      "prePrice": null,
+      "pack": "Se avis",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "3 for 2",
+      "category": "basics",
+      "bounds": [
+        0.666,
+        0.178,
+        0.962,
+        0.374
+      ]
+    },
+    {
+      "page": 12,
+      "name": "Tynnskåret spekeskinke",
+      "price": 34.9,
+      "prePrice": null,
+      "pack": "40-80 g",
+      "amount": "kr/pk",
+      "unitPrice": "436,25-872,50/kg",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.041,
+        0.447,
+        0.335,
+        0.655
+      ]
+    },
+    {
+      "page": 12,
+      "name": "YT produkter",
+      "price": null,
+      "prePrice": null,
+      "pack": "Se avis",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "3 for 2",
+      "category": "basics",
+      "bounds": [
+        0.349,
+        0.448,
+        0.649,
+        0.655
+      ]
+    },
+    {
+      "page": 12,
+      "name": "Toalettpapir",
+      "price": 79.9,
+      "prePrice": null,
+      "pack": "18 ruller",
+      "amount": "kr/pk",
+      "unitPrice": "20,74/100m",
+      "offerLabel": "",
+      "category": "other",
+      "bounds": [
+        0.666,
+        0.448,
+        0.962,
+        0.655
+      ]
+    },
+    {
+      "page": 12,
+      "name": "Farris/Bris/Frus",
+      "price": null,
+      "prePrice": null,
+      "pack": "1,5 l",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "3 for 2",
+      "category": "basics",
+      "bounds": [
+        0.041,
+        0.733,
+        0.335,
+        0.938
+      ]
+    },
+    {
+      "page": 12,
+      "name": "Barnegrøt og barnematglass",
+      "price": null,
+      "prePrice": null,
+      "pack": "Se avis",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "3 for 2",
+      "category": "basics",
+      "bounds": [
+        0.349,
+        0.733,
+        0.649,
+        0.938
+      ]
+    },
+    {
+      "page": 12,
+      "name": "Alle bleier",
+      "price": null,
+      "prePrice": null,
+      "pack": "Se avis",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "2 for 1",
+      "category": "other",
+      "bounds": [
+        0.666,
+        0.733,
+        0.962,
+        0.938
+      ]
+    },
+    {
+      "page": 13,
+      "name": "Stort utvalg taco-produkter",
+      "price": null,
+      "prePrice": null,
+      "pack": "Se avis",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "40% Trumf-Bonus",
+      "category": "dinner",
+      "bounds": [
+        0.679,
+        0.321,
+        0.985,
+        0.583
+      ]
+    },
+    {
+      "page": 13,
+      "name": "Stort utvalg Vilje-produkter",
+      "price": null,
+      "prePrice": null,
+      "pack": "Se avis",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "20% Trumf-Bonus",
+      "category": "produce",
+      "bounds": [
+        0.0,
+        0.624,
+        0.508,
+        0.974
+      ]
+    },
+    {
+      "page": 1,
+      "name": "Godlt nyltar",
+      "price": null,
+      "prePrice": null,
+      "pack": "Se avis",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "-30%",
+      "category": "other",
+      "bounds": [
+        0.04,
+        0.06,
+        0.96,
+        0.6791
+      ]
+    },
+    {
+      "page": 1,
+      "name": "Ristorante",
+      "price": null,
+      "prePrice": null,
+      "pack": "Se avis",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "-30%",
+      "category": "dinner",
+      "bounds": [
+        0.7089,
+        0.6909,
+        0.96,
+        0.94
+      ]
+    },
+    {
+      "page": 1,
+      "name": "Godlt nyltar",
+      "price": null,
+      "prePrice": null,
+      "pack": "Se avis",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "3 for 2",
+      "category": "other",
+      "bounds": [
+        0.3846,
+        0.06,
+        0.7009,
+        0.94
+      ]
+    },
+    {
+      "page": 1,
+      "name": "Mer",
+      "price": null,
+      "prePrice": null,
+      "pack": "Se avis",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "-40%",
+      "category": "other",
+      "bounds": [
+        0.04,
+        0.06,
+        0.3766,
+        0.94
+      ]
+    },
+    {
+      "page": 2,
+      "name": "Entrecshe",
+      "price": null,
+      "prePrice": null,
+      "pack": "Se avis",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "-30%",
+      "category": "other",
+      "bounds": [
+        0.04,
+        0.06,
+        0.96,
+        0.6857
+      ]
+    },
+    {
+      "page": 2,
+      "name": "Klar",
+      "price": null,
+      "prePrice": null,
+      "pack": "Se avis",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "-30%",
+      "category": "other",
+      "bounds": [
+        0.04,
+        0.6937,
+        0.96,
+        0.95
+      ]
+    },
+    {
+      "page": 5,
+      "name": "Sjomattilnyttar",
+      "price": null,
+      "prePrice": null,
+      "pack": "Se avis",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "-20%",
+      "category": "other",
+      "bounds": [
+        0.04,
+        0.06,
+        0.96,
+        0.741
+      ]
+    },
+    {
+      "page": 7,
+      "name": "Fa33.rabattnar du kjoper3produkter fra Jacobs",
+      "price": null,
+      "prePrice": null,
+      "pack": "Se avis",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "3 for 2",
+      "category": "basics",
+      "bounds": [
+        0.04,
+        0.05,
+        0.96,
+        0.95
+      ]
+    },
+    {
+      "page": 13,
+      "name": "Tacofredag",
+      "price": null,
+      "prePrice": null,
+      "pack": "Se avis",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "-40%",
+      "category": "dinner",
+      "bounds": [
+        0.04,
+        0.06,
+        0.96,
+        0.676
+      ]
+    },
+    {
+      "page": 13,
+      "name": "Mer",
+      "price": null,
+      "prePrice": null,
+      "pack": "Se avis",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "-20%",
+      "category": "other",
+      "bounds": [
+        0.04,
+        0.684,
+        0.96,
+        0.95
+      ]
+    }
+  ]
+}

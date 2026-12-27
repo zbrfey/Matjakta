@@ -1,0 +1,857 @@
+{
+  "flyer_id": "obs-e4d9e68d-e1da-47",
+  "mode": "gemini",
+  "version": 1,
+  "offers": [
+    {
+      "page": 1,
+      "name": "Ringnes brus/farris",
+      "price": 100.0,
+      "prePrice": null,
+      "pack": "1,5 l",
+      "amount": "kr/pk",
+      "unitPrice": "Fra 11,11/l",
+      "offerLabel": "6 for 100",
+      "category": "basics",
+      "bounds": [
+        0.507,
+        0.056,
+        0.906,
+        0.271
+      ]
+    },
+    {
+      "page": 1,
+      "name": "Coop Indrefilet",
+      "price": 419.0,
+      "prePrice": null,
+      "pack": "Pr kg",
+      "amount": "kr/kg",
+      "unitPrice": "",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.064,
+        0.2,
+        0.432,
+        0.418
+      ]
+    },
+    {
+      "page": 1,
+      "name": "Alle ferske bær",
+      "price": null,
+      "prePrice": null,
+      "pack": "Se avis",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "-30%",
+      "category": "produce",
+      "bounds": [
+        0.064,
+        0.405,
+        0.663,
+        0.585
+      ]
+    },
+    {
+      "page": 1,
+      "name": "Prior kalkunfilet",
+      "price": 219.0,
+      "prePrice": null,
+      "pack": "Pr kg",
+      "amount": "kr/kg",
+      "unitPrice": "",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.674,
+        0.419,
+        0.928,
+        0.588
+      ]
+    },
+    {
+      "page": 1,
+      "name": "Grandiosa",
+      "price": 100.0,
+      "prePrice": null,
+      "pack": "490-575 g",
+      "amount": "kr/pk",
+      "unitPrice": "Fra 57,97/kg",
+      "offerLabel": "3 for 100",
+      "category": "dinner",
+      "bounds": [
+        0.065,
+        0.588,
+        0.359,
+        0.766
+      ]
+    },
+    {
+      "page": 1,
+      "name": "Old El Paso og Coop",
+      "price": null,
+      "prePrice": null,
+      "pack": "Se avis",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "-40%",
+      "category": "dinner",
+      "bounds": [
+        0.368,
+        0.602,
+        0.659,
+        0.756
+      ]
+    },
+    {
+      "page": 1,
+      "name": "Piano",
+      "price": null,
+      "prePrice": null,
+      "pack": "Se avis",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "-30%",
+      "category": "basics",
+      "bounds": [
+        0.669,
+        0.601,
+        0.928,
+        0.758
+      ]
+    },
+    {
+      "page": 1,
+      "name": "Pierre Robert strømpebukset",
+      "price": null,
+      "prePrice": null,
+      "pack": "Se avis",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "3 for 2",
+      "category": "other",
+      "bounds": [
+        0.063,
+        0.787,
+        0.501,
+        0.947
+      ]
+    },
+    {
+      "page": 1,
+      "name": "Nyttårspynt og stjerneskudd",
+      "price": 29.0,
+      "prePrice": null,
+      "pack": "Se avis",
+      "amount": "kr/stk",
+      "unitPrice": "",
+      "offerLabel": "Fra 29,-",
+      "category": "other",
+      "bounds": [
+        0.573,
+        0.767,
+        0.946,
+        0.947
+      ]
+    },
+    {
+      "page": 2,
+      "name": "Ringnes Brus/Farris",
+      "price": 100.0,
+      "prePrice": null,
+      "pack": "1,5 l",
+      "amount": "kr/pk",
+      "unitPrice": "Fra 11,11/l. 1 flaske fra 29,90",
+      "offerLabel": "6 for 100,-",
+      "category": "other",
+      "bounds": [
+        0.103,
+        0.207,
+        0.907,
+        0.755
+      ]
+    },
+    {
+      "page": 4,
+      "name": "Norvegia Vellagret",
+      "price": 119.9,
+      "prePrice": null,
+      "pack": "Pr. kg",
+      "amount": "kr/kg",
+      "unitPrice": "",
+      "offerLabel": "Partikjøp",
+      "category": "basics",
+      "bounds": [
+        0.188,
+        0.126,
+        0.81,
+        0.484
+      ]
+    },
+    {
+      "page": 4,
+      "name": "Smak* Juice/Limonade",
+      "price": null,
+      "prePrice": null,
+      "pack": "1 l",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "-30%",
+      "category": "produce",
+      "bounds": [
+        0.063,
+        0.507,
+        0.346,
+        0.722
+      ]
+    },
+    {
+      "page": 4,
+      "name": "Hele Bønner",
+      "price": null,
+      "prePrice": null,
+      "pack": "225-500 g",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "-30%",
+      "category": "basics",
+      "bounds": [
+        0.366,
+        0.508,
+        0.647,
+        0.721
+      ]
+    },
+    {
+      "page": 4,
+      "name": "Coop Pannekaker",
+      "price": 19.9,
+      "prePrice": 31.5,
+      "pack": "360 g",
+      "amount": "kr/pk",
+      "unitPrice": "55,28 kr/kg",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.661,
+        0.509,
+        0.938,
+        0.721
+      ]
+    },
+    {
+      "page": 4,
+      "name": "Tine Kremfløte",
+      "price": 49.9,
+      "prePrice": 64.9,
+      "pack": "0,75 l",
+      "amount": "kr/stk",
+      "unitPrice": "166,53 kr/stk",
+      "offerLabel": "",
+      "category": "basics",
+      "bounds": [
+        0.064,
+        0.737,
+        0.322,
+        0.953
+      ]
+    },
+    {
+      "page": 4,
+      "name": "Coop Pålegg/Salater",
+      "price": null,
+      "prePrice": null,
+      "pack": "100-180 g",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "3 for 2",
+      "category": "basics",
+      "bounds": [
+        0.353,
+        0.738,
+        0.934,
+        0.954
+      ]
+    },
+    {
+      "page": 5,
+      "name": "Coop Druer",
+      "price": 34.9,
+      "prePrice": null,
+      "pack": "500 g",
+      "amount": "kr/pk",
+      "unitPrice": "Pr kg 69,80",
+      "offerLabel": "",
+      "category": "produce",
+      "bounds": [
+        0.063,
+        0.211,
+        0.498,
+        0.49
+      ]
+    },
+    {
+      "page": 5,
+      "name": "Alle ferske bær",
+      "price": null,
+      "prePrice": null,
+      "pack": "Se avis",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "-30%",
+      "category": "produce",
+      "bounds": [
+        0.527,
+        0.205,
+        0.936,
+        0.468
+      ]
+    },
+    {
+      "page": 5,
+      "name": "Asparges grønn",
+      "price": 39.9,
+      "prePrice": null,
+      "pack": "250 g",
+      "amount": "kr/pk",
+      "unitPrice": "Pr kg 159,60",
+      "offerLabel": "",
+      "category": "produce",
+      "bounds": [
+        0.063,
+        0.484,
+        0.304,
+        0.68
+      ]
+    },
+    {
+      "page": 5,
+      "name": "Norsk kålrot",
+      "price": 8.9,
+      "prePrice": null,
+      "pack": "Pr kg",
+      "amount": "kr/kg",
+      "unitPrice": "",
+      "offerLabel": "",
+      "category": "produce",
+      "bounds": [
+        0.363,
+        0.482,
+        0.663,
+        0.68
+      ]
+    },
+    {
+      "page": 5,
+      "name": "Coop Grønn rosenkål",
+      "price": 19.9,
+      "prePrice": null,
+      "pack": "400 g",
+      "amount": "kr/pk",
+      "unitPrice": "Pr kg 49,75",
+      "offerLabel": "",
+      "category": "produce",
+      "bounds": [
+        0.668,
+        0.482,
+        0.928,
+        0.681
+      ]
+    },
+    {
+      "page": 5,
+      "name": "Coop Norske små poteter",
+      "price": 19.9,
+      "prePrice": null,
+      "pack": "900 g",
+      "amount": "kr/pk",
+      "unitPrice": "Pr kg 22,11",
+      "offerLabel": "",
+      "category": "produce",
+      "bounds": [
+        0.063,
+        0.681,
+        0.403,
+        0.897
+      ]
+    },
+    {
+      "page": 5,
+      "name": "Coop Salat",
+      "price": 50.0,
+      "prePrice": null,
+      "pack": "1 pk",
+      "amount": "kr/pk",
+      "unitPrice": "Fra 100,00/kg",
+      "offerLabel": "2 for 50,-",
+      "category": "produce",
+      "bounds": [
+        0.463,
+        0.684,
+        0.936,
+        0.898
+      ]
+    },
+    {
+      "page": 8,
+      "name": "Coop Stor Pakke Kyllingnuggets",
+      "price": 149.9,
+      "prePrice": 197.9,
+      "pack": "1,1 kg",
+      "amount": "kr/pk",
+      "unitPrice": "Pr. kg 136,27",
+      "offerLabel": "SPAR KR 48,-",
+      "category": "dinner",
+      "bounds": [
+        0.072,
+        0.693,
+        0.421,
+        0.953
+      ]
+    },
+    {
+      "page": 8,
+      "name": "Coop Scampi Naturell",
+      "price": 89.9,
+      "prePrice": 104.5,
+      "pack": "270 g",
+      "amount": "kr/pk",
+      "unitPrice": "Pr. kg 332,96",
+      "offerLabel": "SPAR KR 14,60",
+      "category": "dinner",
+      "bounds": [
+        0.513,
+        0.693,
+        0.882,
+        0.953
+      ]
+    },
+    {
+      "page": 9,
+      "name": "Hummer hel/sjøkreps/kongereker",
+      "price": null,
+      "prePrice": null,
+      "pack": "400 g",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "-30%",
+      "category": "dinner",
+      "bounds": [
+        0.304,
+        0.073,
+        0.976,
+        0.521
+      ]
+    },
+    {
+      "page": 9,
+      "name": "Rå/kokt pillet scampi",
+      "price": 99.0,
+      "prePrice": 169.9,
+      "pack": "400 g",
+      "amount": "kr/pk",
+      "unitPrice": "Pr kg 247,50",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.064,
+        0.501,
+        0.482,
+        0.712
+      ]
+    },
+    {
+      "page": 9,
+      "name": "Domstein blåskjell",
+      "price": 59.9,
+      "prePrice": 74.5,
+      "pack": "1 kg",
+      "amount": "kr/pk",
+      "unitPrice": "",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.516,
+        0.534,
+        0.918,
+        0.711
+      ]
+    },
+    {
+      "page": 9,
+      "name": "Gilde wienerpølse",
+      "price": 69.9,
+      "prePrice": 86.9,
+      "pack": "520 g",
+      "amount": "kr/pk",
+      "unitPrice": "Pr kg 134,42",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.063,
+        0.743,
+        0.339,
+        0.953
+      ]
+    },
+    {
+      "page": 9,
+      "name": "Kveiteskiver vill",
+      "price": 299.0,
+      "prePrice": 378.9,
+      "pack": "Ca 500 g",
+      "amount": "kr/kg",
+      "unitPrice": "",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.365,
+        0.743,
+        0.65,
+        0.947
+      ]
+    },
+    {
+      "page": 9,
+      "name": "Coop sprø pommes frites/potetstaver",
+      "price": 34.9,
+      "prePrice": 47.9,
+      "pack": "750 g",
+      "amount": "kr/pk",
+      "unitPrice": "Pr kg 46,53",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.669,
+        0.719,
+        0.942,
+        0.952
+      ]
+    },
+    {
+      "page": 11,
+      "name": "Maarud Tortilla",
+      "price": null,
+      "prePrice": null,
+      "pack": "125-220 g",
+      "amount": "",
+      "unitPrice": "Fra 136,36/kg, 1 stk fra 37,50",
+      "offerLabel": "2 FOR 60,-",
+      "category": "other",
+      "bounds": [
+        0.059,
+        0.182,
+        0.381,
+        0.444
+      ]
+    },
+    {
+      "page": 11,
+      "name": "Malaco/Swizzels/Lutti/Walkers",
+      "price": null,
+      "prePrice": null,
+      "pack": "100-220 g",
+      "amount": "",
+      "unitPrice": "Fra 113,64/kg, 1 pk fra 26,90",
+      "offerLabel": "2 FOR 50,-",
+      "category": "other",
+      "bounds": [
+        0.389,
+        0.182,
+        0.659,
+        0.444
+      ]
+    },
+    {
+      "page": 11,
+      "name": "Nidar Sjokoladeplater",
+      "price": 29.9,
+      "prePrice": 49.9,
+      "pack": "150-185 g",
+      "amount": "kr/pk",
+      "unitPrice": "Pr kg fra 161,62",
+      "offerLabel": "",
+      "category": "other",
+      "bounds": [
+        0.668,
+        0.182,
+        0.937,
+        0.444
+      ]
+    },
+    {
+      "page": 11,
+      "name": "Freia Sjokoladeplater",
+      "price": 29.9,
+      "prePrice": 49.9,
+      "pack": "150-200 g",
+      "amount": "kr/pk",
+      "unitPrice": "Pr kg fra 149,50",
+      "offerLabel": "",
+      "category": "other",
+      "bounds": [
+        0.059,
+        0.447,
+        0.477,
+        0.698
+      ]
+    },
+    {
+      "page": 11,
+      "name": "Coop Iskrem/Tilbehør",
+      "price": null,
+      "prePrice": null,
+      "pack": "Se avis",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "-30%",
+      "category": "other",
+      "bounds": [
+        0.513,
+        0.454,
+        0.929,
+        0.698
+      ]
+    },
+    {
+      "page": 11,
+      "name": "Sørlandschips Verdens Tynneste",
+      "price": 29.9,
+      "prePrice": 40.9,
+      "pack": "230/240 g",
+      "amount": "kr/pk",
+      "unitPrice": "Pr kg fra 124,58",
+      "offerLabel": "",
+      "category": "other",
+      "bounds": [
+        0.059,
+        0.709,
+        0.514,
+        0.977
+      ]
+    },
+    {
+      "page": 11,
+      "name": "Schweppes",
+      "price": null,
+      "prePrice": null,
+      "pack": "Se avis",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "-30%",
+      "category": "other",
+      "bounds": [
+        0.514,
+        0.709,
+        0.937,
+        0.94
+      ]
+    },
+    {
+      "page": 12,
+      "name": "Stjerneskudd gull, 69 cm",
+      "price": 49.0,
+      "prePrice": null,
+      "pack": "4 pk",
+      "amount": "kr/pk",
+      "unitPrice": "",
+      "offerLabel": "",
+      "category": "other",
+      "bounds": [
+        0.076,
+        0.112,
+        0.411,
+        0.495
+      ]
+    },
+    {
+      "page": 12,
+      "name": "Nyttårspynt",
+      "price": 29.9,
+      "prePrice": null,
+      "pack": "Se avis",
+      "amount": "kr/stk",
+      "unitPrice": "",
+      "offerLabel": "FRA",
+      "category": "other",
+      "bounds": [
+        0.436,
+        0.126,
+        0.943,
+        0.498
+      ]
+    },
+    {
+      "page": 12,
+      "name": "Champagneglass, grå, 4 pk",
+      "price": 149.0,
+      "prePrice": null,
+      "pack": "4 pk",
+      "amount": "kr/pk",
+      "unitPrice": "",
+      "offerLabel": "PARTIKJØP",
+      "category": "other",
+      "bounds": [
+        0.069,
+        0.527,
+        0.484,
+        0.953
+      ]
+    },
+    {
+      "page": 12,
+      "name": "SPiIS 859214WB Håndmikser med bolle",
+      "price": 399.0,
+      "prePrice": 499.0,
+      "pack": "1 stk",
+      "amount": "kr/stk",
+      "unitPrice": "",
+      "offerLabel": "SPAR KR 100;",
+      "category": "other",
+      "bounds": [
+        0.508,
+        0.494,
+        0.958,
+        0.746
+      ]
+    },
+    {
+      "page": 12,
+      "name": "SPiIS Elva skålsett på brett",
+      "price": 99.0,
+      "prePrice": 129.0,
+      "pack": "1 stk",
+      "amount": "kr/stk",
+      "unitPrice": "",
+      "offerLabel": "SPAR KR 30;",
+      "category": "other",
+      "bounds": [
+        0.508,
+        0.763,
+        0.958,
+        0.957
+      ]
+    },
+    {
+      "page": 16,
+      "name": "Tulipaner",
+      "price": 149.0,
+      "prePrice": null,
+      "pack": "12 stk",
+      "amount": "kr/pk",
+      "unitPrice": "",
+      "offerLabel": "MEDLEMSKUPP!",
+      "category": "produce",
+      "bounds": [
+        0.178,
+        0.042,
+        0.887,
+        0.482
+      ]
+    },
+    {
+      "page": 16,
+      "name": "Orkidé 2-Grenet Småblomstret",
+      "price": 199.0,
+      "prePrice": null,
+      "pack": "1 stk",
+      "amount": "kr/stk",
+      "unitPrice": "",
+      "offerLabel": "",
+      "category": "produce",
+      "bounds": [
+        0.442,
+        0.51,
+        0.804,
+        0.94
+      ]
+    },
+    {
+      "page": 17,
+      "name": "Tine Melk",
+      "price": null,
+      "prePrice": null,
+      "pack": "1,75 L",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "-4 kr",
+      "category": "basics",
+      "bounds": [
+        0.118,
+        0.056,
+        0.887,
+        0.966
+      ]
+    },
+    {
+      "page": 6,
+      "name": "Enkelt aplanlegge uka",
+      "price": null,
+      "prePrice": null,
+      "pack": "Se avis",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "-30%",
+      "category": "basics",
+      "bounds": [
+        0.04,
+        0.05,
+        0.96,
+        0.95
+      ]
+    },
+    {
+      "page": 9,
+      "name": "Son223",
+      "price": null,
+      "prePrice": null,
+      "pack": "Se avis",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "-30%",
+      "category": "other",
+      "bounds": [
+        0.04,
+        0.06,
+        0.296,
+        0.493
+      ]
+    },
+    {
+      "page": 13,
+      "name": "Nyttarskupp Hos Obs",
+      "price": null,
+      "prePrice": null,
+      "pack": "Se avis",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "-30%",
+      "category": "other",
+      "bounds": [
+        0.04,
+        0.05,
+        0.96,
+        0.95
+      ]
+    },
+    {
+      "page": 18,
+      "name": "Minkake.No",
+      "price": null,
+      "prePrice": null,
+      "pack": "Se avis",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "-30%",
+      "category": "other",
+      "bounds": [
+        0.04,
+        0.05,
+        0.96,
+        0.95
+      ]
+    }
+  ]
+}

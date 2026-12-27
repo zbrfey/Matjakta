@@ -1,0 +1,1894 @@
+{
+  "flyer_id": "bunnpris-tGSpcnXZ",
+  "mode": "gemini",
+  "version": 1,
+  "offers": [
+    {
+      "page": 1,
+      "name": "Et stort utvalg Peppes-produkter",
+      "price": null,
+      "prePrice": null,
+      "pack": "Fra 50 g",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "-50%",
+      "category": "dinner",
+      "bounds": [
+        0.039,
+        0.199,
+        0.513,
+        0.502
+      ]
+    },
+    {
+      "page": 1,
+      "name": "Utvalgte Big One-pizza",
+      "price": null,
+      "prePrice": null,
+      "pack": "Fra 530 g",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "-40%",
+      "category": "dinner",
+      "bounds": [
+        0.532,
+        0.199,
+        0.962,
+        0.502
+      ]
+    },
+    {
+      "page": 1,
+      "name": "Coca-Cola Sleek Original og Zero",
+      "price": 119.0,
+      "prePrice": null,
+      "pack": "20 x 0,33 l",
+      "amount": "kr/pk",
+      "unitPrice": "",
+      "offerLabel": "20 for 119,-",
+      "category": "basics",
+      "bounds": [
+        0.021,
+        0.502,
+        0.368,
+        0.74
+      ]
+    },
+    {
+      "page": 1,
+      "name": "Farris, Bris og Frus",
+      "price": null,
+      "prePrice": null,
+      "pack": "1,5 l",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "-40%",
+      "category": "basics",
+      "bounds": [
+        0.381,
+        0.504,
+        0.725,
+        0.74
+      ]
+    },
+    {
+      "page": 1,
+      "name": "Ytrefilet i bit av storfe",
+      "price": 389.0,
+      "prePrice": null,
+      "pack": "Pr. kg",
+      "amount": "kr/kg",
+      "unitPrice": "389/KG",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.762,
+        0.483,
+        0.968,
+        0.706
+      ]
+    },
+    {
+      "page": 1,
+      "name": "Røde og grønne druer i beger",
+      "price": 30.0,
+      "prePrice": null,
+      "pack": "500 g",
+      "amount": "kr/pk",
+      "unitPrice": "60/KG",
+      "offerLabel": "",
+      "category": "produce",
+      "bounds": [
+        0.038,
+        0.748,
+        0.331,
+        0.971
+      ]
+    },
+    {
+      "page": 1,
+      "name": "Kjøttdeig av storfe",
+      "price": 60.0,
+      "prePrice": null,
+      "pack": "400 g",
+      "amount": "kr/pk",
+      "unitPrice": "150/KG",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.355,
+        0.754,
+        0.646,
+        0.971
+      ]
+    },
+    {
+      "page": 1,
+      "name": "Smalgodt",
+      "price": 9.9,
+      "prePrice": null,
+      "pack": "Pr. hg",
+      "amount": "kr/hg",
+      "unitPrice": "",
+      "offerLabel": "",
+      "category": "basics",
+      "bounds": [
+        0.665,
+        0.742,
+        1.0,
+        0.978
+      ]
+    },
+    {
+      "page": 2,
+      "name": "Smågodt løs vekt",
+      "price": 9.9,
+      "prePrice": null,
+      "pack": "Pr. hg",
+      "amount": "kr/hg",
+      "unitPrice": "",
+      "offerLabel": "",
+      "category": "other",
+      "bounds": [
+        0.035,
+        0.232,
+        0.96,
+        0.969
+      ]
+    },
+    {
+      "page": 4,
+      "name": "Grønne og røde druer i beger",
+      "price": 30.0,
+      "prePrice": null,
+      "pack": "500 g",
+      "amount": "kr/stk",
+      "unitPrice": "60.00 /KG",
+      "offerLabel": "",
+      "category": "produce",
+      "bounds": [
+        0.137,
+        0.039,
+        0.755,
+        0.497
+      ]
+    },
+    {
+      "page": 4,
+      "name": "Honningmelon og melon Piel de Sapo",
+      "price": 29.0,
+      "prePrice": null,
+      "pack": "pr. kg",
+      "amount": "kr/kg",
+      "unitPrice": "",
+      "offerLabel": "",
+      "category": "produce",
+      "bounds": [
+        0.06,
+        0.486,
+        0.461,
+        0.856
+      ]
+    },
+    {
+      "page": 4,
+      "name": "Avokado spisemoden",
+      "price": 35.0,
+      "prePrice": null,
+      "pack": "2 stk",
+      "amount": "kr/pk",
+      "unitPrice": "17.50 /STK",
+      "offerLabel": "",
+      "category": "produce",
+      "bounds": [
+        0.479,
+        0.516,
+        0.915,
+        0.829
+      ]
+    },
+    {
+      "page": 5,
+      "name": "Bondebrød",
+      "price": 30.0,
+      "prePrice": null,
+      "pack": "750 g",
+      "amount": "kr/stk",
+      "unitPrice": "40.00 /KG",
+      "offerLabel": "",
+      "category": "basics",
+      "bounds": [
+        0.048,
+        0.0,
+        0.936,
+        0.563
+      ]
+    },
+    {
+      "page": 5,
+      "name": "Utvalgte Hatting-produkter",
+      "price": null,
+      "prePrice": null,
+      "pack": "Fra 340 g",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "-30%",
+      "category": "basics",
+      "bounds": [
+        0.052,
+        0.569,
+        0.936,
+        0.971
+      ]
+    },
+    {
+      "page": 7,
+      "name": "Prior Kyllingfilet Paprika & Urter og Kalkunfilet Naturell",
+      "price": 35.0,
+      "prePrice": null,
+      "pack": "110 g",
+      "amount": "kr/pk",
+      "unitPrice": "318,18 kr/kg",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.048,
+        0.128,
+        0.219,
+        0.269
+      ]
+    },
+    {
+      "page": 7,
+      "name": "Skyr Mini",
+      "price": 15.0,
+      "prePrice": null,
+      "pack": "90 g",
+      "amount": "kr/pk",
+      "unitPrice": "166,67/KG",
+      "offerLabel": "",
+      "category": "basics",
+      "bounds": [
+        0.225,
+        0.128,
+        0.379,
+        0.276
+      ]
+    },
+    {
+      "page": 7,
+      "name": "Leksands Frö & Havsalt og Knekke Godt Stekt",
+      "price": null,
+      "prePrice": null,
+      "pack": "200 g",
+      "amount": "",
+      "unitPrice": "115,15/KG",
+      "offerLabel": "-30%",
+      "category": "basics",
+      "bounds": [
+        0.403,
+        0.14,
+        0.584,
+        0.277
+      ]
+    },
+    {
+      "page": 7,
+      "name": "Yoghurt Familiemiks",
+      "price": 39.0,
+      "prePrice": null,
+      "pack": "8 x 125 ml",
+      "amount": "kr/pk",
+      "unitPrice": "39/L",
+      "offerLabel": "",
+      "category": "basics",
+      "bounds": [
+        0.582,
+        0.146,
+        0.786,
+        0.276
+      ]
+    },
+    {
+      "page": 7,
+      "name": "Bondebrød",
+      "price": 30.0,
+      "prePrice": null,
+      "pack": "750 g",
+      "amount": "kr/stk",
+      "unitPrice": "40/KG",
+      "offerLabel": "",
+      "category": "basics",
+      "bounds": [
+        0.77,
+        0.091,
+        0.999,
+        0.429
+      ]
+    },
+    {
+      "page": 7,
+      "name": "Kavli Rekeeost, Baconost og Skinkeost",
+      "price": 30.0,
+      "prePrice": null,
+      "pack": "175 g",
+      "amount": "kr/stk",
+      "unitPrice": "171,43/KG",
+      "offerLabel": "",
+      "category": "basics",
+      "bounds": [
+        0.044,
+        0.303,
+        0.217,
+        0.446
+      ]
+    },
+    {
+      "page": 7,
+      "name": "Mills Majones Ekte",
+      "price": 40.0,
+      "prePrice": null,
+      "pack": "495 g",
+      "amount": "kr/pk",
+      "unitPrice": "80,81/KG",
+      "offerLabel": "",
+      "category": "basics",
+      "bounds": [
+        0.222,
+        0.303,
+        0.396,
+        0.449
+      ]
+    },
+    {
+      "page": 7,
+      "name": "Mills Remulade",
+      "price": 25.0,
+      "prePrice": null,
+      "pack": "165 g",
+      "amount": "kr/pk",
+      "unitPrice": "151,52/KG",
+      "offerLabel": "",
+      "category": "basics",
+      "bounds": [
+        0.401,
+        0.303,
+        0.574,
+        0.444
+      ]
+    },
+    {
+      "page": 7,
+      "name": "Kløver Toastloff",
+      "price": 30.0,
+      "prePrice": null,
+      "pack": "650 g",
+      "amount": "kr/stk",
+      "unitPrice": "46,15/KG",
+      "offerLabel": "",
+      "category": "basics",
+      "bounds": [
+        0.578,
+        0.303,
+        0.735,
+        0.444
+      ]
+    },
+    {
+      "page": 7,
+      "name": "Appelsinjuice M/U Fruktkjøtt",
+      "price": 39.0,
+      "prePrice": null,
+      "pack": "1 l",
+      "amount": "kr/stk",
+      "unitPrice": "39/L",
+      "offerLabel": "",
+      "category": "produce",
+      "bounds": [
+        0.044,
+        0.447,
+        0.199,
+        0.608
+      ]
+    },
+    {
+      "page": 7,
+      "name": "Eplejuice",
+      "price": 29.0,
+      "prePrice": null,
+      "pack": "1 l",
+      "amount": "kr/stk",
+      "unitPrice": "29/L",
+      "offerLabel": "",
+      "category": "produce",
+      "bounds": [
+        0.203,
+        0.447,
+        0.297,
+        0.606
+      ]
+    },
+    {
+      "page": 7,
+      "name": "Tine Sjokomelk",
+      "price": 25.0,
+      "prePrice": null,
+      "pack": "1 l",
+      "amount": "kr/stk",
+      "unitPrice": "25/L",
+      "offerLabel": "",
+      "category": "basics",
+      "bounds": [
+        0.293,
+        0.447,
+        0.413,
+        0.611
+      ]
+    },
+    {
+      "page": 7,
+      "name": "Sjokonøtt",
+      "price": 39.0,
+      "prePrice": null,
+      "pack": "350 g",
+      "amount": "kr/stk",
+      "unitPrice": "111,43/KG",
+      "offerLabel": "",
+      "category": "basics",
+      "bounds": [
+        0.422,
+        0.447,
+        0.552,
+        0.611
+      ]
+    },
+    {
+      "page": 7,
+      "name": "Gourmetrundstykke, Grove Frokostbrød, Focacciabriks, Mellomgrov Briks, Ostebolle og Frøstykke",
+      "price": null,
+      "prePrice": null,
+      "pack": "Fra 70 g",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "3 for 30,-",
+      "category": "basics",
+      "bounds": [
+        0.563,
+        0.438,
+        0.974,
+        0.622
+      ]
+    },
+    {
+      "page": 7,
+      "name": "Strandamør Snacks",
+      "price": 39.0,
+      "prePrice": null,
+      "pack": "120 g",
+      "amount": "kr/pk",
+      "unitPrice": "325/KG",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.068,
+        0.666,
+        0.255,
+        0.818
+      ]
+    },
+    {
+      "page": 7,
+      "name": "Serranoskinke Skivet",
+      "price": 59.0,
+      "prePrice": null,
+      "pack": "80 g",
+      "amount": "kr/pk",
+      "unitPrice": "737,50/KG",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.276,
+        0.663,
+        0.471,
+        0.818
+      ]
+    },
+    {
+      "page": 7,
+      "name": "Gilde Sognemorr",
+      "price": 35.0,
+      "prePrice": null,
+      "pack": "130 g",
+      "amount": "kr/pk",
+      "unitPrice": "269,23/KG",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.501,
+        0.663,
+        0.68,
+        0.818
+      ]
+    },
+    {
+      "page": 7,
+      "name": "Gravet & Røkt Laks, Røkt Ørret og Laks Einerøkt",
+      "price": null,
+      "prePrice": null,
+      "pack": "Fra 100 g",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "-30%",
+      "category": "dinner",
+      "bounds": [
+        0.692,
+        0.662,
+        0.903,
+        0.824
+      ]
+    },
+    {
+      "page": 7,
+      "name": "Serrano Gran Reserva og Prosciutto Crudo",
+      "price": 59.0,
+      "prePrice": null,
+      "pack": "90 g",
+      "amount": "kr/pk",
+      "unitPrice": "655,56/KG",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.08,
+        0.818,
+        0.344,
+        0.963
+      ]
+    },
+    {
+      "page": 7,
+      "name": "Strandaskinke",
+      "price": 70.0,
+      "prePrice": null,
+      "pack": "Fra 120 g",
+      "amount": "kr/pk",
+      "unitPrice": "",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.526,
+        0.819,
+        0.936,
+        0.971
+      ]
+    },
+    {
+      "page": 10,
+      "name": "Farris",
+      "price": null,
+      "prePrice": null,
+      "pack": "1.5 l",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "-40%",
+      "category": "basics",
+      "bounds": [
+        0.132,
+        0.038,
+        0.904,
+        0.585
+      ]
+    },
+    {
+      "page": 10,
+      "name": "Monster og Burn",
+      "price": 20.0,
+      "prePrice": null,
+      "pack": "0.5 l",
+      "amount": "kr/stk",
+      "unitPrice": "",
+      "offerLabel": "",
+      "category": "basics",
+      "bounds": [
+        0.085,
+        0.583,
+        0.902,
+        0.938
+      ]
+    },
+    {
+      "page": 11,
+      "name": "Et stort utvalg Peppes-produkter",
+      "price": null,
+      "prePrice": null,
+      "pack": "Fra 50 g",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "-50%",
+      "category": "dinner",
+      "bounds": [
+        0.035,
+        0.252,
+        0.962,
+        0.892
+      ]
+    },
+    {
+      "page": 12,
+      "name": "God Jul Risgrøt",
+      "price": 29.0,
+      "prePrice": null,
+      "pack": "970 g",
+      "amount": "kr/pk",
+      "unitPrice": "29.90 kr/kg",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.079,
+        0.182,
+        0.81,
+        0.907
+      ]
+    },
+    {
+      "page": 13,
+      "name": "Juletallerken",
+      "price": 99.0,
+      "prePrice": null,
+      "pack": "615 g",
+      "amount": "kr/pk",
+      "unitPrice": "160.98 kr/kg",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.053,
+        0.183,
+        0.226,
+        0.417
+      ]
+    },
+    {
+      "page": 13,
+      "name": "Ribbe M/medisterkake",
+      "price": 89.0,
+      "prePrice": null,
+      "pack": "425 g",
+      "amount": "kr/pk",
+      "unitPrice": "209.41 kr/kg",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.233,
+        0.183,
+        0.406,
+        0.417
+      ]
+    },
+    {
+      "page": 13,
+      "name": "Asiatisk Ribbe",
+      "price": 69.0,
+      "prePrice": null,
+      "pack": "430 g",
+      "amount": "kr/pk",
+      "unitPrice": "160.47 kr/kg",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.412,
+        0.183,
+        0.584,
+        0.417
+      ]
+    },
+    {
+      "page": 13,
+      "name": "Gilde Juleskinke",
+      "price": 199.0,
+      "prePrice": null,
+      "pack": "Pr. kg",
+      "amount": "kr/kg",
+      "unitPrice": "",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.587,
+        0.183,
+        0.76,
+        0.417
+      ]
+    },
+    {
+      "page": 13,
+      "name": "Gilde Lutefiskbacon",
+      "price": 54.0,
+      "prePrice": null,
+      "pack": "250 g",
+      "amount": "kr/pk",
+      "unitPrice": "216 kr/kg",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.765,
+        0.183,
+        0.938,
+        0.417
+      ]
+    },
+    {
+      "page": 13,
+      "name": "Toro Ertestuing og Kålrabistappe",
+      "price": null,
+      "prePrice": null,
+      "pack": "Fra 164 g",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "-30%",
+      "category": "dinner",
+      "bounds": [
+        0.087,
+        0.425,
+        0.244,
+        0.665
+      ]
+    },
+    {
+      "page": 13,
+      "name": "Medisterkaker Stekte",
+      "price": 59.0,
+      "prePrice": null,
+      "pack": "520 g",
+      "amount": "kr/pk",
+      "unitPrice": "113.46 kr/kg",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.278,
+        0.44,
+        0.463,
+        0.665
+      ]
+    },
+    {
+      "page": 13,
+      "name": "Kalkunlårstek",
+      "price": 129.0,
+      "prePrice": null,
+      "pack": "700 g",
+      "amount": "kr/pk",
+      "unitPrice": "184.29 kr/kg",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.483,
+        0.466,
+        0.706,
+        0.665
+      ]
+    },
+    {
+      "page": 13,
+      "name": "Kalkunfilet Salt & Pepper",
+      "price": 199.0,
+      "prePrice": null,
+      "pack": "750 g",
+      "amount": "kr/pk",
+      "unitPrice": "265.33 kr/kg",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.722,
+        0.466,
+        0.938,
+        0.665
+      ]
+    },
+    {
+      "page": 13,
+      "name": "Nora Surkål, Rødkål, Syltede Rødbeter, Agurker og Idun Sennep",
+      "price": null,
+      "prePrice": null,
+      "pack": "Fra 275 g",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "-30%",
+      "category": "basics",
+      "bounds": [
+        0.058,
+        0.709,
+        0.483,
+        0.932
+      ]
+    },
+    {
+      "page": 13,
+      "name": "Fersk Kålrotstappe, Fløtepoteter, Ertestuing og Småpoteter Kokte U/skall",
+      "price": null,
+      "prePrice": null,
+      "pack": "Fra 375 g",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "3 for 2",
+      "category": "dinner",
+      "bounds": [
+        0.514,
+        0.701,
+        0.941,
+        0.932
+      ]
+    },
+    {
+      "page": 14,
+      "name": "Utvalgte kjeks fra Sætre",
+      "price": null,
+      "prePrice": null,
+      "pack": "100 g",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "-30%",
+      "category": "basics",
+      "bounds": [
+        0.098,
+        0.117,
+        0.595,
+        0.412
+      ]
+    },
+    {
+      "page": 14,
+      "name": "Snøfrisk ost",
+      "price": 29.0,
+      "prePrice": null,
+      "pack": "125 g",
+      "amount": "kr/stk",
+      "unitPrice": "232/KG",
+      "offerLabel": "",
+      "category": "basics",
+      "bounds": [
+        0.618,
+        0.089,
+        0.936,
+        0.276
+      ]
+    },
+    {
+      "page": 14,
+      "name": "Brie de Paris",
+      "price": 59.0,
+      "prePrice": null,
+      "pack": "250 g",
+      "amount": "kr/stk",
+      "unitPrice": "236/KG",
+      "offerLabel": "",
+      "category": "basics",
+      "bounds": [
+        0.62,
+        0.27,
+        0.922,
+        0.446
+      ]
+    },
+    {
+      "page": 14,
+      "name": "Et stort utvalg oster fra Castello",
+      "price": null,
+      "prePrice": null,
+      "pack": "100 g",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "-30%",
+      "category": "basics",
+      "bounds": [
+        0.079,
+        0.432,
+        0.497,
+        0.631
+      ]
+    },
+    {
+      "page": 14,
+      "name": "Brie Dovre, Camembert og Selbu Blå",
+      "price": 39.0,
+      "prePrice": null,
+      "pack": "150 g",
+      "amount": "kr/stk",
+      "unitPrice": "260/KG",
+      "offerLabel": "",
+      "category": "basics",
+      "bounds": [
+        0.503,
+        0.479,
+        0.951,
+        0.624
+      ]
+    },
+    {
+      "page": 14,
+      "name": "Q Lettrømme 17%",
+      "price": 20.0,
+      "prePrice": null,
+      "pack": "300 g",
+      "amount": "kr/stk",
+      "unitPrice": "66,67/KG",
+      "offerLabel": "",
+      "category": "basics",
+      "bounds": [
+        0.063,
+        0.757,
+        0.23,
+        0.898
+      ]
+    },
+    {
+      "page": 14,
+      "name": "Parmesan revet",
+      "price": 35.0,
+      "prePrice": null,
+      "pack": "60 g",
+      "amount": "kr/stk",
+      "unitPrice": "583,33/KG",
+      "offerLabel": "",
+      "category": "basics",
+      "bounds": [
+        0.241,
+        0.743,
+        0.405,
+        0.915
+      ]
+    },
+    {
+      "page": 14,
+      "name": "Apetina Original white cheese",
+      "price": null,
+      "prePrice": null,
+      "pack": "200 g",
+      "amount": "",
+      "unitPrice": "160,65/KG",
+      "offerLabel": "-30%",
+      "category": "basics",
+      "bounds": [
+        0.418,
+        0.753,
+        0.572,
+        0.917
+      ]
+    },
+    {
+      "page": 14,
+      "name": "Utvalgte supper rett i koppen",
+      "price": 10.0,
+      "prePrice": null,
+      "pack": "Toro",
+      "amount": "kr/stk",
+      "unitPrice": "50/L",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.588,
+        0.737,
+        0.754,
+        0.895
+      ]
+    },
+    {
+      "page": 14,
+      "name": "Avokado spisemoden",
+      "price": 35.0,
+      "prePrice": null,
+      "pack": "2 pk",
+      "amount": "kr/pk",
+      "unitPrice": "",
+      "offerLabel": "",
+      "category": "produce",
+      "bounds": [
+        0.767,
+        0.738,
+        0.917,
+        0.922
+      ]
+    },
+    {
+      "page": 15,
+      "name": "Rudolf & Nissens Julebrus",
+      "price": 11.0,
+      "prePrice": null,
+      "pack": "0.33 l",
+      "amount": "kr/stk",
+      "unitPrice": "33.33 kr/L",
+      "offerLabel": "",
+      "category": "other",
+      "bounds": [
+        0.174,
+        0.037,
+        0.821,
+        0.501
+      ]
+    },
+    {
+      "page": 15,
+      "name": "Utvalgte sjokoladeplater og poser fra Freia",
+      "price": null,
+      "prePrice": null,
+      "pack": "Fra 130 g",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "3 for 100,-",
+      "category": "other",
+      "bounds": [
+        0.084,
+        0.539,
+        0.86,
+        0.938
+      ]
+    },
+    {
+      "page": 16,
+      "name": "Maarud Potetgull",
+      "price": null,
+      "prePrice": null,
+      "pack": "200 g",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "-30%",
+      "category": "other",
+      "bounds": [
+        0.05,
+        0.146,
+        0.281,
+        0.344
+      ]
+    },
+    {
+      "page": 16,
+      "name": "Barmix Nøtter, Chilinøtter og Peanøtter Røstet & Saltet",
+      "price": 20.0,
+      "prePrice": null,
+      "pack": "175 g",
+      "amount": "kr/pk",
+      "unitPrice": "",
+      "offerLabel": "",
+      "category": "other",
+      "bounds": [
+        0.29,
+        0.189,
+        0.497,
+        0.351
+      ]
+    },
+    {
+      "page": 16,
+      "name": "OLW Cheez Ballz, Cheez Doodles og Cheez Cruncherz",
+      "price": null,
+      "prePrice": null,
+      "pack": "120 g",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "-30%",
+      "category": "other",
+      "bounds": [
+        0.506,
+        0.121,
+        0.72,
+        0.353
+      ]
+    },
+    {
+      "page": 16,
+      "name": "Sørlandschips Havsalt, Spansk Paprika og Crème Fraîche",
+      "price": 59.0,
+      "prePrice": null,
+      "pack": "180 g",
+      "amount": "kr/pk",
+      "unitPrice": "",
+      "offerLabel": "2 for 59,-",
+      "category": "other",
+      "bounds": [
+        0.729,
+        0.152,
+        0.946,
+        0.353
+      ]
+    },
+    {
+      "page": 16,
+      "name": "Pringles Original, Sour Cream & Onion og Paprika",
+      "price": 55.0,
+      "prePrice": null,
+      "pack": "165 g",
+      "amount": "kr/pk",
+      "unitPrice": "",
+      "offerLabel": "2 for 55,-",
+      "category": "other",
+      "bounds": [
+        0.047,
+        0.368,
+        0.28,
+        0.626
+      ]
+    },
+    {
+      "page": 16,
+      "name": "Belgiske Trøfler Kakao og Karamell & Havsalt",
+      "price": 39.0,
+      "prePrice": null,
+      "pack": "200 g",
+      "amount": "kr/pk",
+      "unitPrice": "195/KG",
+      "offerLabel": "",
+      "category": "other",
+      "bounds": [
+        0.298,
+        0.357,
+        0.502,
+        0.502
+      ]
+    },
+    {
+      "page": 16,
+      "name": "After Eight",
+      "price": 35.0,
+      "prePrice": null,
+      "pack": "200 g",
+      "amount": "kr/pk",
+      "unitPrice": "175/KG",
+      "offerLabel": "",
+      "category": "other",
+      "bounds": [
+        0.541,
+        0.373,
+        0.934,
+        0.504
+      ]
+    },
+    {
+      "page": 16,
+      "name": "Ferrero Rocher",
+      "price": 69.0,
+      "prePrice": null,
+      "pack": "200 g",
+      "amount": "kr/pk",
+      "unitPrice": "345/KG",
+      "offerLabel": "",
+      "category": "other",
+      "bounds": [
+        0.298,
+        0.512,
+        0.532,
+        0.638
+      ]
+    },
+    {
+      "page": 16,
+      "name": "Oreo Rull Dobbel og Oreo Kjeks Original",
+      "price": 29.0,
+      "prePrice": null,
+      "pack": "154 g",
+      "amount": "kr/pk",
+      "unitPrice": "",
+      "offerLabel": "",
+      "category": "other",
+      "bounds": [
+        0.549,
+        0.506,
+        0.942,
+        0.634
+      ]
+    },
+    {
+      "page": 16,
+      "name": "Strimler Jordbær",
+      "price": 15.0,
+      "prePrice": null,
+      "pack": "80 g",
+      "amount": "kr/pk",
+      "unitPrice": "187,50/KG",
+      "offerLabel": "",
+      "category": "other",
+      "bounds": [
+        0.044,
+        0.639,
+        0.218,
+        0.955
+      ]
+    },
+    {
+      "page": 16,
+      "name": "Kinder Maxi",
+      "price": 15.0,
+      "prePrice": null,
+      "pack": "21 g",
+      "amount": "kr/pk",
+      "unitPrice": "",
+      "offerLabel": "2 for 15,-",
+      "category": "other",
+      "bounds": [
+        0.235,
+        0.664,
+        0.59,
+        0.725
+      ]
+    },
+    {
+      "page": 16,
+      "name": "Melody Pops, Chupa Chups, Jordbærstang, Heksehyl og Sur Fersken",
+      "price": 10.0,
+      "prePrice": null,
+      "pack": "15 g",
+      "amount": "kr/pk",
+      "unitPrice": "",
+      "offerLabel": "",
+      "category": "other",
+      "bounds": [
+        0.2,
+        0.753,
+        0.381,
+        0.96
+      ]
+    },
+    {
+      "page": 16,
+      "name": "Kinder Surprise",
+      "price": 49.0,
+      "prePrice": null,
+      "pack": "3 pk",
+      "amount": "kr/pk",
+      "unitPrice": "816,67/KG",
+      "offerLabel": "",
+      "category": "other",
+      "bounds": [
+        0.395,
+        0.734,
+        0.569,
+        0.843
+      ]
+    },
+    {
+      "page": 16,
+      "name": "Julenisse Skum",
+      "price": 10.0,
+      "prePrice": null,
+      "pack": "22 g",
+      "amount": "kr/pk",
+      "unitPrice": "454,55/KG",
+      "offerLabel": "",
+      "category": "other",
+      "bounds": [
+        0.394,
+        0.85,
+        0.574,
+        0.942
+      ]
+    },
+    {
+      "page": 16,
+      "name": "Utvalgte Smågodterier",
+      "price": 5.0,
+      "prePrice": null,
+      "pack": "13 g",
+      "amount": "kr/pk",
+      "unitPrice": "",
+      "offerLabel": "",
+      "category": "other",
+      "bounds": [
+        0.597,
+        0.669,
+        0.924,
+        0.85
+      ]
+    },
+    {
+      "page": 16,
+      "name": "Kick Lakris Original, Seasalt og Lemon",
+      "price": 5.0,
+      "prePrice": null,
+      "pack": "19 g",
+      "amount": "kr/pk",
+      "unitPrice": "",
+      "offerLabel": "",
+      "category": "other",
+      "bounds": [
+        0.597,
+        0.834,
+        0.946,
+        0.968
+      ]
+    },
+    {
+      "page": 17,
+      "name": "Piano jordbær- og bringebærgelé",
+      "price": 29.0,
+      "prePrice": null,
+      "pack": "1 l",
+      "amount": "kr/stk",
+      "unitPrice": "29/L",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.048,
+        0.108,
+        0.23,
+        0.252
+      ]
+    },
+    {
+      "page": 17,
+      "name": "Piano vaniljesaus, karamellpudding og sjokoladepudding",
+      "price": 39.0,
+      "prePrice": null,
+      "pack": "1 l",
+      "amount": "kr/stk",
+      "unitPrice": "39/L",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.233,
+        0.098,
+        0.497,
+        0.253
+      ]
+    },
+    {
+      "page": 17,
+      "name": "Kos riskrem m/jordbær",
+      "price": 15.0,
+      "prePrice": null,
+      "pack": "135 g",
+      "amount": "kr/stk",
+      "unitPrice": "111,11/KG",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.054,
+        0.267,
+        0.26,
+        0.388
+      ]
+    },
+    {
+      "page": 17,
+      "name": "Kos riskrem",
+      "price": 59.0,
+      "prePrice": null,
+      "pack": "675 g",
+      "amount": "kr/stk",
+      "unitPrice": "87,41/KG",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.274,
+        0.277,
+        0.458,
+        0.386
+      ]
+    },
+    {
+      "page": 17,
+      "name": "Utvalgte dessert-is",
+      "price": null,
+      "prePrice": null,
+      "pack": "0,8 l",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "-30%",
+      "category": "dinner",
+      "bounds": [
+        0.497,
+        0.134,
+        0.981,
+        0.393
+      ]
+    },
+    {
+      "page": 17,
+      "name": "Kos sjokolade- og karamellpudding, pannacotta m/ pasjonsfruktsaus og jordbærsaus",
+      "price": 25.0,
+      "prePrice": null,
+      "pack": "250 g",
+      "amount": "kr/stk",
+      "unitPrice": "",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.064,
+        0.409,
+        0.483,
+        0.584
+      ]
+    },
+    {
+      "page": 17,
+      "name": "Makroner",
+      "price": 59.0,
+      "prePrice": null,
+      "pack": "144 g / 12 stk",
+      "amount": "kr/stk",
+      "unitPrice": "409,72/KG",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.52,
+        0.415,
+        0.804,
+        0.551
+      ]
+    },
+    {
+      "page": 17,
+      "name": "Tine kremtopp 33%",
+      "price": 40.0,
+      "prePrice": null,
+      "pack": "250 ml",
+      "amount": "kr/stk",
+      "unitPrice": "160/L",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.81,
+        0.36,
+        0.959,
+        0.563
+      ]
+    },
+    {
+      "page": 17,
+      "name": "Lano håndsåpe og dusjsåpe",
+      "price": 20.0,
+      "prePrice": null,
+      "pack": "250 ml",
+      "amount": "kr/stk",
+      "unitPrice": "",
+      "offerLabel": "",
+      "category": "basics",
+      "bounds": [
+        0.065,
+        0.647,
+        0.259,
+        0.783
+      ]
+    },
+    {
+      "page": 17,
+      "name": "Natusan babyoil og vask top to toe",
+      "price": null,
+      "prePrice": null,
+      "pack": "110 g",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "-30%",
+      "category": "basics",
+      "bounds": [
+        0.276,
+        0.648,
+        0.492,
+        0.783
+      ]
+    },
+    {
+      "page": 17,
+      "name": "Torky tørkerull Lotus",
+      "price": 35.0,
+      "prePrice": null,
+      "pack": "1 rull",
+      "amount": "kr/stk",
+      "unitPrice": "35/100M",
+      "offerLabel": "",
+      "category": "basics",
+      "bounds": [
+        0.532,
+        0.652,
+        0.701,
+        0.789
+      ]
+    },
+    {
+      "page": 17,
+      "name": "Purina Adventuros og Latz Party Mix",
+      "price": 20.0,
+      "prePrice": null,
+      "pack": "60 g",
+      "amount": "kr/stk",
+      "unitPrice": "",
+      "offerLabel": "",
+      "category": "basics",
+      "bounds": [
+        0.715,
+        0.648,
+        0.915,
+        0.786
+      ]
+    },
+    {
+      "page": 17,
+      "name": "Zalo ultra oppvaskmiddel",
+      "price": 30.0,
+      "prePrice": null,
+      "pack": "500 ml",
+      "amount": "kr/stk",
+      "unitPrice": "60/L",
+      "offerLabel": "",
+      "category": "basics",
+      "bounds": [
+        0.064,
+        0.811,
+        0.258,
+        0.948
+      ]
+    },
+    {
+      "page": 17,
+      "name": "Nivea roll-on og shower gel",
+      "price": 25.0,
+      "prePrice": null,
+      "pack": "50 ml",
+      "amount": "kr/stk",
+      "unitPrice": "",
+      "offerLabel": "",
+      "category": "basics",
+      "bounds": [
+        0.281,
+        0.803,
+        0.497,
+        0.943
+      ]
+    },
+    {
+      "page": 17,
+      "name": "Dobbeldusch",
+      "price": 20.0,
+      "prePrice": null,
+      "pack": "250 ml",
+      "amount": "kr/stk",
+      "unitPrice": "80/L",
+      "offerLabel": "",
+      "category": "basics",
+      "bounds": [
+        0.529,
+        0.8,
+        0.664,
+        0.939
+      ]
+    },
+    {
+      "page": 17,
+      "name": "Sun All in 1 Maxpower",
+      "price": 40.0,
+      "prePrice": null,
+      "pack": "25 tab",
+      "amount": "kr/stk",
+      "unitPrice": "",
+      "offerLabel": "",
+      "category": "basics",
+      "bounds": [
+        0.713,
+        0.814,
+        0.914,
+        0.94
+      ]
+    },
+    {
+      "page": 18,
+      "name": "Coca-Cola",
+      "price": 99.0,
+      "prePrice": null,
+      "pack": "1.5 l x 6 fl + pant",
+      "amount": "kr/pk",
+      "unitPrice": "11/L",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.042,
+        0.036,
+        0.303,
+        0.298
+      ]
+    },
+    {
+      "page": 18,
+      "name": "Coca-Cola U/Sukker",
+      "price": 89.0,
+      "prePrice": null,
+      "pack": "1.5 l x 6 fl + pant",
+      "amount": "kr/pk",
+      "unitPrice": "9.89/L",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.309,
+        0.037,
+        0.563,
+        0.298
+      ]
+    },
+    {
+      "page": 18,
+      "name": "Utvalgte sjokoladeplater og poser fra Freia",
+      "price": null,
+      "prePrice": null,
+      "pack": "Fra 130 g",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "3 for 100,-",
+      "category": "other",
+      "bounds": [
+        0.566,
+        0.018,
+        0.989,
+        0.294
+      ]
+    },
+    {
+      "page": 18,
+      "name": "Utvalgte Hatting-produkter",
+      "price": null,
+      "prePrice": null,
+      "pack": "Fra 340 g",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "-30%",
+      "category": "dinner",
+      "bounds": [
+        0.0,
+        0.308,
+        0.437,
+        0.597
+      ]
+    },
+    {
+      "page": 18,
+      "name": "Hamburgerrygg",
+      "price": 49.0,
+      "prePrice": null,
+      "pack": "250 g",
+      "amount": "kr/pk",
+      "unitPrice": "196/KG",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.451,
+        0.326,
+        0.631,
+        0.555
+      ]
+    },
+    {
+      "page": 18,
+      "name": "Et stort utvalg Toro Posesauser",
+      "price": 10.0,
+      "prePrice": null,
+      "pack": "Pr. pk",
+      "amount": "kr/pk",
+      "unitPrice": "",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.649,
+        0.298,
+        0.963,
+        0.611
+      ]
+    },
+    {
+      "page": 18,
+      "name": "Honningmelon og Melon Piel de Sapo",
+      "price": 29.0,
+      "prePrice": null,
+      "pack": "Pr. kg",
+      "amount": "kr/kg",
+      "unitPrice": "",
+      "offerLabel": "",
+      "category": "produce",
+      "bounds": [
+        0.032,
+        0.626,
+        0.335,
+        0.843
+      ]
+    },
+    {
+      "page": 18,
+      "name": "Rudolf & Nissens Julebrus",
+      "price": 11.0,
+      "prePrice": null,
+      "pack": "0.33 l",
+      "amount": "kr/stk",
+      "unitPrice": "33.33/L",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.351,
+        0.631,
+        0.639,
+        0.849
+      ]
+    },
+    {
+      "page": 18,
+      "name": "Gårdsegg",
+      "price": 65.0,
+      "prePrice": null,
+      "pack": "18 pk",
+      "amount": "kr/pk",
+      "unitPrice": "65/KG",
+      "offerLabel": "",
+      "category": "basics",
+      "bounds": [
+        0.661,
+        0.65,
+        0.974,
+        0.856
+      ]
+    },
+    {
+      "page": 20,
+      "name": "Proteinprodukter",
+      "price": null,
+      "prePrice": null,
+      "pack": "Se avis",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "3 for 2",
+      "category": "basics",
+      "bounds": [
+        0.133,
+        0.174,
+        0.892,
+        0.787
+      ]
+    },
+    {
+      "page": 21,
+      "name": "Kjøttdeig av svin",
+      "price": 40.0,
+      "prePrice": null,
+      "pack": "400 g",
+      "amount": "kr/pk",
+      "unitPrice": "100.00/KG",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.393,
+        0.043,
+        0.65,
+        0.276
+      ]
+    },
+    {
+      "page": 21,
+      "name": "Karbonadedeig av storfe",
+      "price": 70.0,
+      "prePrice": null,
+      "pack": "400 g",
+      "amount": "kr/pk",
+      "unitPrice": "175.00/KG",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.686,
+        0.04,
+        0.963,
+        0.27
+      ]
+    },
+    {
+      "page": 21,
+      "name": "Kjøttdeig av storfe",
+      "price": 60.0,
+      "prePrice": null,
+      "pack": "400 g",
+      "amount": "kr/pk",
+      "unitPrice": "150.00/KG",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.532,
+        0.174,
+        0.804,
+        0.4
+      ]
+    },
+    {
+      "page": 21,
+      "name": "Svin strimler",
+      "price": 45.0,
+      "prePrice": null,
+      "pack": "250 g",
+      "amount": "kr/pk",
+      "unitPrice": "180.00/KG",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.027,
+        0.415,
+        0.337,
+        0.631
+      ]
+    },
+    {
+      "page": 21,
+      "name": "Grytekjøtt av storfe",
+      "price": 60.0,
+      "prePrice": null,
+      "pack": "250 g",
+      "amount": "kr/pk",
+      "unitPrice": "240.00/KG",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.351,
+        0.417,
+        0.663,
+        0.631
+      ]
+    },
+    {
+      "page": 21,
+      "name": "Storfe strimler",
+      "price": 70.0,
+      "prePrice": null,
+      "pack": "250 g",
+      "amount": "kr/pk",
+      "unitPrice": "280.00/KG",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.672,
+        0.417,
+        0.981,
+        0.631
+      ]
+    },
+    {
+      "page": 21,
+      "name": "Kyllingfilet store strimler",
+      "price": 45.0,
+      "prePrice": null,
+      "pack": "250 g",
+      "amount": "kr/pk",
+      "unitPrice": "180.00/KG",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.062,
+        0.653,
+        0.486,
+        0.888
+      ]
+    },
+    {
+      "page": 21,
+      "name": "Scampi",
+      "price": 50.0,
+      "prePrice": null,
+      "pack": "150 g",
+      "amount": "kr/pk",
+      "unitPrice": "333.33/KG",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.528,
+        0.653,
+        0.917,
+        0.885
+      ]
+    }
+  ]
+}

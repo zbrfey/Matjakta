@@ -1,0 +1,789 @@
+{
+  "flyer_id": "joker-z1m6faiunf",
+  "mode": "gemini",
+  "version": 1,
+  "offers": [
+    {
+      "page": 1,
+      "name": "Big One Classic/Pepperoni",
+      "price": 49.9,
+      "prePrice": null,
+      "pack": "570/590 g",
+      "amount": "kr/pk",
+      "unitPrice": "87,54/84,58 pr. kg",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.041,
+        0.138,
+        0.953,
+        0.525
+      ]
+    },
+    {
+      "page": 1,
+      "name": "Epler/pærer/appelsiner",
+      "price": null,
+      "prePrice": null,
+      "pack": "løsvekt",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "-30%",
+      "category": "produce",
+      "bounds": [
+        0.041,
+        0.593,
+        0.279,
+        0.906
+      ]
+    },
+    {
+      "page": 1,
+      "name": "Sørlandschips",
+      "price": 24.9,
+      "prePrice": null,
+      "pack": "190–230 g",
+      "amount": "kr/pk",
+      "unitPrice": "108,26–131,05 pr. kg",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.292,
+        0.593,
+        0.496,
+        0.905
+      ]
+    },
+    {
+      "page": 1,
+      "name": "Grillpølser/Wienerpølser",
+      "price": null,
+      "prePrice": null,
+      "pack": "300–600 g",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "-40%",
+      "category": "dinner",
+      "bounds": [
+        0.508,
+        0.593,
+        0.712,
+        0.905
+      ]
+    },
+    {
+      "page": 1,
+      "name": "Helgegodteri",
+      "price": null,
+      "prePrice": null,
+      "pack": "100–220 g",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "-40%",
+      "category": "basics",
+      "bounds": [
+        0.724,
+        0.608,
+        0.934,
+        0.905
+      ]
+    },
+    {
+      "page": 3,
+      "name": "Epler, pærer og appelsiner",
+      "price": null,
+      "prePrice": null,
+      "pack": "løsvekt",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "-30%",
+      "category": "produce",
+      "bounds": [
+        0.08,
+        0.071,
+        0.947,
+        0.418
+      ]
+    },
+    {
+      "page": 3,
+      "name": "Hel melon",
+      "price": 29.9,
+      "prePrice": null,
+      "pack": "Pr. kg",
+      "amount": "kr/kg",
+      "unitPrice": "",
+      "offerLabel": "",
+      "category": "produce",
+      "bounds": [
+        0.08,
+        0.489,
+        0.92,
+        0.902
+      ]
+    },
+    {
+      "page": 4,
+      "name": "Et utvalg pasta og tilbehør",
+      "price": null,
+      "prePrice": null,
+      "pack": "23-500 g",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "-30%",
+      "category": "dinner",
+      "bounds": [
+        0.041,
+        0.103,
+        0.947,
+        0.527
+      ]
+    },
+    {
+      "page": 4,
+      "name": "Big One",
+      "price": 49.9,
+      "prePrice": 99.9,
+      "pack": "570/590 g",
+      "amount": "kr/pk",
+      "unitPrice": "87,54/84,58 pr. kg",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.047,
+        0.561,
+        0.928,
+        0.91
+      ]
+    },
+    {
+      "page": 7,
+      "name": "Påleggsalater",
+      "price": null,
+      "prePrice": null,
+      "pack": "180-350 g",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "-30%",
+      "category": "dinner",
+      "bounds": [
+        0.059,
+        0.098,
+        0.492,
+        0.524
+      ]
+    },
+    {
+      "page": 7,
+      "name": "Stranda spekemat",
+      "price": null,
+      "prePrice": null,
+      "pack": "100-135 g",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "-30%",
+      "category": "dinner",
+      "bounds": [
+        0.522,
+        0.091,
+        0.915,
+        0.335
+      ]
+    },
+    {
+      "page": 7,
+      "name": "Laks einerrøkt",
+      "price": 99.0,
+      "prePrice": 139.0,
+      "pack": "220 g",
+      "amount": "kr/pk",
+      "unitPrice": "450,00 kr/kg",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.517,
+        0.363,
+        0.92,
+        0.526
+      ]
+    },
+    {
+      "page": 7,
+      "name": "Gilde julepålegg",
+      "price": null,
+      "prePrice": null,
+      "pack": "100-350 g",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "-30%",
+      "category": "dinner",
+      "bounds": [
+        0.058,
+        0.55,
+        0.491,
+        0.924
+      ]
+    },
+    {
+      "page": 7,
+      "name": "Rundstykker",
+      "price": 39.9,
+      "prePrice": 47.9,
+      "pack": "420-600 g",
+      "amount": "kr/pk",
+      "unitPrice": "66,50-95,00 kr/kg",
+      "offerLabel": "",
+      "category": "basics",
+      "bounds": [
+        0.52,
+        0.549,
+        0.949,
+        0.919
+      ]
+    },
+    {
+      "page": 8,
+      "name": "TORO bakemiks",
+      "price": null,
+      "prePrice": null,
+      "pack": "203-883 g",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "-40%",
+      "category": "dinner",
+      "bounds": [
+        0.043,
+        0.097,
+        0.495,
+        0.508
+      ]
+    },
+    {
+      "page": 8,
+      "name": "Soletti saltstenger",
+      "price": 24.9,
+      "prePrice": 32.9,
+      "pack": "230 g",
+      "amount": "kr/pk",
+      "unitPrice": "108,26 pr. kg",
+      "offerLabel": "",
+      "category": "other",
+      "bounds": [
+        0.509,
+        0.101,
+        0.928,
+        0.331
+      ]
+    },
+    {
+      "page": 8,
+      "name": "Peanøtter",
+      "price": 24.9,
+      "prePrice": 39.9,
+      "pack": "275 g",
+      "amount": "kr/pk",
+      "unitPrice": "90,55 pr. kg",
+      "offerLabel": "",
+      "category": "other",
+      "bounds": [
+        0.511,
+        0.345,
+        0.91,
+        0.534
+      ]
+    },
+    {
+      "page": 8,
+      "name": "Ben & Jerry's",
+      "price": 69.9,
+      "prePrice": null,
+      "pack": "465 ml",
+      "amount": "kr/pk",
+      "unitPrice": "150,32 pr. l",
+      "offerLabel": "",
+      "category": "other",
+      "bounds": [
+        0.063,
+        0.549,
+        0.484,
+        0.924
+      ]
+    },
+    {
+      "page": 8,
+      "name": "Sørlandschips",
+      "price": 24.9,
+      "prePrice": null,
+      "pack": "190-230 g",
+      "amount": "kr/pk",
+      "unitPrice": "108,26-131,05 pr. kg",
+      "offerLabel": "",
+      "category": "other",
+      "bounds": [
+        0.51,
+        0.547,
+        0.953,
+        0.938
+      ]
+    },
+    {
+      "page": 9,
+      "name": "Julekake",
+      "price": 39.9,
+      "prePrice": 44.9,
+      "pack": "600 g",
+      "amount": "kr/pk",
+      "unitPrice": "66,50 kr/kg",
+      "offerLabel": "FAST JULEPRIS",
+      "category": "basics",
+      "bounds": [
+        0.05,
+        0.079,
+        0.498,
+        0.472
+      ]
+    },
+    {
+      "page": 9,
+      "name": "Smultringer",
+      "price": 20.0,
+      "prePrice": null,
+      "pack": "34 g",
+      "amount": "kr/pk",
+      "unitPrice": "",
+      "offerLabel": "3 for 20",
+      "category": "basics",
+      "bounds": [
+        0.514,
+        0.09,
+        0.953,
+        0.468
+      ]
+    },
+    {
+      "page": 9,
+      "name": "Et utvalg brus, snacks og godteri",
+      "price": null,
+      "prePrice": null,
+      "pack": "Se avis",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "3 for 2",
+      "category": "other",
+      "bounds": [
+        0.076,
+        0.489,
+        0.451,
+        0.943
+      ]
+    },
+    {
+      "page": 9,
+      "name": "Et utvalg brus, snacks og godteri",
+      "price": null,
+      "prePrice": null,
+      "pack": "Se avis",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "3 for 2",
+      "category": "other",
+      "bounds": [
+        0.514,
+        0.489,
+        0.928,
+        0.943
+      ]
+    },
+    {
+      "page": 10,
+      "name": "Pepsi Max",
+      "price": 99.0,
+      "prePrice": null,
+      "pack": "10 x 330 ml",
+      "amount": "kr/pk",
+      "unitPrice": "30,00 pr. l",
+      "offerLabel": "Fast pris",
+      "category": "dinner",
+      "bounds": [
+        0.044,
+        0.076,
+        0.482,
+        0.442
+      ]
+    },
+    {
+      "page": 10,
+      "name": "Coca-Cola Zero",
+      "price": 99.0,
+      "prePrice": null,
+      "pack": "10 x 330 ml",
+      "amount": "kr/pk",
+      "unitPrice": "30,00 pr. l",
+      "offerLabel": "Fast pris",
+      "category": "dinner",
+      "bounds": [
+        0.508,
+        0.075,
+        0.943,
+        0.439
+      ]
+    },
+    {
+      "page": 10,
+      "name": "Alkoholfri drikke",
+      "price": null,
+      "prePrice": null,
+      "pack": "330 ml",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "-30%",
+      "category": "dinner",
+      "bounds": [
+        0.048,
+        0.501,
+        0.956,
+        0.904
+      ]
+    },
+    {
+      "page": 11,
+      "name": "Aluminiumsfolie",
+      "price": 19.9,
+      "prePrice": 37.9,
+      "pack": "10 m",
+      "amount": "kr/pk",
+      "unitPrice": "199,00 pr. 100 m",
+      "offerLabel": "",
+      "category": "basics",
+      "bounds": [
+        0.041,
+        0.078,
+        0.954,
+        0.304
+      ]
+    },
+    {
+      "page": 11,
+      "name": "Plastfolie",
+      "price": 19.9,
+      "prePrice": 39.9,
+      "pack": "50 m",
+      "amount": "kr/pk",
+      "unitPrice": "39,80 pr. 100 m",
+      "offerLabel": "",
+      "category": "basics",
+      "bounds": [
+        0.041,
+        0.382,
+        0.954,
+        0.579
+      ]
+    },
+    {
+      "page": 11,
+      "name": "Avfallssekk 120 l",
+      "price": 29.9,
+      "prePrice": 39.9,
+      "pack": "10 stk",
+      "amount": "kr/pk",
+      "unitPrice": "2,99 pr. stk",
+      "offerLabel": "",
+      "category": "basics",
+      "bounds": [
+        0.041,
+        0.632,
+        0.954,
+        0.872
+      ]
+    },
+    {
+      "page": 12,
+      "name": "Tulipaner",
+      "price": 189.0,
+      "prePrice": null,
+      "pack": "bukett",
+      "amount": "kr/pk",
+      "unitPrice": "",
+      "offerLabel": "",
+      "category": "produce",
+      "bounds": [
+        0.041,
+        0.161,
+        0.947,
+        0.9
+      ]
+    },
+    {
+      "page": 14,
+      "name": "Et utvalg brus, snacks og godteri",
+      "price": null,
+      "prePrice": null,
+      "pack": "Se avis",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "3 for 2",
+      "category": "other",
+      "bounds": [
+        0.0,
+        0.0,
+        0.981,
+        0.951
+      ]
+    },
+    {
+      "page": 15,
+      "name": "Et utvalg brus, snacks og godteri",
+      "price": null,
+      "prePrice": null,
+      "pack": "Se avis",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "3 for 2",
+      "category": "other",
+      "bounds": [
+        0.057,
+        0.138,
+        0.943,
+        0.9
+      ]
+    },
+    {
+      "page": 16,
+      "name": "Et utvalg brus, snacks og godteri",
+      "price": null,
+      "prePrice": null,
+      "pack": "Se avis",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "3 for 2",
+      "category": "other",
+      "bounds": [
+        0.093,
+        0.078,
+        0.947,
+        0.892
+      ]
+    },
+    {
+      "page": 17,
+      "name": "Et utvalg brus, snacks og godteri",
+      "price": null,
+      "prePrice": null,
+      "pack": "Se avis",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "3 for 2",
+      "category": "other",
+      "bounds": [
+        0.044,
+        0.078,
+        0.955,
+        0.902
+      ]
+    },
+    {
+      "page": 19,
+      "name": "Julemiddager",
+      "price": 79.9,
+      "prePrice": null,
+      "pack": "500-665 g",
+      "amount": "kr/pk",
+      "unitPrice": "120,15-159,80 kr/kg",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.038,
+        0.188,
+        0.959,
+        0.915
+      ]
+    },
+    {
+      "page": 21,
+      "name": "Kalkunfilet",
+      "price": 149.0,
+      "prePrice": 239.9,
+      "pack": "750 g",
+      "amount": "kr/pk",
+      "unitPrice": "198,67 kr. kg",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.05,
+        0.274,
+        0.928,
+        0.892
+      ]
+    },
+    {
+      "page": 22,
+      "name": "Godt juletilbehør",
+      "price": null,
+      "prePrice": null,
+      "pack": "94-750 g/500 ml",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "-30%",
+      "category": "dinner",
+      "bounds": [
+        0.064,
+        0.331,
+        0.948,
+        0.902
+      ]
+    },
+    {
+      "page": 23,
+      "name": "Hennig-Olsen/Freia/Fjordland/TINE/Eldorado/Nora",
+      "price": null,
+      "prePrice": null,
+      "pack": "125-825 g/250-800 ml",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "-30%",
+      "category": "other",
+      "bounds": [
+        0.05,
+        0.237,
+        0.928,
+        0.892
+      ]
+    },
+    {
+      "page": 24,
+      "name": "Fersk ribbe/skinke",
+      "price": 149.0,
+      "prePrice": null,
+      "pack": "Pr. kg",
+      "amount": "kr/kg",
+      "unitPrice": "",
+      "offerLabel": "",
+      "category": "dinner",
+      "bounds": [
+        0.05,
+        0.237,
+        0.928,
+        0.912
+      ]
+    },
+    {
+      "page": 2,
+      "name": "Perfekttilpelser",
+      "price": null,
+      "prePrice": null,
+      "pack": "Se avis",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "-30%",
+      "category": "other",
+      "bounds": [
+        0.5002,
+        0.4865,
+        0.96,
+        0.94
+      ]
+    },
+    {
+      "page": 2,
+      "name": "Nyttarsfest",
+      "price": null,
+      "prePrice": null,
+      "pack": "Se avis",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "-40%",
+      "category": "other",
+      "bounds": [
+        0.04,
+        0.06,
+        0.96,
+        0.4724
+      ]
+    },
+    {
+      "page": 2,
+      "name": "Nyttarsfest",
+      "price": null,
+      "prePrice": null,
+      "pack": "Se avis",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "-40%",
+      "category": "other",
+      "bounds": [
+        0.04,
+        0.06,
+        0.4998,
+        0.94
+      ]
+    },
+    {
+      "page": 5,
+      "name": "Kalkunfilet",
+      "price": null,
+      "prePrice": null,
+      "pack": "Se avis",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "-30%",
+      "category": "dinner",
+      "bounds": [
+        0.04,
+        0.5551,
+        0.96,
+        0.94
+      ]
+    },
+    {
+      "page": 5,
+      "name": "Ytrefilet/Entrecote",
+      "price": null,
+      "prePrice": null,
+      "pack": "Se avis",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "-30%",
+      "category": "dinner",
+      "bounds": [
+        0.04,
+        0.06,
+        0.96,
+        0.5471
+      ]
+    },
+    {
+      "page": 6,
+      "name": "Kornbrod",
+      "price": null,
+      "prePrice": null,
+      "pack": "Se avis",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "-30%",
+      "category": "other",
+      "bounds": [
+        0.04,
+        0.05,
+        0.96,
+        0.95
+      ]
+    },
+    {
+      "page": 18,
+      "name": "Et utvalg BRUS",
+      "price": null,
+      "prePrice": null,
+      "pack": "Se avis",
+      "amount": "",
+      "unitPrice": "",
+      "offerLabel": "3 for 2",
+      "category": "other",
+      "bounds": [
+        0.04,
+        0.05,
+        0.96,
+        0.95
+      ]
+    }
+  ]
+}

@@ -1,58 +1,46 @@
 {
-  "catalogId": "67QQcTuy",
+  "catalogId": "extra-extra-ost-ost-52-pdf",
   "offers": [
     {
       "id_suffix": "ocr-p02-1",
       "page": 2,
-      "name": "Spinnville",
-      "offerLabel": "-40%",
-      "bounds": [
-        0.04,
-        0.06,
-        0.4781,
-        0.661
-      ]
-    },
-    {
-      "id_suffix": "ocr-p02-2",
-      "page": 2,
-      "name": "Kenya / BlaJava",
-      "offerLabel": "-40%",
-      "bounds": [
-        0.4861,
-        0.06,
-        0.96,
-        0.661
-      ]
-    },
-    {
-      "id_suffix": "ocr-p05-1",
-      "page": 5,
-      "name": "Spinnville",
+      "name": "Smal",
       "offerLabel": "-40%",
       "bounds": [
         0.04,
         0.06,
         0.96,
-        0.512
+        0.5742
       ]
     },
     {
-      "id_suffix": "ocr-p05-2",
-      "page": 5,
-      "name": "Smakk",
+      "id_suffix": "ocr-p04-1",
+      "page": 4,
+      "name": "Royal",
+      "offerLabel": "-40%",
+      "bounds": [
+        0.04,
+        0.06,
+        0.96,
+        0.5841
+      ]
+    },
+    {
+      "id_suffix": "ocr-p04-2",
+      "page": 4,
+      "name": "Ananasjuic",
       "offerLabel": "-30%",
       "bounds": [
-        0.438,
-        0.5,
+        0.3806,
+        0.6717,
         0.96,
         0.94
       ]
     },
     {
-      "id_suffix": "ocr-p06-1",
-      "page": 6,
-      "name": "Munkhola",
+      "id_suffix": "ocr-p05-1",
+      "page": 5,
+      "name": "Munkholm",
       "offerLabel": "-20%",
       "bounds": [
         0.04,
@@ -62,39 +50,51 @@
       ]
     },
     {
-      "id_suffix": "ocr-p24-1",
-      "page": 24,
-      "name": "Ninjago",
+      "id_suffix": "ocr-p23-1",
+      "page": 23,
+      "name": "Fortnite",
       "offerLabel": "-30%",
       "bounds": [
         0.04,
-        0.06,
-        0.717,
-        0.402
+        0.6663,
+        0.4255,
+        0.94
       ]
     },
     {
-      "id_suffix": "ocr-p30-1",
-      "page": 30,
+      "id_suffix": "ocr-p28-1",
+      "page": 28,
       "name": "Medlemsrabatt",
       "offerLabel": "-50%",
       "bounds": [
         0.04,
         0.06,
         0.96,
-        0.436
+        0.4454
       ]
     },
     {
-      "id_suffix": "ocr-p30-2",
-      "page": 30,
+      "id_suffix": "ocr-p28-2",
+      "page": 28,
       "name": "Gjorsmabarnslivet",
       "offerLabel": "-50%",
       "bounds": [
         0.04,
-        0.444,
+        0.4534,
         0.96,
         0.94
+      ]
+    },
+    {
+      "id_suffix": "ocr-p31-1",
+      "page": 31,
+      "name": "Paallekakerfra minkake.no",
+      "offerLabel": "-30%",
+      "bounds": [
+        0.04,
+        0.05,
+        0.96,
+        0.95
       ]
     }
   ]

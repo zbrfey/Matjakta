@@ -1,50 +1,74 @@
 {
-  "catalogId": "MTZ7NTWP",
+  "catalogId": "meny-ea256afe-ded4-49",
   "offers": [
     {
       "id_suffix": "ocr-p01-1",
       "page": 1,
-      "name": "Julen",
-      "offerLabel": "3 for 2",
+      "name": "Godlt nyltar",
+      "offerLabel": "-30%",
       "bounds": [
         0.04,
         0.06,
         0.96,
-        0.707
+        0.6791
       ]
     },
     {
       "id_suffix": "ocr-p01-2",
       "page": 1,
-      "name": "Grandiosa",
+      "name": "Ristorante",
       "offerLabel": "-30%",
       "bounds": [
-        0.5498,
-        0.7312,
-        0.727,
-        0.95
+        0.7089,
+        0.6909,
+        0.96,
+        0.94
       ]
     },
     {
       "id_suffix": "ocr-p01-3",
       "page": 1,
-      "name": "Salma",
-      "offerLabel": "-20%",
+      "name": "Godlt nyltar",
+      "offerLabel": "3 for 2",
       "bounds": [
-        0.278,
-        0.695,
-        0.5418,
-        0.95
+        0.3846,
+        0.06,
+        0.7009,
+        0.94
       ]
     },
     {
-      "id_suffix": "ocr-p03-1",
-      "page": 3,
-      "name": "Jacobsutvalgte",
-      "offerLabel": "3 for 2",
+      "id_suffix": "ocr-p01-4",
+      "page": 1,
+      "name": "Mer",
+      "offerLabel": "-40%",
       "bounds": [
         0.04,
-        0.788,
+        0.06,
+        0.3766,
+        0.94
+      ]
+    },
+    {
+      "id_suffix": "ocr-p02-1",
+      "page": 2,
+      "name": "Entrecshe",
+      "offerLabel": "-30%",
+      "bounds": [
+        0.04,
+        0.06,
+        0.96,
+        0.6857
+      ]
+    },
+    {
+      "id_suffix": "ocr-p02-2",
+      "page": 2,
+      "name": "Klar",
+      "offerLabel": "-30%",
+      "bounds": [
+        0.04,
+        0.6937,
         0.96,
         0.95
       ]
@@ -52,32 +76,20 @@
     {
       "id_suffix": "ocr-p05-1",
       "page": 5,
-      "name": "Fiskeloins r tykke,finfiskestykr",
+      "name": "Sjomattilnyttar",
       "offerLabel": "-20%",
-      "bounds": [
-        0.728,
-        0.11,
-        0.96,
-        0.432
-      ]
-    },
-    {
-      "id_suffix": "ocr-p06-1",
-      "page": 6,
-      "name": "Vitrormatgaverbliraretsfavoritt undertreet",
-      "offerLabel": "3 for 2",
       "bounds": [
         0.04,
         0.06,
         0.96,
-        0.517
+        0.741
       ]
     },
     {
-      "id_suffix": "ocr-p14-1",
-      "page": 14,
-      "name": "Taco Pa Menyen",
-      "offerLabel": "-40%",
+      "id_suffix": "ocr-p07-1",
+      "page": 7,
+      "name": "Fa33.rabattnar du kjoper3produkter fra Jacobs",
+      "offerLabel": "3 for 2",
       "bounds": [
         0.04,
         0.05,
@@ -86,13 +98,25 @@
       ]
     },
     {
-      "id_suffix": "ocr-p15-1",
-      "page": 15,
-      "name": "Bennemiks / Kidneybenner",
+      "id_suffix": "ocr-p13-1",
+      "page": 13,
+      "name": "Tacofredag",
+      "offerLabel": "-40%",
+      "bounds": [
+        0.04,
+        0.06,
+        0.96,
+        0.676
+      ]
+    },
+    {
+      "id_suffix": "ocr-p13-2",
+      "page": 13,
+      "name": "Mer",
       "offerLabel": "-20%",
       "bounds": [
         0.04,
-        0.05,
+        0.684,
         0.96,
         0.95
       ]
