@@ -119,7 +119,7 @@ jobs:
 
       - name: Send Firebase push notification to weekly_flyers
         env:
-          FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+          FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT || secrets.CREDENTIAL_FILE_CONTENT }}
         run: |
           python scripts/notify-fcm.py --send \
             --chains "${{ needs.build.outputs.changed_chains }}" \
