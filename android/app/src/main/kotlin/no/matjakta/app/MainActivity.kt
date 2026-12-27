@@ -111,6 +111,7 @@ class MainActivity : ComponentActivity() {
         } else {
             webView.loadUrl(HOSTED_URL)
         }
+        initDefaultNotifications()
     }
 
     override fun onNewIntent(intent: Intent) {
@@ -174,6 +175,19 @@ class MainActivity : ComponentActivity() {
         Build.VERSION.SDK_INT < Build.VERSION_CODES.TIRAMISU ||
             ContextCompat.checkSelfPermission(this, Manifest.permission.POST_NOTIFICATIONS) == PackageManager.PERMISSION_GRANTED
 
+    private fun initDefaultNotifications() {
+        // Default notifications ON for new installs (while respecting explicit opt-out).
+        if (!prefs.contains(PREF_NOTIF_ENABLED)) {
+            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU && !hasNotificationPermission()) {
+                requestNotifPermission.launch(Manifest.permission.POST_NOTIFICATIONS)
+            } else {
+                applyNotificationSubscription(true)
+            }
+        } else if (prefs.getBoolean(PREF_NOTIF_ENABLED, true) && hasNotificationPermission()) {
+            applyNotificationSubscription(true)
+        }
+    }
+
     private fun applyNotificationSubscription(enabled: Boolean) {
         prefs.edit().putBoolean(PREF_NOTIF_ENABLED, enabled).apply()
         val fcm = FirebaseMessaging.getInstance()
@@ -192,7 +206,9 @@ class MainActivity : ComponentActivity() {
 
     private fun notifyWebNotifications(enabled: Boolean) {
         runOnUiThread {
-            webView.evaluateJavascript("window.MatjaktaNotificationsChanged?.($enabled)", null)
+            if (::webView.isInitialized) {
+                webView.evaluateJavascript("window.MatjaktaNotificationsChanged?.($enabled)", null)
+            }
         }
     }
 

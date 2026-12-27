@@ -40,7 +40,7 @@ from detect_discount_hotspots import (
     detect_discount_offers_for_chain,
 )
 
-CACHE_VERSION = 1
+CACHE_VERSION = 2
 DEFAULT_GEMINI_MODEL = "gemini-flash-lite-latest"
 ROOT = Path(__file__).resolve().parent.parent
 
@@ -101,22 +101,42 @@ UNIT_PRICE_RE = re.compile(r"(\d[\d\s]*[.,]\d{2}\s*kr/(?:kg|l|stk))", re.I)
 PRE_PRICE_RE = re.compile(r"f[oø]r(?:pris)?\s*(?:kr\.?\s*)?(\d{1,4}(?:[.,]\d{2})?)", re.I)
 
 GEMINI_PROMPT = """You are extracting grocery offers from a single Norwegian supermarket flyer page ("kundeavis").
-Identify every distinct product offer or discount promotion on this page (both fixed-price offers like "49,90" / "29,-" / "Pr. kg 149,-" AND unpriced promos like "-40%", "3 for 2", "2 for 50,-").
-Ignore store logos, legal disclaimers, opening hours, recipes without a price/discount, and app-download ads.
+Identify EVERY distinct product offer or discount promotion on this page:
+- Fixed-price offers (e.g. "49,90", "29,-", "Pr. kg 149,-", "89,00 + pant")
+- Multi-buy offers (e.g. "2 for 36,-", "2 for 45,-", "3 for 100,-", "3 for 2") -> set price to the numeric price if given (e.g. 36.0) and offerLabel to e.g. "2 for 36,-"
+- Percentage-off promos (e.g. "-40%", "-30%") -> set price to null and offerLabel to "-40%"
 
-Return a JSON array of objects, each with:
-- "name": string (clean Norwegian product or promo title, e.g. "Gilde Kjøttdeig", "Grandiosa Original", "All fersk frukt og grønt")
-- "price": number or null (offer price in NOK, e.g. 49.9; null if only percentage/multi-buy without a kr price)
-- "prePrice": number or null (before-price / "førpris" in NOK if printed, else null)
-- "pack": string (e.g. "400 g", "Pr. kg", "4 x 1,5 l", "1 stk", or "Se avis")
-- "amount": string (one of "kr/pk", "kr/kg", "kr/hg", "kr/stk", or "" if price is null)
-- "unitPrice": string (comparison price if visible, e.g. "124,75 kr/kg", else "")
-- "offerLabel": string (short badge like "-40%", "3 for 2", "2 for 50,-" when price is null or multi-buy, else "")
-- "category": string (one of "dinner", "produce", "basics", "other")
-- "box_2d": [ymin, xmin, ymax, xmax] integers in 0..1000 tightly enclosing the product photo, title, and price tag of this offer.
-
-If the page has no grocery offers (e.g. pure recipe or store info page), return [].
+Bounding box rules ("box_2d": [ymin, xmin, ymax, xmax] integers in 0..1000):
+- Every distinct product/price group MUST be its own separate object with a tight box enclosing BOTH its product photo/packaging AND its price tag/title. Never merge multiple separate products into one box.
+- If the entire page is a single-product full-page ad (e.g. one product shown large with one price tag), make box_2d enclose BOTH the large product photo and the price tag (most of the page, e.g. [50, 50, 940, 950]), NOT just the small price tag.
+- Ignore store logos, legal footer disclaimers, opening hours, and app-download ads.
+- If the page truly has no grocery offers (pure recipe or store info page), return [].
 """
+
+GEMINI_RESPONSE_SCHEMA = {
+    "type": "ARRAY",
+    "items": {
+        "type": "OBJECT",
+        "properties": {
+            "name": {"type": "STRING"},
+            "price": {"type": "NUMBER", "nullable": True},
+            "prePrice": {"type": "NUMBER", "nullable": True},
+            "pack": {"type": "STRING"},
+            "amount": {"type": "STRING"},
+            "unitPrice": {"type": "STRING"},
+            "offerLabel": {"type": "STRING"},
+            "category": {
+                "type": "STRING",
+                "enum": ["dinner", "produce", "basics", "other"],
+            },
+            "box_2d": {
+                "type": "ARRAY",
+                "items": {"type": "INTEGER"},
+            },
+        },
+        "required": ["name", "price", "pack", "amount", "category", "box_2d"],
+    },
+}
 
 
 def classify_category(name: str) -> str:
@@ -217,6 +237,7 @@ def _extract_page_gemini(img_path: Path, page_num: int, api_key: str, model: str
         "generationConfig": {
             "temperature": 0.1,
             "responseMimeType": "application/json",
+            "responseSchema": GEMINI_RESPONSE_SCHEMA,
         },
     }
 
@@ -238,6 +259,9 @@ def _extract_page_gemini(img_path: Path, page_num: int, api_key: str, model: str
             data = resp.json()
             text = data["candidates"][0]["content"]["parts"][0]["text"]
             parsed = json.loads(text)
+            if isinstance(parsed, dict):
+                # Defensive unwrap if model wraps list in an object
+                parsed = next((v for v in parsed.values() if isinstance(v, list)), [])
             if not isinstance(parsed, list):
                 return []
             out: list[dict] = []
@@ -279,6 +303,8 @@ def _extract_page_gemini(img_path: Path, page_num: int, api_key: str, model: str
 
                 unit_price = str(item.get("unitPrice") or "").strip()
                 offer_label = str(item.get("offerLabel") or "").strip()
+                if price is not None and re.match(r"^(?:kr\.?\s*)?\d+(?:[.,]\d{2}|,-)?(?:\s*\+\s*pant)?$", offer_label, re.I):
+                    offer_label = ""
                 if price is None and not offer_label:
                     offer_label = "Se tilbud"
 
@@ -572,6 +598,10 @@ def _extract_page_local(
             "bounds": bounds,
         })
 
+    # If local fallback found a single offer on a full-page ad, make the whole page tappable
+    if len(offers) == 1 and len(anchors) == 1:
+        offers[0]["bounds"] = [0.05, 0.06, 0.95, 0.94]
+
     return offers
 
 
@@ -623,7 +653,13 @@ def extract_offers_for_chain(
                     if not img_path.exists():
                         return []
                     try:
-                        return _extract_page_gemini(img_path, page_num, api_key, gemini_model)
+                        res = _extract_page_gemini(img_path, page_num, api_key, gemini_model)
+                        if not res:
+                            # Safety net: if Gemini returns empty on a page with visible prices, fall back locally
+                            local_res = _extract_page_local(img_path, page_num, pdf_doc)
+                            if local_res:
+                                return local_res
+                        return res
                     except Exception as exc:
                         print(f"    WARNING: {chain_id} p.{page_num} Gemini failed ({exc}); using local fallback.")
                         return _extract_page_local(img_path, page_num, pdf_doc)
